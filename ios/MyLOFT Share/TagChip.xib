@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21678"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Mulish-Medium.ttf">
+            <string>Mulish-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clipsSubviews="YES" contentMode="scaleToFill" id="iN0-l3-epB" customClass="TagChip">
+            <rect key="frame" x="0.0" y="0.0" width="230" height="30"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label Label Label Label " textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eu0-sm-H56">
+                    <rect key="frame" x="12" y="5" width="188" height="18"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="18" id="RVN-HV-Wd5"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Mulish-Medium" family="Mulish" pointSize="12"/>
+                    <color key="textColor" red="0.17254901960784313" green="0.21176470588235294" blue="0.2196078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Ntq-Zr-rpn">
+                    <rect key="frame" x="0.0" y="0.0" width="230" height="30"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" semanticContentAttribute="forceRightToLeft" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4B3-7u-nP7">
+                            <rect key="frame" x="12" y="0.0" width="206" height="30"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="30" id="yng-5L-JWG"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Mulish-Medium" family="Mulish" pointSize="12"/>
+                            <inset key="imageEdgeInsets" minX="10" minY="0.0" maxX="0.0" maxY="0.0"/>
+                            <state key="normal" image="icon_cross_circle_fill">
+                                <color key="titleColor" red="0.17254901960784313" green="0.21176470588235294" blue="0.2196078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="btnRemoveTag:" destination="iN0-l3-epB" eventType="touchUpInside" id="0eu-s2-F2u"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="4B3-7u-nP7" secondAttribute="trailing" constant="12" id="Hue-72-0Pc"/>
+                        <constraint firstItem="4B3-7u-nP7" firstAttribute="top" secondItem="Ntq-Zr-rpn" secondAttribute="top" id="U9j-dH-LtS"/>
+                        <constraint firstAttribute="bottom" secondItem="4B3-7u-nP7" secondAttribute="bottom" id="aAI-o2-FbZ"/>
+                        <constraint firstItem="4B3-7u-nP7" firstAttribute="leading" secondItem="Ntq-Zr-rpn" secondAttribute="leading" constant="12" id="aFW-KP-Ob3"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="eu0-sm-H56" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" constant="5" id="GQc-Yl-8XK"/>
+                <constraint firstAttribute="bottom" secondItem="Ntq-Zr-rpn" secondAttribute="bottom" id="Qvl-Wp-gmM"/>
+                <constraint firstItem="Ntq-Zr-rpn" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="eJ6-Yx-JcH"/>
+                <constraint firstItem="eu0-sm-H56" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" constant="12" id="fy3-Ee-n2R"/>
+                <constraint firstItem="Ntq-Zr-rpn" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="mD2-Jk-e6j"/>
+                <constraint firstAttribute="trailing" secondItem="Ntq-Zr-rpn" secondAttribute="trailing" id="mhn-xv-CiC"/>
+                <constraint firstAttribute="bottom" secondItem="eu0-sm-H56" secondAttribute="bottom" constant="5" id="w1s-AY-DKb"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <variation key="default">
+                <mask key="subviews">
+                    <exclude reference="eu0-sm-H56"/>
+                </mask>
+            </variation>
+            <connections>
+                <outlet property="btnTag" destination="4B3-7u-nP7" id="2Mb-GW-5ef"/>
+                <outlet property="tagTitle" destination="eu0-sm-H56" id="RNc-nX-PaL"/>
+                <outlet property="viewContainer" destination="Ntq-Zr-rpn" id="e6j-YV-PfY"/>
+            </connections>
+            <point key="canvasLocation" x="-57" y="-247.5"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="icon_cross_circle_fill" width="24" height="24"/>
+    </resources>
+</document>

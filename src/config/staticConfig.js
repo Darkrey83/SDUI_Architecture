@@ -1,0 +1,106 @@
+const staticConfig =
+{
+  "link": "LINK",
+  "instituteContent": "INSTITUTECONTENT",
+  "customLink": "CUSTOMLINK",
+  "customInstituteContent": "CUSTOMINSTITUTECONTENT",
+  "filtered": "FILTERED",
+  "favorite": "FAV_CONTENT",
+  "favoriteLinksFiles": "FAV_LINK_AND_FILE",
+  "database": "DATABASE",
+  "journal": "JOURNAL",
+  "ebook": "EBOOK",
+  "collectionType": "SYSTEM_GENERATED",
+  "coverTypeImage": "IMAGE",
+  "coverTypeColor": "COLOR",
+  "searchWidgetNone": "NONE",
+  "searchWidgetSpeech": "TEXT_SPEECH",
+  "libBookmarkType": "WID_LBOOKMARK",
+  "userBookmarkType": "WID_UBOOKMARK",
+  "fileDownloadInProgress": "DOWNLOADING",
+  "fileDownloadCompleted": "DOWNLOADED",
+  "fileDownloadFailed": "FAILED",
+  "just now": "JUST_NOW",
+  "nanosecond": "NANOSECOND",
+  "nanoseconds": "NANOSECONDS",
+  "microsecond": "MICROSECOND",
+  "microseconds": "MICROSECONDS",
+  "millisecond": "MILLISECOND",
+  "milliseconds": "MILLISECONDS",
+  "second": "SECOND",
+  "seconds": "SECONDS",
+  "minute": "MINUTE",
+  "minutes": "MINUTES",
+  "hour": "HOUR",
+  "hours": "HOURS",
+  "day": "DAY",
+  "days": "DAYS",
+  "week": "WEEK",
+  "weeks": "WEEKS",
+  "year": "YEAR",
+  "years": "YEARS",
+  "now": "NOW",
+  "ns": "SHORTNANOSEC",
+  "μs": "SHORTMICROSEC",
+  "ms": "SHORTMILLISEC",
+  "sec": "SHORTSEC",
+  "min": "SHORTMIN",
+  "h": "SHORTHOUR",
+  "d": "SHORTDAY",
+  "w": "SHORTWEEK",
+  "y": "SHORTYEAR",
+  "staticDNS": "STATIC",
+  "dynamicDNS": "DYNAMIC",
+  "linkandfiles": "Links and Files",
+  "eResources": "eResources",
+  "savedArticle": "Saved Articles",
+  "Universal": "Universal",
+  "API": "API",
+
+  "file": "FILE",
+  "Publisher": "PUBLISHER", //facetType enum
+  "Subject": "SUBJECT", //facetType enum
+  "Type": "TYPE", //facetType enum,
+
+  "LIBTITLE_ASC": "libTitle_ASC",
+  "TITLE_ASC": "title_ASC",
+  "CREATEDAT_DESC": "createdAt_DESC",
+  "CREATEDAT_ASC": "createdAt_ASC",
+
+  "CREATEDATC": "createdAt",
+  "TITLE": "title",
+  "ASC": "ASC",
+  "DESC": "DESC",
+
+  //Log OA Content Events
+  "LIKE": "LIKE",
+  "DISLIKE": "DISLIKE",
+  "OPEN": "OPEN",
+  "HTML": "html",
+  "PDF": "pdf",
+  "EOR": "EOR",
+
+  //widget action eresource apitype
+  "internal": "INTERNAL",
+  "external": "EXTERNAL",
+
+  //aiChatBot events
+  "CHATBOT_OPEN": "open",
+  "CHATBOT_CLOSE": "close",
+  "CHATBOT_TOOLTIP": "tooltipShown",
+
+  "PREFERENCES": "Preferences",
+  "ENABLE": "Enable",
+  "DISABLE": "Disable",
+
+  //formSubmission status
+  "PENDING": "PENDING",
+  "APPROVED": "APPROVED",
+  "REJECTED": "REJECTED",
+  "SUCCESS": "SUCCESS",
+  "REQUESTED": "REQUESTED",
+  "REQUEST": "REQUEST",
+  "FAILED": "FAILED"
+}
+
+export default staticConfig;

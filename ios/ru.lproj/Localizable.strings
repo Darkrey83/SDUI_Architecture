@@ -1,0 +1,91 @@
+/*
+  Localizable.strings
+  MyLOFT
+
+  Created by Mrugrajsinh Vansadia on 03/07/20.
+  Copyright © 2020 Facebook. All rights reserved.
+*/
+
+/* No comment provided by engineer. */
+"Cellular" = "Сотовая связь";
+
+/* No comment provided by engineer. */
+"No Connection" = "Нет соединения";
+
+/* No comment provided by engineer. */
+"WiFi" = "WiFi";
+
+"Close" = "Закрывать";
+
+"Ok" = "Ok";
+
+"Cancel" = "Отмена";
+
+"Highlighted Text" = "Выделенный текст";
+
+"Add Tags" = "Добавить теги";
+
+"Delete" = "Удалить";
+
+"Listen(TTS)" = "Слушать (ТТS)";
+
+"Copy" = "Копировать";
+
+"Are you sure you want to delete this Article?" = "Вы уверены, что хотите удалить эту статью?";
+
+"Delete Article?" = "Удалить статью?";
+
+"Define" = "Определять";
+
+"Highlight" = "Выделять";
+
+"Search" = "Поиск";
+
+"Add Tags" = "Добавить теги";
+
+"ALL TAGS" = "Все теги";
+
+"No Search Results Found" = "Результаты поиска не найдены";
+
+"To save this library subscribed article , please open it in MyLOFT" = "Чтобы сохранить эту статью, на которую подписана библиотека, откройте ее в MyLOFT.";
+
+"Select or enter a tag..."="Выберите или введите тег";
+
+"No items were found for your search" = "По вашему запросу ничего не найдено";
+
+"DELETE"= "Удалить";
+
+"CANCEL"="ОТМЕНА";
+
+"Highlight content for later reference"="Выделите контент для дальнейшего использования";
+
+"Are you sure you want to Delete this Article"="Вы уверены, что хотите удалить эту статью";
+
+"Outlines"="Контуры";
+
+"No Search Results Found"="Результаты поиска не найдены";
+
+"No Highlighted Text"="Нет выделенного текста";
+
+"add new tag" = "Добавить новый тег";
+
+"No Tags Found" = "Теги не найдены";
+
+"Tag your saved articles to organise and find them easily" = "Пометьте свои сохраненные статьи, чтобы упорядочить их и легко найти.";
+
+
+"No item was found matching your search"="Не найдено ни одного товара, соответствующего вашему запросу";
+
+"Text copied to Clipboard"="Текст скопирован в буфер обмена";
+
+"Open in"="Открыть в";
+
+"You can't use < > = {} % * + / \\ [] × ÷ ± ∓"="Вы не можете использовать < > = {} % * + / \\ [] × ÷ ± ∓";
+
+"Options"="Параметры";
+
+"Tags in use"="Теги используются";
+
+"Delete Highlight"="Удалить выделение";
+
+"Are you sure you want to delete this Highlight?"="Вы уверены, что хотите удалить это выделение?";

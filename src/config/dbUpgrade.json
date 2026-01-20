@@ -1,0 +1,166 @@
+{
+    "version": 20,
+    "upgrades": {
+        "to_v2": [
+            [
+                "CREATE TABLE IF NOT EXISTS versionList (version int PRIMARY KEY)"
+            ],
+            [
+                "ALTER TABLE articleList ADD COLUMN isImageFailed int DEFAULT 0"
+            ],
+            [
+                "ALTER TABLE articleList ADD COLUMN isDataFailed int DEFAULT 0"
+            ]
+        ],
+        "to_v3": [
+            [
+                "DROP TABLE userUniversityList"
+            ],
+            [
+                "CREATE TABLE IF NOT EXISTS userUniversityList (userId text PRIMARY KEY, id text, instituteName text, userStatus text, email text, isSelected int)"
+            ]
+        ],
+        "to_v4": [
+            [
+                "ALTER TABLE contentList ADD COLUMN contentId text"
+            ],
+            [
+                "ALTER TABLE articleList ADD COLUMN isPushed int DEFAULT 0"
+            ],
+            [
+                "ALTER TABLE articleList ADD COLUMN viaTemplate int"
+            ]
+        ],
+        "to_v5": [
+            [
+                "ALTER TABLE articleList ADD COLUMN pushType text"
+            ],
+            [
+                "ALTER TABLE collectionList ADD COLUMN type text"
+            ]
+        ],
+        "to_v6": [
+            [
+                "ALTER TABLE articleList ADD COLUMN doi text"
+            ],
+            [
+                "ALTER TABLE articleList ADD COLUMN pdfURL text"
+            ]
+        ],
+        "to_v7": [
+            [
+                "ALTER TABLE articleList ADD COLUMN collectionType text"
+            ],
+            [
+                "ALTER TABLE contentList ADD COLUMN libCoverImage text"
+            ],
+            [
+                "ALTER TABLE contentList ADD COLUMN multiUrls blob"
+            ]
+        ],
+        "to_v8": [
+            [
+                "ALTER TABLE contentList ADD COLUMN contentUpdatedAt int DEFAULT 0"
+            ]
+        ],
+        "to_v9": [
+            [
+                "ALTER TABLE announcementList ADD COLUMN isTest int"
+            ],
+            [
+                "ALTER TABLE announcementList ADD COLUMN expiry int"
+            ],
+            [
+                "ALTER TABLE announcementList ADD COLUMN senderIcon text"
+            ],
+            [
+                "ALTER TABLE announcementList ADD COLUMN annId text"
+            ]
+        ],
+        "to_v10": [
+            [
+                "ALTER TABLE contentList ADD COLUMN libDescription text"
+            ]
+        ],
+        "to_v11": [
+            [
+                "ALTER TABLE linkList ADD COLUMN type text"
+            ],
+            [
+                "ALTER TABLE linkList ADD COLUMN eResourceId text"
+            ]
+        ],
+        "to_v12": [
+            [
+                "CREATE TABLE IF NOT EXISTS menuItemList (type text, title text,filters text, childMenuItems blob, sortOrder int, containsContent int, id text PRIMARY KEY)"
+            ],
+            [
+                "DROP TABLE contentList"
+            ],
+            [
+                "CREATE TABLE IF NOT EXISTS contentList (id text, title text, type text, url text, publisherId text, publisherName text, isFavorite int, readStatus int, isPreloaded int, isDownloaded int, issn text, eissn text, isbn text, eisbn text, doi text, pcId text, pdfURL text, parent text, menuItemId text, contentType text, contentId text, libCoverImage text, multiUrls blob, contentUpdatedAt int DEFAULT 0, libDescription text,customInsContentId text, PRIMARY KEY(id, menuItemId))"
+            ]
+        ],
+        "to_v13": [
+            [
+                "ALTER TABLE announcementList ADD COLUMN displayType text"
+            ],
+            [
+                "ALTER TABLE announcementList ADD COLUMN callToAction text"
+            ],
+            [
+                "ALTER TABLE announcementList ADD COLUMN announcementImage text"
+            ],
+            [
+                "ALTER TABLE announcementList ADD COLUMN sender text"
+            ]
+        ],
+        "to_v14": [
+            [
+                "ALTER TABLE linkList ADD COLUMN multiUrl blob"
+            ]
+        ],
+        "to_v15": [
+            [
+                "ALTER TABLE menuItemList ADD COLUMN pubAPIFilter"
+            ],
+            [
+                "ALTER TABLE contentList ADD COLUMN isLottieEnabled"
+            ]
+        ],
+        "to_v16": [
+            [
+                "ALTER TABLE linkList ADD COLUMN isLottieEnabled"
+            ]
+        ],
+        "to_v17": [
+            [
+                "ALTER TABLE contentList ADD COLUMN isReprintDeskEnabled"
+            ]
+        ],
+        "to_v18": [
+            [
+                "ALTER TABLE contentList ADD COLUMN s3ImageVersion"
+            ]
+        ],
+        "to_v19": [
+            [
+                "ALTER TABLE searchConfigList ADD COLUMN enablePPA text"
+            ],
+            [
+                "ALTER TABLE searchConfigList ADD COLUMN  ppaConfigId text"
+            ],
+            [
+                "ALTER TABLE searchConfigList ADD COLUMN PPAInjectionConfig text"
+            ],
+            [
+                "ALTER TABLE searchConfigList ADD COLUMN PPAInstituteConfig text"
+            ]
+        ],
+        "to_v20": [
+            [
+                "ALTER TABLE contentList ADD COLUMN instituteTag text"
+            ]
+        ]
+    }
+}

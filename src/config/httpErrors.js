@@ -1,0 +1,82 @@
+import { translate } from '../locales/i18n';
+
+export const httpErrors = [
+  { "statusCode": 400, "shortDesc": translate("400_ERROR_TITLE"), "desc": translate("400_ERROR_DESC"), "imgPath": require('../images/img_http_error_401.webp') },
+  { "statusCode": 401, "shortDesc": translate("401_ERROR_TITLE"), "desc": translate("401_ERROR_DESC"), "imgPath": require('../images/img_http_error_401.webp') },
+  { "statusCode": 402, "shortDesc": translate("402_ERROR_TITLE"), "desc": translate("402_ERROR_DESC"), "imgPath": require('../images/img_http_error_401.webp') },
+  { "statusCode": 403, "shortDesc": translate("403_ERROR_TITLE"), "desc": translate("403_ERROR_DESC"), "imgPath": require('../images/img_http_error_401.webp') },
+  { "statusCode": 404, "shortDesc": translate("404_ERROR_TITLE"), "desc": translate("404_ERROR_DESC"), "imgPath": require('../images/img_http_error_401.webp') },
+  { "statusCode": 405, "shortDesc": translate("405_ERROR_TITLE"), "desc": translate("405_ERROR_DESC"), "imgPath": require('../images/img_http_error_401.webp') },
+  { "statusCode": 406, "shortDesc": translate("406_ERROR_TITLE"), "desc": translate("406_ERROR_DESC"), "imgPath": require('../images/img_http_error_401.webp') },
+  { "statusCode": 407, "shortDesc": translate("407_ERROR_TITLE"), "desc": translate("407_ERROR_DESC") },
+  { "statusCode": 408, "shortDesc": translate("408_ERROR_TITLE"), "desc": translate("408_ERROR_DESC") },
+  { "statusCode": 409, "shortDesc": translate("409_ERROR_TITLE"), "desc": translate("409_ERROR_DESC") },
+  { "statusCode": 410, "shortDesc": translate("410_ERROR_TITLE"), "desc": translate("410_ERROR_DESC") },
+  { "statusCode": 411, "shortDesc": translate("411_ERROR_TITLE"), "desc": translate("411_ERROR_DESC") },
+  { "statusCode": 412, "shortDesc": translate("412_ERROR_TITLE"), "desc": translate("412_ERROR_DESC") },
+  { "statusCode": 413, "shortDesc": translate("413_ERROR_TITLE"), "desc": translate("413_ERROR_DESC") },
+  { "statusCode": 414, "shortDesc": translate("414_ERROR_TITLE"), "desc": translate("414_ERROR_DESC") },
+  { "statusCode": 415, "shortDesc": translate("415_ERROR_TITLE"), "desc": translate("415_ERROR_DESC") },
+  { "statusCode": 416, "shortDesc": translate("416_ERROR_TITLE"), "desc": translate("416_ERROR_DESC") },
+  { "statusCode": 417, "shortDesc": translate("417_ERROR_TITLE"), "desc": translate("417_ERROR_DESC") },
+  { "statusCode": 418, "shortDesc": translate("418_ERROR_TITLE"), "desc": translate("418_ERROR_DESC") },
+  { "statusCode": 421, "shortDesc": translate("421_ERROR_TITLE"), "desc": translate("421_ERROR_DESC") },
+  { "statusCode": 422, "shortDesc": translate("422_ERROR_TITLE"), "desc": translate("422_ERROR_DESC") },
+  { "statusCode": 423, "shortDesc": translate("423_ERROR_TITLE"), "desc": translate("423_ERROR_DESC") },
+  { "statusCode": 425, "shortDesc": translate("425_ERROR_TITLE"), "desc": translate("425_ERROR_DESC") },
+  { "statusCode": 426, "shortDesc": translate("426_ERROR_TITLE"), "desc": translate("426_ERROR_DESC") },
+  { "statusCode": 428, "shortDesc": translate("428_ERROR_TITLE"), "desc": translate("428_ERROR_DESC") },
+  { "statusCode": 429, "shortDesc": translate("429_ERROR_TITLE"), "desc": translate("429_ERROR_DESC") },
+  { "statusCode": 431, "shortDesc": translate("431_ERROR_TITLE"), "desc": translate("431_ERROR_DESC") },
+  { "statusCode": 451, "shortDesc": translate("451_ERROR_TITLE"), "desc": translate("451_ERROR_DESC") },
+  { "statusCode": 500, "shortDesc": translate("500_ERROR_TITLE"), "desc": translate("500_ERROR_DESC") },
+  { "statusCode": 501, "shortDesc": translate("501_ERROR_TITLE"), "desc": translate("501_ERROR_DESC") },
+  { "statusCode": 502, "shortDesc": translate("502_ERROR_TITLE"), "desc": translate("502_ERROR_DESC") },
+  { "statusCode": 503, "shortDesc": translate("503_ERROR_TITLE"), "desc": translate("503_ERROR_DESC") },
+  { "statusCode": 504, "shortDesc": translate("504_ERROR_TITLE"), "desc": translate("504_ERROR_DESC") },
+  { "statusCode": 505, "shortDesc": translate("505_ERROR_TITLE"), "desc": translate("505_ERROR_DESC") },
+  { "statusCode": 506, "shortDesc": translate("506_ERROR_TITLE"), "desc": translate("506_ERROR_DESC") },
+  { "statusCode": 507, "shortDesc": translate("507_ERROR_TITLE"), "desc": translate("507_ERROR_DESC") },
+  { "statusCode": 511, "shortDesc": translate("511_ERROR_TITLE"), "desc": translate("511_ERROR_DESC") },
+  { "statusCode": 520, "shortDesc": translate("520_ERROR_TITLE"), "desc": translate("520_ERROR_DESC") },
+  { "statusCode": 522, "shortDesc": translate("522_ERROR_TITLE"), "desc": translate("522_ERROR_DESC") },
+  { "statusCode": 524, "shortDesc": translate("524_ERROR_TITLE"), "desc": translate("524_ERROR_DESC") }
+]
+
+export const nonHttpErrors = [
+  { "statusCode": -1003, "shortDesc": translate("NSURL_ERROR_1003_TITLE"), "desc": translate("NSURL_ERROR_1003_DESC") },
+  { "statusCode": -1004, "shortDesc": translate("NSURL_ERROR_1004_TITLE"), "desc": translate("NSURL_ERROR_1004_DESC") },
+  { "statusCode": -1008, "shortDesc": translate("NSURL_ERROR_1008_TITLE"), "desc": translate("NSURL_ERROR_1008_DESC") },
+  { "statusCode": -1010, "shortDesc": translate("NSURL_ERROR_1010_TITLE"), "desc": translate("NSURL_ERROR_1010_DESC") },
+  { "statusCode": -1013, "shortDesc": translate("NSURL_ERROR_1013_TITLE"), "desc": translate("NSURL_ERROR_1013_DESC") },
+  { "statusCode": -1007, "shortDesc": translate("NSURL_ERROR_1007_TITLE"), "desc": translate("NSURL_ERROR_1007_DESC") },
+  { "statusCode": -1005, "shortDesc": translate("NSURL_ERROR_1005_TITLE"), "desc": translate("NSURL_ERROR_1005_DESC") },
+  { "statusCode": -1006, "shortDesc": translate("NSURL_ERROR_1006_TITLE"), "desc": translate("NSURL_ERROR_1006_DESC") },
+  { "statusCode": -1009, "shortDesc": translate("NSURL_ERROR_1009_TITLE"), "desc": translate("NSURL_ERROR_1009_DESC") },
+  { "statusCode": -1018, "shortDesc": translate("NSURL_ERROR_1018_TITLE"), "desc": translate("NSURL_ERROR_1018_DESC") },
+  { "statusCode": -1019, "shortDesc": translate("NSURL_ERROR_1009_TITLE"), "desc": translate("NSURL_ERROR_1009_DESC") },
+  { "statusCode": -1020, "shortDesc": translate("NSURL_ERROR_1020_TITLE"), "desc": translate("NSURL_ERROR_1020_DESC") },
+  { "statusCode": -1200, "shortDesc": translate("NSURL_ERROR_1200_TITLE"), "desc": translate("NSURL_ERROR_1200_DESC") },
+  { "statusCode": -2000, "shortDesc": translate("NSURL_ERROR_2000_TITLE"), "desc": translate("NSURL_ERROR_2000_DESC") },
+  { "statusCode": -4, "shortDesc": translate("ERROR_AUTHENTICATION_TITLE"), "desc": translate("ERROR_AUTHENTICATION_DESC") },
+  { "statusCode": -7, "shortDesc": translate("ERROR_IO_TITLE"), "desc": translate("ERROR_IO_DESC") },
+  { "statusCode": -8, "shortDesc": translate("ERROR_TIMEOUT_TITLE"), "desc": translate("ERROR_TIMEOUT_DESC") },
+  { "statusCode": -9, "shortDesc": translate("ERROR_REDIRECT_LOOP_TITLE"), "desc": translate("ERROR_REDIRECT_LOOP_DESC") },
+  { "statusCode": -6, "shortDesc": translate("ERROR_CONNECT_TITLE"), "desc": translate("ERROR_CONNECT_DESC") },
+  { "statusCode": -11, "shortDesc": translate("ERROR_FAILED_SSL_HANDSHAKE_TITLE"), "desc": translate("ERROR_FAILED_SSL_HANDSHAKE_DESC") },
+  { "statusCode": -2, "shortDesc": translate("ERROR_HOST_LOOKUP_TITLE"), "desc": translate("ERROR_HOST_LOOKUP_DESC") },
+  { "statusCode": -5, "shortDesc": translate("ERROR_PROXY_AUTHENTICATION_TITLE"), "desc": translate("ERROR_PROXY_AUTHENTICATION_DESC") },
+  { "statusCode": -1, "shortDesc": translate("ERROR_UNKNOWN_TITLE"), "desc": translate("ERROR_UNKNOWN_DESC") },
+  { "statusCode": -12, "shortDesc": translate("ERROR_BAD_URL_TITLE"), "desc": translate("ERROR_BAD_URL_DESC") },
+  { "statusCode": -14, "shortDesc": translate("ERROR_FILE_NOT_FOUND_TITLE"), "desc": translate("ERROR_FILE_NOT_FOUND_DESC") },
+  { "statusCode": -15, "shortDesc": translate("ERROR_TOO_MANY_REQUESTS_TITLE"), "desc": translate("ERROR_TOO_MANY_REQUESTS_DESC") },
+  { "statusCode": -3, "shortDesc": translate("ERROR_UNSUPPORTED_AUTH_SCHEME_TITLE"), "desc": translate("ERROR_UNSUPPORTED_AUTH_SCHEME_DESC") },
+  { "statusCode": -10, "shortDesc": translate("ERROR_UNSUPPORTED_SCHEME_TITLE"), "desc": translate("ERROR_UNSUPPORTED_SCHEME_DESC") },
+  { "statusCode": 460, "shortDesc": translate("ERROR_NO_PREVIEW_DOWNLOAD"), "desc": translate("ERROR_NO_PREVIEW_DOWNLOAD_DESC") }
+]
+
+
+
+
+
+

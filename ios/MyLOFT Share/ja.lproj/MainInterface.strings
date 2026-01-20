@@ -1,0 +1,21 @@
+
+/* Class = "UILabel"; text = "No items were found for your search"; ObjectID = "9SG-Cc-H1j"; */
+"9SG-Cc-H1j.text" = "No items were found for your search";
+
+/* Class = "UILabel"; text = "ALL TAGS"; ObjectID = "9aH-Yx-8jo"; */
+"9aH-Yx-8jo.text" = "ALL TAGS";
+
+/* Class = "UILabel"; text = "No Search Results Found"; ObjectID = "B8n-u1-xUn"; */
+"B8n-u1-xUn.text" = "No Search Results Found";
+
+/* Class = "UILabel"; text = "ALL TAGS"; ObjectID = "REc-it-Dk2"; */
+"REc-it-Dk2.text" = "ALL TAGS";
+
+/* Class = "UILabel"; text = "To save this library subscribed article , please open it in MyLOFT"; ObjectID = "cwL-MF-KSZ"; */
+"cwL-MF-KSZ.text" = "To save this library subscribed article , please open it in MyLOFT";
+
+/* Class = "UITextField"; placeholder = "Select or enter a tag..."; ObjectID = "fdu-aU-o8z"; */
+"fdu-aU-o8z.placeholder" = "Select or enter a tag...";
+
+/* Class = "UITextField"; placeholder = "Select or enter a tag..."; ObjectID = "mi3-8t-0WY"; */
+"mi3-8t-0WY.placeholder" = "Select or enter a tag...";

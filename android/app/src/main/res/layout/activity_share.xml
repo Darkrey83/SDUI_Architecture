@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_alignParentTop="true"
+    android:layout_centerHorizontal="true"
+    android:clipToPadding="false"
+    >
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="30dp"
+        xmlns:android="http://schemas.android.com/apk/res/android">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/capsule"
+            android:background="@drawable/capsule_shape"
+            android:paddingLeft="15dip"
+            android:paddingRight="15dip"
+            android:layout_marginTop="10dip"
+            android:layout_marginBottom="10dip"
+            android:elevation="6dp"
+            android:layout_centerHorizontal="true"
+            android:visibility="invisible"
+            >
+
+            <TextView
+                android:id="@+id/collection"
+                android:textSize="24dip"
+                android:textColor="@color/iconColor"
+                android:layout_width="40.0dip"
+                android:layout_height="40.0dip"
+                android:layout_margin="6.0dip"
+                android:text="@string/icon_collections"
+                android:scaleType="center"
+                android:textAlignment="center"
+                android:gravity="center"
+                android:layout_centerInParent="true"
+                android:visibility="visible" />
+
+            <View
+                android:layout_width="1dip"
+                android:layout_height="fill_parent"
+                android:layout_marginLeft="10dip"
+                android:layout_marginRight="10dip"
+                android:background="@color/vertical_line" />
+
+            <ImageView
+                android:id="@+id/myloft"
+                android:layout_width="40.0dip"
+                android:layout_height="40.0dip"
+                android:layout_margin="6.0dip"
+                android:padding="6dip"
+                android:src="@drawable/myloft"
+                android:layout_centerInParent="true"
+                android:visibility="visible"/>
+            <!--<ImageView android:id="@+id/tag" android:paddingLeft="11.0dip" android:paddingTop="15.0dip" android:paddingRight="11.0dip" android:paddingBottom="13.0dip"  android:layout_width="55.0dip" android:layout_height="55.0dip" android:layout_margin="6.0dip" android:src="@drawable/tag_icon" android:scaleType="center" android:layout_toLeftOf="@+id/myloft" android:layout_centerInParent="true" android:layout_centerVertical="true" android:visibility="invisible" />-->
+            <View
+                android:layout_width="1dip"
+                android:layout_height="fill_parent"
+                android:layout_marginLeft="10dip"
+                android:layout_marginRight="10dip"
+                android:background="@color/vertical_line" />
+
+            <TextView
+                android:id="@+id/tag"
+                android:textSize="24dip"
+                android:textColor="@color/iconColor"
+                android:layout_width="40.0dip"
+                android:layout_height="40.0dip"
+                android:layout_margin="6.0dip"
+                android:text="@string/icon_add_tag"
+                android:scaleType="center"
+                android:textAlignment="center"
+                android:gravity="center"
+                android:layout_centerInParent="true"
+                android:visibility="visible" />
+        </LinearLayout>
+        <!--<ImageView android:id="@+id/tag" android:background="@drawable/round_image"  android:layout_width="55.0dip" android:layout_height="55.0dip" android:src="@drawable/tag_icon" android:scaleType="center" android:layout_toLeftOf="@+id/myloft" android:layout_centerInParent="true" android:layout_centerVertical="true" android:visibility="invisible" />-->
+        <!--<ImageView android:id="@+id/myloft" android:background="@drawable/round_image_myloft" android:paddingLeft="11.0dip" android:paddingTop="15.0dip" android:paddingRight="11.0dip" android:paddingBottom="13.0dip" android:layout_width="77.0dip" android:layout_height="77.0dip" android:layout_margin="6.0dip" android:src="@drawable/myloft" android:layout_centerInParent="true" android:visibility="invisible"/>-->
+    </RelativeLayout>
+</FrameLayout>

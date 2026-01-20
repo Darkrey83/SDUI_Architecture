@@ -1,0 +1,39 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+         <item name="android:forceDarkAllowed">false</item>
+         <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+    </style>
+
+    <style name="MyLOFTThemeTranslucent" parent="CustomTheme">
+	<!-- <item name="android:windowTranslucentStatus">true</item>
+	<item name="android:windowTranslucentNavigation">true</item> -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="CustomTheme" parent="Theme.AppCompat.Light">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/headerBg</item>
+        <item name="colorPrimaryDark">@color/headerBgDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+		<item name="android:statusBarColor">@color/headerBgDark</item>
+		<item name="android:windowLightStatusBar">true</item>
+    </style>
+	
+	<style name="WhiteTheme" parent="Theme.AppCompat.Light">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/headerBg</item>
+        <item name="colorPrimaryDark">@color/headerBgDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+		<item name="android:statusBarColor">@color/headerBgDark</item>
+		<item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+
+</resources>

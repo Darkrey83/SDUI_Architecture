@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14313.18" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="ObA-dk-sSI">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14283.14"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Image-->
+        <scene sceneID="7MM-of-jgj">
+            <objects>
+                <viewController title="Image" id="ObA-dk-sSI" customClass="ActionViewController" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="zMn-AG-sqS">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="3YV-GA-tED">
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Dbh-xv-VXY" customClass="CapsuleButton">
+                                <rect key="frame" x="157.5" y="507" width="60" height="60"/>
+                                <subviews>
+                                    <view userInteractionEnabled="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zwg-HF-L4C" customClass="MLButton">
+                                        <rect key="frame" x="7" y="7.5" width="45" height="45"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="45" id="Uqp-eB-9XC"/>
+                                            <constraint firstAttribute="width" constant="45" id="s0L-3K-hbU"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="boolean" keyPath="shouldAddLogo" value="YES"/>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <imageView hidden="YES" userInteractionEnabled="NO" alpha="0.0" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="myloft-word" translatesAutoresizingMaskIntoConstraints="NO" id="gsY-AN-OLV">
+                                        <rect key="frame" x="-20" y="19.5" width="70" height="25"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="70" id="E1s-PJ-msh"/>
+                                            <constraint firstAttribute="height" constant="25" id="Zug-YA-I0M"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="gsY-AN-OLV" firstAttribute="centerY" secondItem="Dbh-xv-VXY" secondAttribute="centerY" constant="2" id="2nc-5S-NTD"/>
+                                    <constraint firstItem="zwg-HF-L4C" firstAttribute="centerY" secondItem="Dbh-xv-VXY" secondAttribute="centerY" id="6Al-3G-TzC"/>
+                                    <constraint firstItem="zwg-HF-L4C" firstAttribute="leading" secondItem="Dbh-xv-VXY" secondAttribute="leading" constant="7" id="K9h-xi-xIT"/>
+                                    <constraint firstAttribute="width" constant="60" id="aPF-l4-8O2"/>
+                                    <constraint firstAttribute="trailing" secondItem="gsY-AN-OLV" secondAttribute="trailing" constant="10" id="jR0-gc-rRt"/>
+                                    <constraint firstAttribute="height" constant="60" id="pNO-Og-7ov"/>
+                                </constraints>
+                                <connections>
+                                    <outlet property="btnLogo" destination="zwg-HF-L4C" id="Xtq-Tm-YXF"/>
+                                    <outlet property="wordMark" destination="gsY-AN-OLV" id="uBs-Ac-uwf"/>
+                                </connections>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="3YV-GA-tED" firstAttribute="top" secondItem="zMn-AG-sqS" secondAttribute="top" id="21Q-Z5-XWF"/>
+                            <constraint firstItem="3YV-GA-tED" firstAttribute="leading" secondItem="VVe-Uw-JpX" secondAttribute="leading" id="8Oj-Ig-uIA"/>
+                            <constraint firstItem="3YV-GA-tED" firstAttribute="trailing" secondItem="VVe-Uw-JpX" secondAttribute="trailing" id="Fep-YY-aaa"/>
+                            <constraint firstItem="VVe-Uw-JpX" firstAttribute="bottom" secondItem="Dbh-xv-VXY" secondAttribute="bottom" constant="100" id="Lz3-oO-cCC"/>
+                            <constraint firstItem="3YV-GA-tED" firstAttribute="bottom" secondItem="VVe-Uw-JpX" secondAttribute="bottom" id="hnT-KT-LGD"/>
+                            <constraint firstItem="Dbh-xv-VXY" firstAttribute="centerX" secondItem="VVe-Uw-JpX" secondAttribute="centerX" id="p1v-hB-jfO"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="VVe-Uw-JpX"/>
+                    </view>
+                    <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+                    <connections>
+                        <outlet property="hoveringButton" destination="Dbh-xv-VXY" id="aq0-sk-kWz"/>
+                        <outlet property="view" destination="zMn-AG-sqS" id="Qma-de-2ek"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="X47-rx-isc" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-156" y="125.4872563718141"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="myloft-word" width="97" height="27"/>
+    </resources>
+</document>

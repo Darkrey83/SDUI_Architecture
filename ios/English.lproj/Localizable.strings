@@ -1,0 +1,92 @@
+/*
+  Localizable.strings
+  MyLOFT
+
+  Created by Mrugrajsinh Vansadia on 03/07/20.
+  Copyright © 2020 Facebook. All rights reserved.
+*/
+
+/* No comment provided by engineer. */
+"Cellular" = "Cellular";
+
+/* No comment provided by engineer. */
+"No Connection" = "No Connection";
+
+/* No comment provided by engineer. */
+"WiFi" = "WiFi";
+
+"Close" = "Close";
+
+"Ok" = "Ok";
+
+"Cancel" = "Cancel";
+
+"Highlighted Text" = "Highlighted Text";
+
+"Add Tags" = "Add Tags";
+
+"Delete" = "Delete";
+
+"Listen(TTS)" = "Listen(TTS)";
+
+"Copy" = "Copy";
+
+"Are you sure you want to delete this Article?" = "Are you sure you want to Delete this Article?";
+
+"Delete Article?" = "Delete Article?";
+
+"Define" = "Define";
+
+"Highlight" = "Highlight";
+
+"Search" = "Search";
+
+"Add Tags" = "Add Tags";
+
+
+
+"ALL TAGS" = "ALL TAGS";
+
+"No Search Results Found" = "No Search Results Found";
+
+"To save this library subscribed article , please open it in MyLOFT" = "To save this library subscribed article , please open it in MyLOFT";
+
+"Select or enter a tag..."="Select or enter a tag...";
+
+"No items were found for your search" = "No items were found for your search";
+
+"DELETE"= "DELETE";
+
+"CANCEL"="CANCEL";
+
+"Highlight content for later reference"="Highlight content for later reference";
+
+"Are you sure you want to Delete this Article"="Are you sure you want to Delete this Article";
+
+"Outlines"="Outlines";
+
+"No Search Results Found"="No Search Results Found";
+
+"No Highlighted Text"="No Highlighted Text";
+
+
+"add new tag" = "Add New Tag";
+
+"No Tags Found" = "No Tags Found";
+
+"Tag your saved articles to organise and find them easily" = "Tag your saved articles to organise and find them easily";
+
+
+"No item was found matching your search"="No item was found matching your search";
+
+"Text copied to Clipboard"="Text copied to Clipboard";
+
+"Open in"="Open in";
+
+"You can't use < > = {} % * + / \\ [] × ÷ ± ∓"="You can't use < > = {} % * + / \\ [] × ÷ ± ∓";
+"Options"="Options";
+"Tags in use"="Tags in use";
+
+"Delete Highlight"="Delete Highlight";
+"Are you sure you want to delete this Highlight?"="Are you sure you want to delete this Highlight?";
+

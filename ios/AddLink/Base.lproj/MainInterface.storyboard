@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14313.18" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="leA-42-BhF">
+    <device id="retina4_7" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14283.14"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Share View Controller-->
+        <scene sceneID="ceB-am-kn3">
+            <objects>
+                <viewController id="j1y-V4-xli" customClass="ShareViewController" sceneMemberID="viewController">
+                    <view key="view" opaque="NO" contentMode="scaleToFill" id="wbc-yd-nQP">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" red="0.0" green="0.0" blue="0.0" alpha="0.0" colorSpace="custom" customColorSpace="sRGB"/>
+                        <viewLayoutGuide key="safeArea" id="1Xd-am-t49"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CEy-Cv-SGf" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-159" y="124"/>
+        </scene>
+        <!--Image-->
+        <scene sceneID="kK3-6H-eEz">
+            <objects>
+                <viewController title="Image" id="leA-42-BhF" customClass="ActionViewController" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="c9l-pe-pgf">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="tia-Y0-1xy">
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="QEe-Qy-6nY" customClass="CapsuleButton">
+                                <rect key="frame" x="157.5" y="507" width="60" height="60"/>
+                                <subviews>
+                                    <view userInteractionEnabled="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="s3W-ZC-7ww" customClass="MLButton">
+                                        <rect key="frame" x="7" y="7.5" width="45" height="45"/>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="45" id="DZA-Te-CqM"/>
+                                            <constraint firstAttribute="width" constant="45" id="xuC-kd-7ea"/>
+                                        </constraints>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="boolean" keyPath="shouldAddLogo" value="YES"/>
+                                        </userDefinedRuntimeAttributes>
+                                    </view>
+                                    <imageView hidden="YES" userInteractionEnabled="NO" alpha="0.0" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="myloft-word" translatesAutoresizingMaskIntoConstraints="NO" id="Hc3-G8-rdw">
+                                        <rect key="frame" x="-20" y="19.5" width="70" height="25"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="25" id="9u8-Mz-Ou7"/>
+                                            <constraint firstAttribute="width" constant="70" id="qys-VG-1Sf"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstItem="Hc3-G8-rdw" firstAttribute="centerY" secondItem="QEe-Qy-6nY" secondAttribute="centerY" constant="2" id="DTN-9Q-od6"/>
+                                    <constraint firstAttribute="width" constant="60" id="NSj-zH-vbs"/>
+                                    <constraint firstItem="s3W-ZC-7ww" firstAttribute="leading" secondItem="QEe-Qy-6nY" secondAttribute="leading" constant="7" id="VsK-2b-rDR"/>
+                                    <constraint firstItem="s3W-ZC-7ww" firstAttribute="centerY" secondItem="QEe-Qy-6nY" secondAttribute="centerY" id="grf-sW-ZKv"/>
+                                    <constraint firstAttribute="height" constant="60" id="qug-8A-dhh"/>
+                                    <constraint firstAttribute="trailing" secondItem="Hc3-G8-rdw" secondAttribute="trailing" constant="10" id="sjn-kq-YYx"/>
+                                </constraints>
+                                <connections>
+                                    <outlet property="btnLogo" destination="s3W-ZC-7ww" id="iNG-Uq-OL7"/>
+                                    <outlet property="wordMark" destination="Hc3-G8-rdw" id="nxE-0S-NgE"/>
+                                </connections>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="tia-Y0-1xy" firstAttribute="bottom" secondItem="oca-tf-Mx5" secondAttribute="bottom" id="0se-ek-nnn"/>
+                            <constraint firstItem="oca-tf-Mx5" firstAttribute="bottom" secondItem="QEe-Qy-6nY" secondAttribute="bottom" constant="100" id="CVL-DQ-c1I"/>
+                            <constraint firstItem="tia-Y0-1xy" firstAttribute="leading" secondItem="oca-tf-Mx5" secondAttribute="leading" id="ZPj-co-NbG"/>
+                            <constraint firstItem="QEe-Qy-6nY" firstAttribute="centerX" secondItem="oca-tf-Mx5" secondAttribute="centerX" id="cJq-tN-TRU"/>
+                            <constraint firstItem="tia-Y0-1xy" firstAttribute="top" secondItem="c9l-pe-pgf" secondAttribute="top" id="eJk-at-fAD"/>
+                            <constraint firstItem="tia-Y0-1xy" firstAttribute="trailing" secondItem="oca-tf-Mx5" secondAttribute="trailing" id="pey-eu-ix2"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="oca-tf-Mx5"/>
+                    </view>
+                    <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+                    <size key="freeformSize" width="0.0" height="0.0"/>
+                    <connections>
+                        <outlet property="btnWidth" destination="NSj-zH-vbs" id="ac4-nG-PV0"/>
+                        <outlet property="hoveringButton" destination="QEe-Qy-6nY" id="1f3-rp-tQo"/>
+                        <outlet property="view" destination="c9l-pe-pgf" id="pdT-pf-Phi"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dKw-qn-4pb" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="961" y="124"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="myloft-word" width="97" height="27"/>
+    </resources>
+</document>

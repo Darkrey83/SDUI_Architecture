@@ -1,0 +1,81 @@
+/*
+  Localizable.strings
+  MyLOFT
+
+  Created by Mrugrajsinh Vansadia on 03/07/20.
+  Copyright © 2020 Facebook. All rights reserved.
+*/
+
+/* No comment provided by engineer. */
+"Cellular" = "Cellular";
+
+/* No comment provided by engineer. */
+"No Connection" = "低速或无网络连接";
+
+/* No comment provided by engineer. */
+"WiFi" = "WiFi";
+
+"Close" = "Close";
+
+"Ok" = "确认";
+
+"Cancel" = "取消";
+
+"Highlighted Text" = "高亮标记文本";
+
+"Add Tags" = "添加标签";
+
+"Delete" = "删除";
+
+"Listen(TTS)" = "聆听（TTS)";
+
+"Copy" = "Copy";
+
+"Are you sure you want to delete this Article?" = "是否确认删除这篇文章?";
+
+"Delete Article?" = "删除文章";
+
+"Define" = "Define";
+
+"Highlight" = "Highlight";
+
+"Search" = "搜索";
+
+"Add Tags" = "全部标签";
+
+
+"ALL TAGS" = "全部标签";
+
+"No Search Results Found" = "未找到搜索结果";
+"To save this library subscribed article, please open it in MyLOFT" = "要保存此图书馆订阅的文章，请在 MyLOFT 中打开它";
+
+"Select or enter a tag..."="选择或输入标签";
+
+"No items were found for your search" = "我们无法找到符合搜索内容的标签";
+
+"DELETE"= "删除";
+
+"CANCEL"="取消";
+
+"Highlight content for later reference"="未找到电子书!";
+
+"Are you sure you want to Delete this Article"="是否确认删除这篇文章？";
+
+"Outlines" = "大纲";
+"No Search Results Found" = "未找到搜索结果" ;
+
+"No Highlighted Text" = "无高亮显示内容";
+"add new tag" = "添加新的标签";
+"No Tags Found" = "未找到标签";
+"Tag your saved articles to organise and find them easily" = "为您保存的文章添加标签，以便更容易地组织和查找它们";
+"No item was found matching your search" = "未找到与您的搜索匹配的项目";
+"Text copied to Clipboard"="文字已复制到剪贴板";
+
+ "Open in"="打开";
+
+"You can't use < > = {} % * + / \\ [] × ÷ ± ∓"="Y你不能使用 < > = {} % * + / \ [] × ÷ ± ∓";
+"Options" = "选项";
+"Tags in use" = "正在使用的标签";
+
+"Delete Highlight"="删除高亮显示";
+"Are you sure you want to delete this Highlight?"="确定删除这个高亮显示？";

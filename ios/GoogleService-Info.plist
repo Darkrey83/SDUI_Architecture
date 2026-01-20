@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>AD_UNIT_ID_FOR_BANNER_TEST</key>
+	<string>ca-app-pub-3940256099942544/2934735716</string>
+	<key>AD_UNIT_ID_FOR_INTERSTITIAL_TEST</key>
+	<string>ca-app-pub-3940256099942544/4411468910</string>
+	<key>CLIENT_ID</key>
+	<string>407050777081-amj54u155dvjoms0hbcbp4e2n91c7496.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.407050777081-amj54u155dvjoms0hbcbp4e2n91c7496</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>407050777081-g824b9r28s525sf5usfhos063rvj5lbv.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDHZBPloclod7hwi_ERPY476q4Cs289I5Y</string>
+	<key>GCM_SENDER_ID</key>
+	<string>407050777081</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.eclat.ios.myloft</string>
+	<key>PROJECT_ID</key>
+	<string>myloft-9cce6</string>
+	<key>STORAGE_BUCKET</key>
+	<string>myloft-9cce6.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<true/>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false/>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true/>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true/>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:407050777081:ios:effad1c5f28b78ba</string>
+	<key>DATABASE_URL</key>
+	<string>https://myloft-9cce6.firebaseio.com</string>
+</dict>
+</plist>

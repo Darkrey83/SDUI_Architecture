@@ -1,0 +1,2609 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1063E2FE0C6B4787A3429E7E /* Mulish-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D6ADEAB47C37417FB1A31D32 /* Mulish-ExtraBold.ttf */; };
+		13B07FBC1A68108700A75B9A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		14381FC5251248F10018BDD9 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 14381FC4251248F10018BDD9 /* LaunchScreen.storyboard */; };
+		2C3D449A10E44B0C978CE8C8 /* Mulish-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DF26D6810DE64D258D5BC926 /* Mulish-SemiBoldItalic.ttf */; };
+		2D0AE057423DB425BA730AB1 /* Pods_AddLink.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FE645012E3B5EDC6ED917618 /* Pods_AddLink.framework */; };
+		4C8664D4DB3131111B16E82E /* Pods_MyLOFT_VPN.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 48F716E4760E5722F6169A72 /* Pods_MyLOFT_VPN.framework */; };
+		50A96867BFDC4B5EA3C60655 /* Mulish-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4F4CF1B77B754D18B3A2D737 /* Mulish-Medium.ttf */; };
+		6C9ED86BE81F4F0C8E0F5E77 /* Mulish-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DC0D236A669E434A8936A1E7 /* Mulish-Bold.ttf */; };
+		75AB72D0FD63369E6F8E907C /* Pods_MyLOFT_Share.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 14BEC807B7BE9F45599972ED /* Pods_MyLOFT_Share.framework */; };
+		99A6CEFF0173411DB06F82E3 /* Mulish-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C7047AEC67A54C0185631BE4 /* Mulish-ExtraLight.ttf */; };
+		9CE99DDF181C47E48DB7471D /* Mulish-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C68ADD85DC0D49FA89D71844 /* Mulish-Regular.ttf */; };
+		A421376A2A8E34BF0011D8F2 /* StringWidthModule.m in Sources */ = {isa = PBXBuildFile; fileRef = A42137692A8E34BF0011D8F2 /* StringWidthModule.m */; };
+		A45C77EB2A67CA1A00E40E65 /* FlowLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = A49F526C2A67BCA1004B6ABA /* FlowLayout.m */; };
+		A45C77EC2A67CA1D00E40E65 /* TagCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A49F52622A67A523004B6ABA /* TagCell.m */; };
+		A47CB5872AB2FE3B009F1BDD /* ThemeManager.m in Sources */ = {isa = PBXBuildFile; fileRef = A47CB5862AB2FE3B009F1BDD /* ThemeManager.m */; };
+		A47CB5882AB2FE3B009F1BDD /* ThemeManager.m in Sources */ = {isa = PBXBuildFile; fileRef = A47CB5862AB2FE3B009F1BDD /* ThemeManager.m */; };
+		A47CB5892AB2FE3B009F1BDD /* ThemeManager.m in Sources */ = {isa = PBXBuildFile; fileRef = A47CB5862AB2FE3B009F1BDD /* ThemeManager.m */; };
+		A47CB58A2AB2FE3B009F1BDD /* ThemeManager.m in Sources */ = {isa = PBXBuildFile; fileRef = A47CB5862AB2FE3B009F1BDD /* ThemeManager.m */; };
+		A49F52662A67A523004B6ABA /* TagCell.m in Sources */ = {isa = PBXBuildFile; fileRef = A49F52622A67A523004B6ABA /* TagCell.m */; };
+		A49F526D2A67BCA1004B6ABA /* FlowLayout.m in Sources */ = {isa = PBXBuildFile; fileRef = A49F526C2A67BCA1004B6ABA /* FlowLayout.m */; };
+		A4AA589B2AB46C2900DBFA63 /* UIView+Gradient.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA589A2AB46C2900DBFA63 /* UIView+Gradient.m */; };
+		A4AA589C2AB46C2900DBFA63 /* UIView+Gradient.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA589A2AB46C2900DBFA63 /* UIView+Gradient.m */; };
+		A4AA589D2AB46C2900DBFA63 /* UIView+Gradient.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA589A2AB46C2900DBFA63 /* UIView+Gradient.m */; };
+		A4AA589E2AB46C2900DBFA63 /* UIView+Gradient.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA589A2AB46C2900DBFA63 /* UIView+Gradient.m */; };
+		A4AA58A12AB47FC500DBFA63 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58A02AB47FC500DBFA63 /* UIColor+Hex.m */; };
+		A4AA58A22AB47FC500DBFA63 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58A02AB47FC500DBFA63 /* UIColor+Hex.m */; };
+		A4AA58A32AB47FC500DBFA63 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58A02AB47FC500DBFA63 /* UIColor+Hex.m */; };
+		A4AA58A42AB47FC500DBFA63 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58A02AB47FC500DBFA63 /* UIColor+Hex.m */; };
+		A4AA58B42AB84BC300DBFA63 /* UIView+Gradient.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58B22AB84BC300DBFA63 /* UIView+Gradient.m */; };
+		A4AA58B52AB84BC300DBFA63 /* UIView+Gradient.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58B22AB84BC300DBFA63 /* UIView+Gradient.m */; };
+		A4AA58B62AB84BC300DBFA63 /* UIView+Gradient.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58B22AB84BC300DBFA63 /* UIView+Gradient.m */; };
+		A4AA58B72AB84BC300DBFA63 /* UIView+Gradient.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58B22AB84BC300DBFA63 /* UIView+Gradient.m */; };
+		A4AA58BA2AB84BD700DBFA63 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58B92AB84BD700DBFA63 /* UIColor+Hex.m */; };
+		A4AA58BB2AB84BD700DBFA63 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58B92AB84BD700DBFA63 /* UIColor+Hex.m */; };
+		A4AA58BC2AB84BD700DBFA63 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58B92AB84BD700DBFA63 /* UIColor+Hex.m */; };
+		A4AA58BD2AB84BD700DBFA63 /* UIColor+Hex.m in Sources */ = {isa = PBXBuildFile; fileRef = A4AA58B92AB84BD700DBFA63 /* UIColor+Hex.m */; };
+		A4E575722A67FD8700BA6E73 /* CustomUIView.m in Sources */ = {isa = PBXBuildFile; fileRef = A4E575712A67FD8700BA6E73 /* CustomUIView.m */; };
+		B10B5A2B1BDE4D168C5E4DD6 /* Mulish-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A1237C83BE254363A68A1766 /* Mulish-Black.ttf */; };
+		B87FF3C7F08D4B4F8817E8E1 /* index.js in Resources */ = {isa = PBXBuildFile; fileRef = 5C49977625484681B7113BFD /* index.js */; };
+		BB72A9E961F64F6C8DB67552 /* Mulish-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 10775747C8564E69B271DFBD /* Mulish-Light.ttf */; };
+		C4DEFDFB2A164D8100F9699F /* assets in Resources */ = {isa = PBXBuildFile; fileRef = F43E728022CDD8D60008A5BE /* assets */; };
+		C88CED2D6C704688BD53DD40 /* Mulish-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E468B01A558C441193F88793 /* Mulish-SemiBold.ttf */; };
+		CBB72D5DE062EE339B0D9DE0 /* Pods_MyLOFT.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 206F14FC241B507C353DE76F /* Pods_MyLOFT.framework */; };
+		F40C6E8E247C17950045B48E /* exportFileSupport.json in Resources */ = {isa = PBXBuildFile; fileRef = F40C6E8D247C17950045B48E /* exportFileSupport.json */; };
+		F40F1C1B21D7A54C0051897E /* MVVPNManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F491DF3821D656340030C760 /* MVVPNManager.m */; };
+		F40F1C5921D7A5500051897E /* MVProxyConfigModel.m in Sources */ = {isa = PBXBuildFile; fileRef = F491DF3921D656340030C760 /* MVProxyConfigModel.m */; };
+		F40F1C5A21D7A56B0051897E /* NEKitRule.conf in Resources */ = {isa = PBXBuildFile; fileRef = F491DF3721D656340030C760 /* NEKitRule.conf */; };
+		F40F1C7E21D7A93B0051897E /* MVVPNManagerAppHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = F40F1C7D21D7A93B0051897E /* MVVPNManagerAppHelper.m */; };
+		F40F1CC021D7C5190051897E /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F40F1CBF21D7C5190051897E /* NetworkExtension.framework */; };
+		F411545921C0D82D00B5D6BD /* PacketTunnelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F411545821C0D82D00B5D6BD /* PacketTunnelProvider.swift */; };
+		F411545E21C0D82D00B5D6BD /* MyLOFT VPN.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F411545621C0D82D00B5D6BD /* MyLOFT VPN.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F411DB3E2165FA3500F5FEB6 /* ShareViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F411DB3D2165FA3500F5FEB6 /* ShareViewController.m */; };
+		F411DB412165FA3500F5FEB6 /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F411DB3F2165FA3500F5FEB6 /* MainInterface.storyboard */; };
+		F411DB452165FA3500F5FEB6 /* AddLink.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F411DB3A2165FA3500F5FEB6 /* AddLink.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F411DB4A2165FDA400F5FEB6 /* ActionViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F4413E2A2139591B0023C632 /* ActionViewController.m */; };
+		F411DB4B2165FEC500F5FEB6 /* CapsuleButton.m in Sources */ = {isa = PBXBuildFile; fileRef = F423D12721032CA900F60468 /* CapsuleButton.m */; };
+		F411DB4C2165FECF00F5FEB6 /* SharedUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = F4A90A4F2112EB73003D6D31 /* SharedUtils.m */; };
+		F411DB4D2165FEDA00F5FEB6 /* ExtToast+UIView.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148DD208727A20089D996 /* ExtToast+UIView.m */; };
+		F411DB4E2165FEE500F5FEB6 /* NetworkHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = F432B7F12105D91400C536CC /* NetworkHandler.m */; };
+		F411DB4F2165FEEF00F5FEB6 /* NSString+URLExtractor.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148D8208727A10089D996 /* NSString+URLExtractor.m */; };
+		F411DB502165FF7C00F5FEB6 /* AFURLResponseSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4C2101B01D009A9429 /* AFURLResponseSerialization.m */; };
+		F411DB512165FF7C00F5FEB6 /* AFHTTPSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4D2101B01D009A9429 /* AFHTTPSessionManager.m */; };
+		F411DB522165FF7C00F5FEB6 /* AFURLSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4F2101B01D009A9429 /* AFURLSessionManager.m */; };
+		F411DB532165FF7C00F5FEB6 /* AFURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD502101B01D009A9429 /* AFURLRequestSerialization.m */; };
+		F411DB542165FF7C00F5FEB6 /* AFNetworkReachabilityManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD522101B01D009A9429 /* AFNetworkReachabilityManager.m */; };
+		F411DB552165FF7C00F5FEB6 /* AFSecurityPolicy.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD532101B01D009A9429 /* AFSecurityPolicy.m */; };
+		F411DB562165FFD000F5FEB6 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		F411DB572166002A00F5FEB6 /* MLButton.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD9221022003009A9429 /* MLButton.m */; };
+		F414F8162191B8A20039A6C1 /* NativeReachability.m in Sources */ = {isa = PBXBuildFile; fileRef = F414F7DA2191B8A10039A6C1 /* NativeReachability.m */; };
+		F414F8192191C4440039A6C1 /* NativeReachabilityModule.m in Sources */ = {isa = PBXBuildFile; fileRef = F414F8182191C4430039A6C1 /* NativeReachabilityModule.m */; };
+		F415614121DF93F4007B6677 /* PSWebSocketInflater.m in Sources */ = {isa = PBXBuildFile; fileRef = F415612E21DF93F3007B6677 /* PSWebSocketInflater.m */; };
+		F415614221DF93F4007B6677 /* PSWebSocketInflater.m in Sources */ = {isa = PBXBuildFile; fileRef = F415612E21DF93F3007B6677 /* PSWebSocketInflater.m */; };
+		F415614321DF93F4007B6677 /* PSWebSocketInflater.m in Sources */ = {isa = PBXBuildFile; fileRef = F415612E21DF93F3007B6677 /* PSWebSocketInflater.m */; };
+		F415614421DF93F4007B6677 /* PSWebSocketDeflater.m in Sources */ = {isa = PBXBuildFile; fileRef = F415612F21DF93F3007B6677 /* PSWebSocketDeflater.m */; };
+		F415614521DF93F4007B6677 /* PSWebSocketDeflater.m in Sources */ = {isa = PBXBuildFile; fileRef = F415612F21DF93F3007B6677 /* PSWebSocketDeflater.m */; };
+		F415614621DF93F4007B6677 /* PSWebSocketDeflater.m in Sources */ = {isa = PBXBuildFile; fileRef = F415612F21DF93F3007B6677 /* PSWebSocketDeflater.m */; };
+		F415614721DF93F4007B6677 /* PSWebSocketUTF8Decoder.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613221DF93F3007B6677 /* PSWebSocketUTF8Decoder.m */; };
+		F415614821DF93F4007B6677 /* PSWebSocketUTF8Decoder.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613221DF93F3007B6677 /* PSWebSocketUTF8Decoder.m */; };
+		F415614921DF93F4007B6677 /* PSWebSocketUTF8Decoder.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613221DF93F3007B6677 /* PSWebSocketUTF8Decoder.m */; };
+		F415614A21DF93F4007B6677 /* PSWebSocketDriver.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613621DF93F3007B6677 /* PSWebSocketDriver.m */; };
+		F415614B21DF93F4007B6677 /* PSWebSocketDriver.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613621DF93F3007B6677 /* PSWebSocketDriver.m */; };
+		F415614C21DF93F4007B6677 /* PSWebSocketDriver.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613621DF93F3007B6677 /* PSWebSocketDriver.m */; };
+		F415614D21DF93F4007B6677 /* PSWebSocketBuffer.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613721DF93F3007B6677 /* PSWebSocketBuffer.m */; };
+		F415614E21DF93F4007B6677 /* PSWebSocketBuffer.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613721DF93F3007B6677 /* PSWebSocketBuffer.m */; };
+		F415614F21DF93F4007B6677 /* PSWebSocketBuffer.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613721DF93F3007B6677 /* PSWebSocketBuffer.m */; };
+		F415615021DF93F4007B6677 /* PSWebSocketNetworkThread.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613B21DF93F3007B6677 /* PSWebSocketNetworkThread.m */; };
+		F415615121DF93F4007B6677 /* PSWebSocketNetworkThread.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613B21DF93F3007B6677 /* PSWebSocketNetworkThread.m */; };
+		F415615221DF93F4007B6677 /* PSWebSocketNetworkThread.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613B21DF93F3007B6677 /* PSWebSocketNetworkThread.m */; };
+		F415615321DF93F4007B6677 /* PSWebSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613E21DF93F3007B6677 /* PSWebSocket.m */; };
+		F415615421DF93F4007B6677 /* PSWebSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613E21DF93F3007B6677 /* PSWebSocket.m */; };
+		F415615521DF93F4007B6677 /* PSWebSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = F415613E21DF93F3007B6677 /* PSWebSocket.m */; };
+		F415615621DF93F4007B6677 /* PSWebSocketServer.m in Sources */ = {isa = PBXBuildFile; fileRef = F415614021DF93F3007B6677 /* PSWebSocketServer.m */; };
+		F415615721DF93F4007B6677 /* PSWebSocketServer.m in Sources */ = {isa = PBXBuildFile; fileRef = F415614021DF93F3007B6677 /* PSWebSocketServer.m */; };
+		F415615821DF93F4007B6677 /* PSWebSocketServer.m in Sources */ = {isa = PBXBuildFile; fileRef = F415614021DF93F3007B6677 /* PSWebSocketServer.m */; };
+		F418411221E4982D00C048E6 /* DialogBoxVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F418411121E4982D00C048E6 /* DialogBoxVC.m */; };
+		F41DC67E227B1EB00007F485 /* Lato-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F41DC637227B1EB00007F485 /* Lato-Regular.ttf */; };
+		F41DC67F227B1EB00007F485 /* PlayfairDisplay-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F41DC67A227B1EB00007F485 /* PlayfairDisplay-Black.ttf */; };
+		F41DC680227B1EB00007F485 /* Lato-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F41DC67B227B1EB00007F485 /* Lato-Bold.ttf */; };
+		F41DC681227B1EB00007F485 /* Lora-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F41DC67C227B1EB00007F485 /* Lora-Regular.ttf */; };
+		F41DC682227B1EB00007F485 /* PlayfairDisplay-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F41DC67D227B1EB00007F485 /* PlayfairDisplay-BoldItalic.ttf */; };
+		F41FB15121E8857B006DFB9B /* UIView+Toast.m in Sources */ = {isa = PBXBuildFile; fileRef = F41FB15021E8857B006DFB9B /* UIView+Toast.m */; };
+		F421D9772122C96500A782BF /* WebviewVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F421D9762122C96500A782BF /* WebviewVC.m */; };
+		F4230E4324AB22AA00A2618F /* SFProDisplay-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F4230E3F24AB22A900A2618F /* SFProDisplay-Regular.ttf */; };
+		F4230E4424AB22AA00A2618F /* SFProDisplay-RegularItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F4230E4024AB22AA00A2618F /* SFProDisplay-RegularItalic.ttf */; };
+		F4230E4524AB22AA00A2618F /* SFProDisplay-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F4230E4124AB22AA00A2618F /* SFProDisplay-BoldItalic.ttf */; };
+		F4230E4624AB22AA00A2618F /* SFProDisplay-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F4230E4224AB22AA00A2618F /* SFProDisplay-Bold.ttf */; };
+		F423D12821032CA900F60468 /* CapsuleButton.m in Sources */ = {isa = PBXBuildFile; fileRef = F423D12721032CA900F60468 /* CapsuleButton.m */; };
+		F424F5D622E9C60C0059AE88 /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F40F1CBF21D7C5190051897E /* NetworkExtension.framework */; };
+		F42633C92BD6758200FB16D3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F42633C82BD6758200FB16D3 /* PrivacyInfo.xcprivacy */; };
+		F42633CA2BD6758200FB16D3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F42633C82BD6758200FB16D3 /* PrivacyInfo.xcprivacy */; };
+		F42633CB2BD6758200FB16D3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F42633C82BD6758200FB16D3 /* PrivacyInfo.xcprivacy */; };
+		F42633CC2BD6758200FB16D3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F42633C82BD6758200FB16D3 /* PrivacyInfo.xcprivacy */; };
+		F427AEE4213D4BE60067B5C5 /* MLMLScrapedInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = F427AEE3213D4BE50067B5C5 /* MLMLScrapedInfo.m */; };
+		F427AEE5213D4BE60067B5C5 /* MLMLScrapedInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = F427AEE3213D4BE50067B5C5 /* MLMLScrapedInfo.m */; };
+		F42AB058213EAEB5004BA1AB /* SearchIndexManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42AB057213EAEB5004BA1AB /* SearchIndexManager.m */; };
+		F42AB090213EAF4C004BA1AB /* CoreSpotlight.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F42AB08F213EAF4C004BA1AB /* CoreSpotlight.framework */; };
+		F42ABC592121A4DE00ADEBE5 /* SharedUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = F4A90A4F2112EB73003D6D31 /* SharedUtils.m */; };
+		F42ABD8B2101B01D009A9429 /* AFURLResponseSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4C2101B01D009A9429 /* AFURLResponseSerialization.m */; };
+		F42ABD8C2101B01D009A9429 /* AFHTTPSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4D2101B01D009A9429 /* AFHTTPSessionManager.m */; };
+		F42ABD8D2101B01D009A9429 /* AFURLSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4F2101B01D009A9429 /* AFURLSessionManager.m */; };
+		F42ABD8E2101B01D009A9429 /* AFURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD502101B01D009A9429 /* AFURLRequestSerialization.m */; };
+		F42ABD8F2101B01D009A9429 /* AFNetworkReachabilityManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD522101B01D009A9429 /* AFNetworkReachabilityManager.m */; };
+		F42ABD902101B01D009A9429 /* AFSecurityPolicy.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD532101B01D009A9429 /* AFSecurityPolicy.m */; };
+		F42ABD9321022003009A9429 /* MLButton.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD9221022003009A9429 /* MLButton.m */; };
+		F42CE9B121008F3E000B9C41 /* MVMyloftPDFViewer.m in Sources */ = {isa = PBXBuildFile; fileRef = F42CE9B021008F3E000B9C41 /* MVMyloftPDFViewer.m */; };
+		F431489C208727370089D996 /* ShareViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F431489B208727370089D996 /* ShareViewController.m */; };
+		F431489F208727370089D996 /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F431489D208727370089D996 /* MainInterface.storyboard */; };
+		F43148A3208727370089D996 /* MyLOFT Share.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = F4314898208727370089D996 /* MyLOFT Share.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F43148E5208727A30089D996 /* TagsVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148D6208727A10089D996 /* TagsVC.m */; };
+		F43148E6208727A30089D996 /* NSString+URLExtractor.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148D8208727A10089D996 /* NSString+URLExtractor.m */; };
+		F43148E8208727A30089D996 /* ExtToast+UIView.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148DD208727A20089D996 /* ExtToast+UIView.m */; };
+		F43148EA208727A40089D996 /* TagChip.xib in Resources */ = {isa = PBXBuildFile; fileRef = F43148E0208727A30089D996 /* TagChip.xib */; };
+		F43148EB208727A40089D996 /* ShareVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148E2208727A30089D996 /* ShareVC.m */; };
+		F43148EC208727A40089D996 /* TagChip.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148E3208727A30089D996 /* TagChip.m */; };
+		F43148F0208729870089D996 /* folders.json in Resources */ = {isa = PBXBuildFile; fileRef = F43148EE208729870089D996 /* folders.json */; };
+		F43148F1208729870089D996 /* tags.json in Resources */ = {isa = PBXBuildFile; fileRef = F43148EF208729870089D996 /* tags.json */; };
+		F431491E20872A500089D996 /* UIImage+WebP.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148F320872A500089D996 /* UIImage+WebP.m */; };
+		F431491F20872A500089D996 /* MKAnnotationView+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148F420872A500089D996 /* MKAnnotationView+WebCache.m */; };
+		F431492020872A500089D996 /* SDWebImageManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148F820872A500089D996 /* SDWebImageManager.m */; };
+		F431492120872A500089D996 /* SDWebImageDecoder.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148F920872A500089D996 /* SDWebImageDecoder.m */; };
+		F431492220872A500089D996 /* UIImageView+HighlightedWebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148FB20872A500089D996 /* UIImageView+HighlightedWebCache.m */; };
+		F431492320872A500089D996 /* SDWebImageDownloader.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148FF20872A500089D996 /* SDWebImageDownloader.m */; };
+		F431492420872A500089D996 /* UIImage+GIF.m in Sources */ = {isa = PBXBuildFile; fileRef = F431490020872A500089D996 /* UIImage+GIF.m */; };
+		F431492520872A500089D996 /* UIImage+MultiFormat.m in Sources */ = {isa = PBXBuildFile; fileRef = F431490220872A500089D996 /* UIImage+MultiFormat.m */; };
+		F431492620872A500089D996 /* SDWebImageCompat.m in Sources */ = {isa = PBXBuildFile; fileRef = F431490320872A500089D996 /* SDWebImageCompat.m */; };
+		F431492720872A500089D996 /* SDWebImagePrefetcher.m in Sources */ = {isa = PBXBuildFile; fileRef = F431490420872A500089D996 /* SDWebImagePrefetcher.m */; };
+		F431492820872A500089D996 /* SDImageCache.m in Sources */ = {isa = PBXBuildFile; fileRef = F431490920872A500089D996 /* SDImageCache.m */; };
+		F431492920872A500089D996 /* SDWebImageDownloaderOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = F431490B20872A500089D996 /* SDWebImageDownloaderOperation.m */; };
+		F431492A20872A500089D996 /* Reachability.m in Sources */ = {isa = PBXBuildFile; fileRef = F431490D20872A500089D996 /* Reachability.m */; };
+		F431492B20872A500089D996 /* NSData+ImageContentType.m in Sources */ = {isa = PBXBuildFile; fileRef = F431491120872A500089D996 /* NSData+ImageContentType.m */; };
+		F431492C20872A500089D996 /* UIImageView+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = F431491220872A500089D996 /* UIImageView+WebCache.m */; };
+		F431492D20872A500089D996 /* NSImage+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = F431491420872A500089D996 /* NSImage+WebCache.m */; };
+		F431492E20872A500089D996 /* SDImageCacheConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = F431491620872A500089D996 /* SDImageCacheConfig.m */; };
+		F431492F20872A500089D996 /* UIView+WebCacheOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = F431491720872A500089D996 /* UIView+WebCacheOperation.m */; };
+		F431493020872A500089D996 /* UIView+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = F431491820872A500089D996 /* UIView+WebCache.m */; };
+		F431493120872A500089D996 /* UIButton+WebCache.m in Sources */ = {isa = PBXBuildFile; fileRef = F431491C20872A500089D996 /* UIButton+WebCache.m */; };
+		F431493220872B5A0089D996 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		F43159E9220C5DC500871B8C /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F40F1CBF21D7C5190051897E /* NetworkExtension.framework */; };
+		F432B7F22105D91400C536CC /* NetworkHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = F432B7F12105D91400C536CC /* NetworkHandler.m */; };
+		F432B82A2105EED300C536CC /* MLTagModel.m in Sources */ = {isa = PBXBuildFile; fileRef = F432B8292105EED300C536CC /* MLTagModel.m */; };
+		F432B82D2106087A00C536CC /* NSArray+HOF.m in Sources */ = {isa = PBXBuildFile; fileRef = F432B82C2106087A00C536CC /* NSArray+HOF.m */; };
+		F43974B0210894440073E652 /* TagsVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148D6208727A10089D996 /* TagsVC.m */; };
+		F43974B12108944B0073E652 /* TagChip.xib in Resources */ = {isa = PBXBuildFile; fileRef = F43148E0208727A30089D996 /* TagChip.xib */; };
+		F43974B22108944E0073E652 /* TagChip.m in Sources */ = {isa = PBXBuildFile; fileRef = F43148E3208727A30089D996 /* TagChip.m */; };
+		F43974B32108A3F90073E652 /* MLTagModel.m in Sources */ = {isa = PBXBuildFile; fileRef = F432B8292105EED300C536CC /* MLTagModel.m */; };
+		F43974B42108AF290073E652 /* NetworkHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = F432B7F12105D91400C536CC /* NetworkHandler.m */; };
+		F43974B52108AF5B0073E652 /* AFURLResponseSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4C2101B01D009A9429 /* AFURLResponseSerialization.m */; };
+		F43974B62108AF5B0073E652 /* AFHTTPSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4D2101B01D009A9429 /* AFHTTPSessionManager.m */; };
+		F43974B72108AF5B0073E652 /* AFURLSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD4F2101B01D009A9429 /* AFURLSessionManager.m */; };
+		F43974B82108AF5B0073E652 /* AFURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD502101B01D009A9429 /* AFURLRequestSerialization.m */; };
+		F43974B92108AF5B0073E652 /* AFNetworkReachabilityManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD522101B01D009A9429 /* AFNetworkReachabilityManager.m */; };
+		F43974BA2108AF5B0073E652 /* AFSecurityPolicy.m in Sources */ = {isa = PBXBuildFile; fileRef = F42ABD532101B01D009A9429 /* AFSecurityPolicy.m */; };
+		F43AD9E7248936B4000ACC70 /* PDFViewerStoryboard.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = F43AD9E9248936B4000ACC70 /* PDFViewerStoryboard.storyboard */; };
+		F43AD9F024897829000ACC70 /* CustomNavTitleView.m in Sources */ = {isa = PBXBuildFile; fileRef = F43AD9EF24897829000ACC70 /* CustomNavTitleView.m */; };
+		F43AD9F124897A10000ACC70 /* CustomNavTitleView.m in Sources */ = {isa = PBXBuildFile; fileRef = F43AD9EF24897829000ACC70 /* CustomNavTitleView.m */; };
+		F4439BCA22CC82BA005186B7 /* JavaScriptCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F4439B7B22CC82BA005186B7 /* JavaScriptCore.framework */; };
+		F447C804247419C000780EB9 /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F447C803247419BF00780EB9 /* UserNotifications.framework */; };
+		F44AAE2C215E1D32007EC514 /* MLHeadRequester.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AAE2B215E1D32007EC514 /* MLHeadRequester.m */; };
+		F44AEC92210092DF00482E72 /* PDFHighlightsVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC41210092DF00482E72 /* PDFHighlightsVC.m */; };
+		F44AEC93210092DF00482E72 /* MVCardView.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC47210092DF00482E72 /* MVCardView.m */; };
+		F44AEC94210092DF00482E72 /* PDFTTSPlayerVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC4A210092DF00482E72 /* PDFTTSPlayerVC.m */; };
+		F44AEC95210092DF00482E72 /* OutlineView.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC4B210092DF00482E72 /* OutlineView.m */; };
+		F44AEC96210092DF00482E72 /* CustomPDFView.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC4E210092DF00482E72 /* CustomPDFView.m */; };
+		F44AEC97210092DF00482E72 /* HighlightCell.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC4F210092DF00482E72 /* HighlightCell.m */; };
+		F44AEC98210092DF00482E72 /* MLPoints.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC50210092DF00482E72 /* MLPoints.m */; };
+		F44AEC99210092DF00482E72 /* MLHighlight.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC52210092DF00482E72 /* MLHighlight.m */; };
+		F44AEC9A210092DF00482E72 /* MLArticleHighlight.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC53210092DF00482E72 /* MLArticleHighlight.m */; };
+		F44AEC9B210092DF00482E72 /* RootNavController.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC54210092DF00482E72 /* RootNavController.m */; };
+		F44AEC9C210092DF00482E72 /* MLBounds.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC56210092DF00482E72 /* MLBounds.m */; };
+		F44AEC9E210092DF00482E72 /* PDFDocPopMenuVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC58210092DF00482E72 /* PDFDocPopMenuVC.m */; };
+		F44AEC9F210092DF00482E72 /* PDFDocViewerVC.m in Sources */ = {isa = PBXBuildFile; fileRef = F44AEC5B210092DF00482E72 /* PDFDocViewerVC.m */; };
+		F44AECA1210092F000482E72 /* PDFKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F44AECA0210092F000482E72 /* PDFKit.framework */; };
+		F45022FE214B893D00178CE3 /* WKProcessPool+SharedProcessPool.m in Sources */ = {isa = PBXBuildFile; fileRef = F45022C1214B893D00178CE3 /* WKProcessPool+SharedProcessPool.m */; };
+		F45022FF214B893D00178CE3 /* MLWKWebView.m in Sources */ = {isa = PBXBuildFile; fileRef = F45022C2214B893D00178CE3 /* MLWKWebView.m */; };
+		F4502300214B893D00178CE3 /* MLWKWebViewManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F45022C3214B893D00178CE3 /* MLWKWebViewManager.m */; };
+		F4502301214B893D00178CE3 /* WeakScriptMessageDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = F45022C4214B893D00178CE3 /* WeakScriptMessageDelegate.m */; };
+		F456729621CF8C7400E90B17 /* MVProxyConfigModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F456729421CF8C7400E90B17 /* MVProxyConfigModel.swift */; };
+		F45E67D72111AFDE00F05F9E /* NSDate+TimeAgo.m in Sources */ = {isa = PBXBuildFile; fileRef = F45E679E2111AFDD00F05F9E /* NSDate+TimeAgo.m */; };
+		F45E67D82111AFDE00F05F9E /* NSDateTimeAgo.bundle in Resources */ = {isa = PBXBuildFile; fileRef = F45E67D62111AFDE00F05F9E /* NSDateTimeAgo.bundle */; };
+		F47F583224AE6A3F0066C46F /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F47F583624AE6A3F0066C46F /* Localizable.strings */; };
+		F47F583324AE6A3F0066C46F /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F47F583624AE6A3F0066C46F /* Localizable.strings */; };
+		F47F583424AE6A3F0066C46F /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = F47F583624AE6A3F0066C46F /* Localizable.strings */; };
+		F491DF3A21D656340030C760 /* NEKitRule.conf in Resources */ = {isa = PBXBuildFile; fileRef = F491DF3721D656340030C760 /* NEKitRule.conf */; };
+		F491DF3B21D656340030C760 /* MVVPNManager.m in Sources */ = {isa = PBXBuildFile; fileRef = F491DF3821D656340030C760 /* MVVPNManager.m */; };
+		F491DF3C21D656340030C760 /* MVProxyConfigModel.m in Sources */ = {isa = PBXBuildFile; fileRef = F491DF3921D656340030C760 /* MVProxyConfigModel.m */; };
+		F497B14F21B900D100967717 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = F497B11121B900D100967717 /* GoogleService-Info.plist */; };
+		F49AFC1E2420F81F0072432D /* web in Resources */ = {isa = PBXBuildFile; fileRef = F49AFBCA2420F81F0072432D /* web */; };
+		F49AFC1F2420F81F0072432D /* pdfBuild in Resources */ = {isa = PBXBuildFile; fileRef = F49AFC1D2420F81F0072432D /* pdfBuild */; };
+		F49FFAC122A68D3200ABA120 /* rangy-core.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFAB822A68D3200ABA120 /* rangy-core.js */; };
+		F49FFAC222A68D3200ABA120 /* rangy-core.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFAB822A68D3200ABA120 /* rangy-core.js */; };
+		F49FFAC322A68D3300ABA120 /* rangy-classapplier.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFAB922A68D3200ABA120 /* rangy-classapplier.js */; };
+		F49FFAC422A68D3300ABA120 /* rangy-classapplier.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFAB922A68D3200ABA120 /* rangy-classapplier.js */; };
+		F49FFAC522A68D3300ABA120 /* scraperJS-2.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABA22A68D3200ABA120 /* scraperJS-2.js */; };
+		F49FFAC622A68D3300ABA120 /* scraperJS-2.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABA22A68D3200ABA120 /* scraperJS-2.js */; };
+		F49FFAC722A68D3300ABA120 /* rangy-textrange.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABB22A68D3200ABA120 /* rangy-textrange.js */; };
+		F49FFAC822A68D3300ABA120 /* rangy-textrange.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABB22A68D3200ABA120 /* rangy-textrange.js */; };
+		F49FFAC922A68D3300ABA120 /* rangy-highlighter.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABC22A68D3200ABA120 /* rangy-highlighter.js */; };
+		F49FFACA22A68D3300ABA120 /* rangy-highlighter.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABC22A68D3200ABA120 /* rangy-highlighter.js */; };
+		F49FFACB22A68D3300ABA120 /* rangy-serializer.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABD22A68D3200ABA120 /* rangy-serializer.js */; };
+		F49FFACC22A68D3300ABA120 /* rangy-serializer.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABD22A68D3200ABA120 /* rangy-serializer.js */; };
+		F49FFACD22A68D3300ABA120 /* scraperJS.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABE22A68D3200ABA120 /* scraperJS.js */; };
+		F49FFACE22A68D3300ABA120 /* scraperJS.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFABE22A68D3200ABA120 /* scraperJS.js */; };
+		F49FFAD122A68D3300ABA120 /* rangy-selectionsaverestore.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFAC022A68D3200ABA120 /* rangy-selectionsaverestore.js */; };
+		F49FFAD222A68D3300ABA120 /* rangy-selectionsaverestore.js in Resources */ = {isa = PBXBuildFile; fileRef = F49FFAC022A68D3200ABA120 /* rangy-selectionsaverestore.js */; };
+		F4A90A502112EB73003D6D31 /* SharedUtils.m in Sources */ = {isa = PBXBuildFile; fileRef = F4A90A4F2112EB73003D6D31 /* SharedUtils.m */; };
+		F4B77A1220D9479B0033600A /* main.jsbundle in Resources */ = {isa = PBXBuildFile; fileRef = F4B77A1120D9479A0033600A /* main.jsbundle */; };
+		F4B9948520C90A6400D295CE /* libsqlite3.0.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = F4B9945720C90A6400D295CE /* libsqlite3.0.tbd */; };
+		F4B9948720C90A6D00D295CE /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = F4B9948620C90A6D00D295CE /* libsqlite3.tbd */; };
+		F4B9E0172100C3F1000ADE6E /* MLJSInjectionHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = F4B9E0162100C3F1000ADE6E /* MLJSInjectionHandler.m */; };
+		F4B9E0182100C3F1000ADE6E /* MLJSInjectionHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = F4B9E0162100C3F1000ADE6E /* MLJSInjectionHandler.m */; };
+		F4C444F6208B3BF600C33973 /* NSURLProtocol+WebKitSupport.m in Sources */ = {isa = PBXBuildFile; fileRef = F4C444F3208B3BF600C33973 /* NSURLProtocol+WebKitSupport.m */; };
+		F4D3D9E12278590900DF766C /* SharedFileHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = F4D3D9E02278590900DF766C /* SharedFileHandler.m */; };
+		F4D3D9E22278590900DF766C /* SharedFileHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = F4D3D9E02278590900DF766C /* SharedFileHandler.m */; };
+		F4D3D9E32278590900DF766C /* SharedFileHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = F4D3D9E02278590900DF766C /* SharedFileHandler.m */; };
+		F4D98D7A224A21BD0085112F /* PreviewItem.m in Sources */ = {isa = PBXBuildFile; fileRef = F4D98D79224A21BD0085112F /* PreviewItem.m */; };
+		F4D98DBE224A22940085112F /* PDFDataSource.m in Sources */ = {isa = PBXBuildFile; fileRef = F4D98DBD224A22940085112F /* PDFDataSource.m */; };
+		F4FAB1A0241A7A68007C551D /* FreshChatCustomModule.m in Sources */ = {isa = PBXBuildFile; fileRef = F4FAB19E241A7A68007C551D /* FreshChatCustomModule.m */; };
+		FA046C5628D835D800CEEE3A /* CustomIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 01CA5B03A6DF4D65BA577624 /* CustomIcons.ttf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F411545C21C0D82D00B5D6BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F411545521C0D82D00B5D6BD;
+			remoteInfo = "MyLOFT VPN";
+		};
+		F411DB432165FA3500F5FEB6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F411DB392165FA3500F5FEB6;
+			remoteInfo = AddLink;
+		};
+		F43148A1208727370089D996 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4314897208727370089D996;
+			remoteInfo = "MyLOFT Share";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F43148D4208727370089D996 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F43148A3208727370089D996 /* MyLOFT Share.appex in Embed App Extensions */,
+				F411545E21C0D82D00B5D6BD /* MyLOFT VPN.appex in Embed App Extensions */,
+				F411DB452165FA3500F5FEB6 /* AddLink.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01CA5B03A6DF4D65BA577624 /* CustomIcons.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = CustomIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/CustomIcons.ttf"; sourceTree = "<group>"; };
+		0B32AC2E230B40F9BE8E652C /* libTextToSpeech.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libTextToSpeech.a; sourceTree = "<group>"; };
+		10480F6BECC84260B1893FF4 /* libRNI18n.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNI18n.a; sourceTree = "<group>"; };
+		10775747C8564E69B271DFBD /* Mulish-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-Light.ttf"; path = "../src/fonts/Mulish-Light.ttf"; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* MyLOFT.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyLOFT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = MyLOFT/AppDelegate.h; sourceTree = "<group>"; };
+		13B07FB01A68108700A75B9A /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = AppDelegate.m; path = MyLOFT/AppDelegate.m; sourceTree = "<group>"; usesTabs = 0; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = MyLOFT/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = MyLOFT/Info.plist; sourceTree = "<group>"; };
+		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = MyLOFT/main.m; sourceTree = "<group>"; };
+		14006A3325A701CC007FE929 /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
+		14381FC4251248F10018BDD9 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = MyLOFT/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		1469E7DEB1224AF3B9F2D967 /* libRNSpinkit.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNSpinkit.a; sourceTree = "<group>"; };
+		14BEC807B7BE9F45599972ED /* Pods_MyLOFT_Share.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MyLOFT_Share.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		206F14FC241B507C353DE76F /* Pods_MyLOFT.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MyLOFT.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2D16E6891FA4F8E400B85C8A /* libReact.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libReact.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		34D1B3ECA12441B6AD65D80E /* libRNMail.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNMail.a; sourceTree = "<group>"; };
+		39F1E8D52D4D0E6D8E3FEA6A /* Pods-MyLOFT.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyLOFT.debug.xcconfig"; path = "Target Support Files/Pods-MyLOFT/Pods-MyLOFT.debug.xcconfig"; sourceTree = "<group>"; };
+		3FD7655CC32045039B1FDAB7 /* libRCTUserDefaults.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRCTUserDefaults.a; sourceTree = "<group>"; };
+		42570CAA3363468CA6118690 /* libRNGoogleSignin.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNGoogleSignin.a; sourceTree = "<group>"; };
+		48F716E4760E5722F6169A72 /* Pods_MyLOFT_VPN.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MyLOFT_VPN.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B72855158EB4465BB20D941 /* RNMailTests.xctest */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RNMailTests.xctest; sourceTree = "<group>"; };
+		4F4CF1B77B754D18B3A2D737 /* Mulish-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-Medium.ttf"; path = "../src/fonts/Mulish-Medium.ttf"; sourceTree = "<group>"; };
+		59F8E3542B0CB764000E5F19 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/PDFViewerStoryboard.strings; sourceTree = "<group>"; };
+		59F8E3552B0CB764000E5F19 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		59F8E3562B0CB764000E5F19 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		59F8E3572B0CB764000E5F19 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		59F8E3582B0CB764000E5F19 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/Localizable.strings; sourceTree = "<group>"; };
+		5C49977625484681B7113BFD /* index.js */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = index.js; path = ../src/fonts/index.js; sourceTree = "<group>"; };
+		77E8823F86C641D790C2B858 /* libRNSVG.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNSVG.a; sourceTree = "<group>"; };
+		79892BDB8458878F6CCBD5B3 /* Pods-MyLOFT VPN.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyLOFT VPN.debug.xcconfig"; path = "Target Support Files/Pods-MyLOFT VPN/Pods-MyLOFT VPN.debug.xcconfig"; sourceTree = "<group>"; };
+		7A124BC2BDE3ADAFD604E1C3 /* Pods-AddLink.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AddLink.debug.xcconfig"; path = "Target Support Files/Pods-AddLink/Pods-AddLink.debug.xcconfig"; sourceTree = "<group>"; };
+		7AABA319A88B4D68B66E8631 /* libRNRSA.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNRSA.a; sourceTree = "<group>"; };
+		7BF46B8863C990304C9D91DF /* Pods-MyLOFT Share.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyLOFT Share.debug.xcconfig"; path = "Target Support Files/Pods-MyLOFT Share/Pods-MyLOFT Share.debug.xcconfig"; sourceTree = "<group>"; };
+		8475B204CA3DD1A22F97A65D /* Pods-MyLOFT VPN.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyLOFT VPN.release.xcconfig"; path = "Target Support Files/Pods-MyLOFT VPN/Pods-MyLOFT VPN.release.xcconfig"; sourceTree = "<group>"; };
+		94B70A667513A716E4FDC0F2 /* Pods-AddLink.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AddLink.release.xcconfig"; path = "Target Support Files/Pods-AddLink/Pods-AddLink.release.xcconfig"; sourceTree = "<group>"; };
+		9A13B7EE222E4A37B1E63E5F /* libRNFetchBlob.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNFetchBlob.a; sourceTree = "<group>"; };
+		A1237C83BE254363A68A1766 /* Mulish-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-Black.ttf"; path = "../src/fonts/Mulish-Black.ttf"; sourceTree = "<group>"; };
+		A42137682A8E34A40011D8F2 /* StringWidthModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = StringWidthModule.h; sourceTree = "<group>"; };
+		A42137692A8E34BF0011D8F2 /* StringWidthModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = StringWidthModule.m; sourceTree = "<group>"; };
+		A47CB5802AB2A00E009F1BDD /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/PDFViewerStoryboard.strings; sourceTree = "<group>"; };
+		A47CB5812AB2A00E009F1BDD /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		A47CB5822AB2A00E009F1BDD /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		A47CB5832AB2A00E009F1BDD /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		A47CB5842AB2A00E009F1BDD /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		A47CB5852AB2FE1A009F1BDD /* ThemeManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ThemeManager.h; sourceTree = "<group>"; };
+		A47CB5862AB2FE3B009F1BDD /* ThemeManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ThemeManager.m; sourceTree = "<group>"; };
+		A49F52622A67A523004B6ABA /* TagCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TagCell.m; sourceTree = "<group>"; };
+		A49F52652A67A523004B6ABA /* TagCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TagCell.h; sourceTree = "<group>"; };
+		A49F526B2A67BC87004B6ABA /* FlowLayout.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FlowLayout.h; sourceTree = "<group>"; };
+		A49F526C2A67BCA1004B6ABA /* FlowLayout.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FlowLayout.m; sourceTree = "<group>"; };
+		A4AA58992AB46C0900DBFA63 /* UIView+Gradient.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "UIView+Gradient.h"; sourceTree = "<group>"; };
+		A4AA589A2AB46C2900DBFA63 /* UIView+Gradient.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "UIView+Gradient.m"; sourceTree = "<group>"; };
+		A4AA589F2AB47FAE00DBFA63 /* UIColor+Hex.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "UIColor+Hex.h"; sourceTree = "<group>"; };
+		A4AA58A02AB47FC500DBFA63 /* UIColor+Hex.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = "UIColor+Hex.m"; sourceTree = "<group>"; };
+		A4AA58B22AB84BC300DBFA63 /* UIView+Gradient.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIView+Gradient.m"; sourceTree = "<group>"; };
+		A4AA58B32AB84BC300DBFA63 /* UIView+Gradient.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIView+Gradient.h"; sourceTree = "<group>"; };
+		A4AA58B82AB84BD600DBFA63 /* UIColor+Hex.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIColor+Hex.h"; sourceTree = "<group>"; };
+		A4AA58B92AB84BD700DBFA63 /* UIColor+Hex.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIColor+Hex.m"; sourceTree = "<group>"; };
+		A4E575712A67FD8700BA6E73 /* CustomUIView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CustomUIView.m; sourceTree = "<group>"; };
+		A4E575732A67FE8300BA6E73 /* CustomUIView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CustomUIView.h; sourceTree = "<group>"; };
+		AFB9C12E80F342CC8EC4AAC5 /* libRNDeviceInfo.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNDeviceInfo.a; sourceTree = "<group>"; };
+		B35204055C8F474482B73729 /* libVoice.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libVoice.a; sourceTree = "<group>"; };
+		B4A0F5971A7F401CBB92C046 /* libSQLite.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libSQLite.a; sourceTree = "<group>"; };
+		C68ADD85DC0D49FA89D71844 /* Mulish-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-Regular.ttf"; path = "../src/fonts/Mulish-Regular.ttf"; sourceTree = "<group>"; };
+		C7047AEC67A54C0185631BE4 /* Mulish-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-ExtraLight.ttf"; path = "../src/fonts/Mulish-ExtraLight.ttf"; sourceTree = "<group>"; };
+		D25C7E8E214141CD89F2DE22 /* libRNTooltips.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNTooltips.a; sourceTree = "<group>"; };
+		D6ADEAB47C37417FB1A31D32 /* Mulish-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-ExtraBold.ttf"; path = "../src/fonts/Mulish-ExtraBold.ttf"; sourceTree = "<group>"; };
+		D891E8850CAF46A09EC8753A /* libSplashScreen.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libSplashScreen.a; sourceTree = "<group>"; };
+		DC0D236A669E434A8936A1E7 /* Mulish-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-Bold.ttf"; path = "../src/fonts/Mulish-Bold.ttf"; sourceTree = "<group>"; };
+		DF26D6810DE64D258D5BC926 /* Mulish-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-SemiBoldItalic.ttf"; path = "../src/fonts/Mulish-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		E468B01A558C441193F88793 /* Mulish-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Mulish-SemiBold.ttf"; path = "../src/fonts/Mulish-SemiBold.ttf"; sourceTree = "<group>"; };
+		E771DB736E5043219EBF35A6 /* libRNVectorIcons.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libRNVectorIcons.a; sourceTree = "<group>"; };
+		F179B7E1BEB043E793808B1D /* libFastImage.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libFastImage.a; sourceTree = "<group>"; };
+		F40C6E8D247C17950045B48E /* exportFileSupport.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; name = exportFileSupport.json; path = ../src/config/exportFileSupport.json; sourceTree = "<group>"; };
+		F40F1C7C21D7A93B0051897E /* MVVPNManagerAppHelper.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MVVPNManagerAppHelper.h; sourceTree = "<group>"; };
+		F40F1C7D21D7A93B0051897E /* MVVPNManagerAppHelper.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MVVPNManagerAppHelper.m; sourceTree = "<group>"; };
+		F40F1CBF21D7C5190051897E /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		F411545621C0D82D00B5D6BD /* MyLOFT VPN.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "MyLOFT VPN.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F411545821C0D82D00B5D6BD /* PacketTunnelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PacketTunnelProvider.swift; sourceTree = "<group>"; };
+		F411545A21C0D82D00B5D6BD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F411545B21C0D82D00B5D6BD /* MyLOFT_VPN.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MyLOFT_VPN.entitlements; sourceTree = "<group>"; };
+		F411DB3A2165FA3500F5FEB6 /* AddLink.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = AddLink.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		F411DB3C2165FA3500F5FEB6 /* ShareViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShareViewController.h; sourceTree = "<group>"; };
+		F411DB3D2165FA3500F5FEB6 /* ShareViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ShareViewController.m; sourceTree = "<group>"; };
+		F411DB402165FA3500F5FEB6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
+		F411DB422165FA3500F5FEB6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F411DB582166007C00F5FEB6 /* AddLink.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AddLink.entitlements; sourceTree = "<group>"; };
+		F414F7DA2191B8A10039A6C1 /* NativeReachability.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NativeReachability.m; sourceTree = "<group>"; };
+		F414F8152191B8A20039A6C1 /* NativeReachability.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NativeReachability.h; sourceTree = "<group>"; };
+		F414F8172191C4430039A6C1 /* NativeReachabilityModule.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NativeReachabilityModule.h; sourceTree = "<group>"; };
+		F414F8182191C4430039A6C1 /* NativeReachabilityModule.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NativeReachabilityModule.m; sourceTree = "<group>"; };
+		F415612E21DF93F3007B6677 /* PSWebSocketInflater.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PSWebSocketInflater.m; sourceTree = "<group>"; };
+		F415612F21DF93F3007B6677 /* PSWebSocketDeflater.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PSWebSocketDeflater.m; sourceTree = "<group>"; };
+		F415613021DF93F3007B6677 /* PSWebSocketBuffer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketBuffer.h; sourceTree = "<group>"; };
+		F415613121DF93F3007B6677 /* PSWebSocketNetworkThread.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketNetworkThread.h; sourceTree = "<group>"; };
+		F415613221DF93F3007B6677 /* PSWebSocketUTF8Decoder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PSWebSocketUTF8Decoder.m; sourceTree = "<group>"; };
+		F415613321DF93F3007B6677 /* PSWebSocket.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocket.h; sourceTree = "<group>"; };
+		F415613421DF93F3007B6677 /* PSWebSocketInternal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketInternal.h; sourceTree = "<group>"; };
+		F415613521DF93F3007B6677 /* PSWebSocketServer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketServer.h; sourceTree = "<group>"; };
+		F415613621DF93F3007B6677 /* PSWebSocketDriver.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PSWebSocketDriver.m; sourceTree = "<group>"; };
+		F415613721DF93F3007B6677 /* PSWebSocketBuffer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PSWebSocketBuffer.m; sourceTree = "<group>"; };
+		F415613821DF93F3007B6677 /* PSWebSocketDeflater.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketDeflater.h; sourceTree = "<group>"; };
+		F415613921DF93F3007B6677 /* PSWebSocketInflater.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketInflater.h; sourceTree = "<group>"; };
+		F415613A21DF93F3007B6677 /* PSWebSocketUTF8Decoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketUTF8Decoder.h; sourceTree = "<group>"; };
+		F415613B21DF93F3007B6677 /* PSWebSocketNetworkThread.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PSWebSocketNetworkThread.m; sourceTree = "<group>"; };
+		F415613C21DF93F3007B6677 /* PSWebSocketTypes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketTypes.h; sourceTree = "<group>"; };
+		F415613D21DF93F3007B6677 /* PocketSocket-Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "PocketSocket-Prefix.pch"; sourceTree = "<group>"; };
+		F415613E21DF93F3007B6677 /* PSWebSocket.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PSWebSocket.m; sourceTree = "<group>"; };
+		F415613F21DF93F3007B6677 /* PSWebSocketDriver.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PSWebSocketDriver.h; sourceTree = "<group>"; };
+		F415614021DF93F3007B6677 /* PSWebSocketServer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PSWebSocketServer.m; sourceTree = "<group>"; };
+		F4175267207F2D1800407B7A /* MapKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MapKit.framework; path = System/Library/Frameworks/MapKit.framework; sourceTree = SDKROOT; };
+		F418411021E4982D00C048E6 /* DialogBoxVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DialogBoxVC.h; sourceTree = "<group>"; };
+		F418411121E4982D00C048E6 /* DialogBoxVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DialogBoxVC.m; sourceTree = "<group>"; };
+		F41DC637227B1EB00007F485 /* Lato-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lato-Regular.ttf"; sourceTree = "<group>"; };
+		F41DC67A227B1EB00007F485 /* PlayfairDisplay-Black.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PlayfairDisplay-Black.ttf"; sourceTree = "<group>"; };
+		F41DC67B227B1EB00007F485 /* Lato-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lato-Bold.ttf"; sourceTree = "<group>"; };
+		F41DC67C227B1EB00007F485 /* Lora-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Lora-Regular.ttf"; sourceTree = "<group>"; };
+		F41DC67D227B1EB00007F485 /* PlayfairDisplay-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "PlayfairDisplay-BoldItalic.ttf"; sourceTree = "<group>"; };
+		F41FB14F21E8857B006DFB9B /* UIView+Toast.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIView+Toast.h"; sourceTree = "<group>"; };
+		F41FB15021E8857B006DFB9B /* UIView+Toast.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIView+Toast.m"; sourceTree = "<group>"; };
+		F421D9752122C96500A782BF /* WebviewVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = WebviewVC.h; sourceTree = "<group>"; };
+		F421D9762122C96500A782BF /* WebviewVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = WebviewVC.m; sourceTree = "<group>"; };
+		F4230E3F24AB22A900A2618F /* SFProDisplay-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SFProDisplay-Regular.ttf"; sourceTree = "<group>"; };
+		F4230E4024AB22AA00A2618F /* SFProDisplay-RegularItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SFProDisplay-RegularItalic.ttf"; sourceTree = "<group>"; };
+		F4230E4124AB22AA00A2618F /* SFProDisplay-BoldItalic.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SFProDisplay-BoldItalic.ttf"; sourceTree = "<group>"; };
+		F4230E4224AB22AA00A2618F /* SFProDisplay-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SFProDisplay-Bold.ttf"; sourceTree = "<group>"; };
+		F423D12621032CA900F60468 /* CapsuleButton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CapsuleButton.h; sourceTree = "<group>"; };
+		F423D12721032CA900F60468 /* CapsuleButton.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CapsuleButton.m; sourceTree = "<group>"; };
+		F42633C82BD6758200FB16D3 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F427AEE2213D4BE40067B5C5 /* MLMLScrapedInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLMLScrapedInfo.h; sourceTree = "<group>"; };
+		F427AEE3213D4BE50067B5C5 /* MLMLScrapedInfo.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MLMLScrapedInfo.m; sourceTree = "<group>"; };
+		F42AB056213EAEB5004BA1AB /* SearchIndexManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SearchIndexManager.h; sourceTree = "<group>"; };
+		F42AB057213EAEB5004BA1AB /* SearchIndexManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SearchIndexManager.m; sourceTree = "<group>"; };
+		F42AB08F213EAF4C004BA1AB /* CoreSpotlight.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreSpotlight.framework; path = System/Library/Frameworks/CoreSpotlight.framework; sourceTree = SDKROOT; };
+		F42ABD482101B01D009A9429 /* AFSecurityPolicy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AFSecurityPolicy.h; sourceTree = "<group>"; };
+		F42ABD492101B01D009A9429 /* AFNetworkReachabilityManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AFNetworkReachabilityManager.h; sourceTree = "<group>"; };
+		F42ABD4A2101B01D009A9429 /* AFURLSessionManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AFURLSessionManager.h; sourceTree = "<group>"; };
+		F42ABD4B2101B01D009A9429 /* AFURLRequestSerialization.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AFURLRequestSerialization.h; sourceTree = "<group>"; };
+		F42ABD4C2101B01D009A9429 /* AFURLResponseSerialization.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AFURLResponseSerialization.m; sourceTree = "<group>"; };
+		F42ABD4D2101B01D009A9429 /* AFHTTPSessionManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AFHTTPSessionManager.m; sourceTree = "<group>"; };
+		F42ABD4E2101B01D009A9429 /* AFURLResponseSerialization.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AFURLResponseSerialization.h; sourceTree = "<group>"; };
+		F42ABD4F2101B01D009A9429 /* AFURLSessionManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AFURLSessionManager.m; sourceTree = "<group>"; };
+		F42ABD502101B01D009A9429 /* AFURLRequestSerialization.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AFURLRequestSerialization.m; sourceTree = "<group>"; };
+		F42ABD512101B01D009A9429 /* AFNetworking.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AFNetworking.h; sourceTree = "<group>"; };
+		F42ABD522101B01D009A9429 /* AFNetworkReachabilityManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AFNetworkReachabilityManager.m; sourceTree = "<group>"; };
+		F42ABD532101B01D009A9429 /* AFSecurityPolicy.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AFSecurityPolicy.m; sourceTree = "<group>"; };
+		F42ABD542101B01D009A9429 /* AFCompatibilityMacros.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AFCompatibilityMacros.h; sourceTree = "<group>"; };
+		F42ABD552101B01D009A9429 /* AFHTTPSessionManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AFHTTPSessionManager.h; sourceTree = "<group>"; };
+		F42ABD9121022003009A9429 /* MLButton.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MLButton.h; sourceTree = "<group>"; };
+		F42ABD9221022003009A9429 /* MLButton.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MLButton.m; sourceTree = "<group>"; };
+		F42CE9AF21008F3E000B9C41 /* MVMyloftPDFViewer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MVMyloftPDFViewer.h; sourceTree = "<group>"; };
+		F42CE9B021008F3E000B9C41 /* MVMyloftPDFViewer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MVMyloftPDFViewer.m; sourceTree = "<group>"; };
+		F4314898208727370089D996 /* MyLOFT Share.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "MyLOFT Share.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F431489A208727370089D996 /* ShareViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShareViewController.h; sourceTree = "<group>"; };
+		F431489B208727370089D996 /* ShareViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ShareViewController.m; sourceTree = "<group>"; };
+		F431489E208727370089D996 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
+		F43148A0208727370089D996 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F43148D5208727A10089D996 /* ShareCallbackDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ShareCallbackDelegate.h; sourceTree = "<group>"; };
+		F43148D6208727A10089D996 /* TagsVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TagsVC.m; sourceTree = "<group>"; };
+		F43148D7208727A10089D996 /* NSString+URLExtractor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+URLExtractor.h"; sourceTree = "<group>"; };
+		F43148D8208727A10089D996 /* NSString+URLExtractor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSString+URLExtractor.m"; sourceTree = "<group>"; };
+		F43148DB208727A20089D996 /* ShareVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ShareVC.h; sourceTree = "<group>"; };
+		F43148DC208727A20089D996 /* TagChip.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TagChip.h; sourceTree = "<group>"; };
+		F43148DD208727A20089D996 /* ExtToast+UIView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "ExtToast+UIView.m"; sourceTree = "<group>"; };
+		F43148DE208727A20089D996 /* ExtToast+UIView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "ExtToast+UIView.h"; sourceTree = "<group>"; };
+		F43148E0208727A30089D996 /* TagChip.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = TagChip.xib; sourceTree = "<group>"; };
+		F43148E2208727A30089D996 /* ShareVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ShareVC.m; sourceTree = "<group>"; };
+		F43148E3208727A30089D996 /* TagChip.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TagChip.m; sourceTree = "<group>"; };
+		F43148E4208727A30089D996 /* TagsVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TagsVC.h; sourceTree = "<group>"; };
+		F43148ED208727FC0089D996 /* MyLOFT.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = MyLOFT.entitlements; path = MyLOFT/MyLOFT.entitlements; sourceTree = "<group>"; };
+		F43148EE208729870089D996 /* folders.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = folders.json; sourceTree = "<group>"; };
+		F43148EF208729870089D996 /* tags.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = tags.json; sourceTree = "<group>"; };
+		F43148F320872A500089D996 /* UIImage+WebP.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImage+WebP.m"; sourceTree = "<group>"; };
+		F43148F420872A500089D996 /* MKAnnotationView+WebCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "MKAnnotationView+WebCache.m"; sourceTree = "<group>"; };
+		F43148F520872A500089D996 /* NSImage+WebCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSImage+WebCache.h"; sourceTree = "<group>"; };
+		F43148F620872A500089D996 /* UIImageView+WebCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImageView+WebCache.h"; sourceTree = "<group>"; };
+		F43148F720872A500089D996 /* NSData+ImageContentType.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSData+ImageContentType.h"; sourceTree = "<group>"; };
+		F43148F820872A500089D996 /* SDWebImageManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDWebImageManager.m; sourceTree = "<group>"; };
+		F43148F920872A500089D996 /* SDWebImageDecoder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDWebImageDecoder.m; sourceTree = "<group>"; };
+		F43148FA20872A500089D996 /* SDWebImageDownloaderOperation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDWebImageDownloaderOperation.h; sourceTree = "<group>"; };
+		F43148FB20872A500089D996 /* UIImageView+HighlightedWebCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImageView+HighlightedWebCache.m"; sourceTree = "<group>"; };
+		F43148FC20872A500089D996 /* SDImageCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDImageCache.h; sourceTree = "<group>"; };
+		F43148FD20872A500089D996 /* SDImageCacheConfig.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDImageCacheConfig.h; sourceTree = "<group>"; };
+		F43148FF20872A500089D996 /* SDWebImageDownloader.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDWebImageDownloader.m; sourceTree = "<group>"; };
+		F431490020872A500089D996 /* UIImage+GIF.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImage+GIF.m"; sourceTree = "<group>"; };
+		F431490120872A500089D996 /* UIButton+WebCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIButton+WebCache.h"; sourceTree = "<group>"; };
+		F431490220872A500089D996 /* UIImage+MultiFormat.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImage+MultiFormat.m"; sourceTree = "<group>"; };
+		F431490320872A500089D996 /* SDWebImageCompat.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDWebImageCompat.m; sourceTree = "<group>"; };
+		F431490420872A500089D996 /* SDWebImagePrefetcher.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDWebImagePrefetcher.m; sourceTree = "<group>"; };
+		F431490520872A500089D996 /* UIView+WebCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIView+WebCache.h"; sourceTree = "<group>"; };
+		F431490620872A500089D996 /* UIView+WebCacheOperation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIView+WebCacheOperation.h"; sourceTree = "<group>"; };
+		F431490720872A500089D996 /* MKAnnotationView+WebCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "MKAnnotationView+WebCache.h"; sourceTree = "<group>"; };
+		F431490820872A500089D996 /* UIImage+WebP.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImage+WebP.h"; sourceTree = "<group>"; };
+		F431490920872A500089D996 /* SDImageCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDImageCache.m; sourceTree = "<group>"; };
+		F431490A20872A500089D996 /* UIImageView+HighlightedWebCache.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImageView+HighlightedWebCache.h"; sourceTree = "<group>"; };
+		F431490B20872A500089D996 /* SDWebImageDownloaderOperation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDWebImageDownloaderOperation.m; sourceTree = "<group>"; };
+		F431490D20872A500089D996 /* Reachability.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Reachability.m; sourceTree = "<group>"; };
+		F431490E20872A500089D996 /* Reachability.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Reachability.h; sourceTree = "<group>"; };
+		F431490F20872A500089D996 /* SDWebImageDecoder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDWebImageDecoder.h; sourceTree = "<group>"; };
+		F431491020872A500089D996 /* SDWebImageManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDWebImageManager.h; sourceTree = "<group>"; };
+		F431491120872A500089D996 /* NSData+ImageContentType.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSData+ImageContentType.m"; sourceTree = "<group>"; };
+		F431491220872A500089D996 /* UIImageView+WebCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIImageView+WebCache.m"; sourceTree = "<group>"; };
+		F431491320872A500089D996 /* SDWebImageOperation.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDWebImageOperation.h; sourceTree = "<group>"; };
+		F431491420872A500089D996 /* NSImage+WebCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSImage+WebCache.m"; sourceTree = "<group>"; };
+		F431491520872A500089D996 /* SDWebImageDownloader.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDWebImageDownloader.h; sourceTree = "<group>"; };
+		F431491620872A500089D996 /* SDImageCacheConfig.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SDImageCacheConfig.m; sourceTree = "<group>"; };
+		F431491720872A500089D996 /* UIView+WebCacheOperation.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIView+WebCacheOperation.m"; sourceTree = "<group>"; };
+		F431491820872A500089D996 /* UIView+WebCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIView+WebCache.m"; sourceTree = "<group>"; };
+		F431491920872A500089D996 /* SDWebImagePrefetcher.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDWebImagePrefetcher.h; sourceTree = "<group>"; };
+		F431491A20872A500089D996 /* SDWebImageCompat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SDWebImageCompat.h; sourceTree = "<group>"; };
+		F431491B20872A500089D996 /* UIImage+MultiFormat.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImage+MultiFormat.h"; sourceTree = "<group>"; };
+		F431491C20872A500089D996 /* UIButton+WebCache.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIButton+WebCache.m"; sourceTree = "<group>"; };
+		F431491D20872A500089D996 /* UIImage+GIF.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIImage+GIF.h"; sourceTree = "<group>"; };
+		F432B7F02105D91400C536CC /* NetworkHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NetworkHandler.h; sourceTree = "<group>"; };
+		F432B7F12105D91400C536CC /* NetworkHandler.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NetworkHandler.m; sourceTree = "<group>"; };
+		F432B8282105EED300C536CC /* MLTagModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLTagModel.h; sourceTree = "<group>"; };
+		F432B8292105EED300C536CC /* MLTagModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MLTagModel.m; sourceTree = "<group>"; };
+		F432B82B2106087A00C536CC /* NSArray+HOF.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSArray+HOF.h"; sourceTree = "<group>"; };
+		F432B82C2106087A00C536CC /* NSArray+HOF.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSArray+HOF.m"; sourceTree = "<group>"; };
+		F43AD9E02489363C000ACC70 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/MainInterface.strings"; sourceTree = "<group>"; };
+		F43AD9E12489363C000ACC70 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/MainInterface.strings"; sourceTree = "<group>"; };
+		F43AD9E22489363C000ACC70 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/MainInterface.strings"; sourceTree = "<group>"; };
+		F43AD9E42489367D000ACC70 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		F43AD9E52489367D000ACC70 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		F43AD9E62489367D000ACC70 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MainInterface.strings; sourceTree = "<group>"; };
+		F43AD9E8248936B4000ACC70 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/PDFViewerStoryboard.storyboard; sourceTree = "<group>"; };
+		F43AD9EB248936C1000ACC70 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/PDFViewerStoryboard.strings"; sourceTree = "<group>"; };
+		F43AD9ED248936C3000ACC70 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/PDFViewerStoryboard.strings; sourceTree = "<group>"; };
+		F43AD9EE24897829000ACC70 /* CustomNavTitleView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = CustomNavTitleView.h; sourceTree = "<group>"; };
+		F43AD9EF24897829000ACC70 /* CustomNavTitleView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = CustomNavTitleView.m; sourceTree = "<group>"; };
+		F43E728022CDD8D60008A5BE /* assets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = assets; sourceTree = "<group>"; };
+		F4413E292139591B0023C632 /* ActionViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ActionViewController.h; sourceTree = "<group>"; };
+		F4413E2A2139591B0023C632 /* ActionViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ActionViewController.m; sourceTree = "<group>"; };
+		F4413E2D2139591B0023C632 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
+		F4413E2F2139591B0023C632 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F4413E6E2139658B0023C632 /* MyLOFT Action.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "MyLOFT Action.entitlements"; sourceTree = "<group>"; };
+		F4439B7B22CC82BA005186B7 /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F447C803247419BF00780EB9 /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
+		F44AAE2A215E1D32007EC514 /* MLHeadRequester.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MLHeadRequester.h; sourceTree = "<group>"; };
+		F44AAE2B215E1D32007EC514 /* MLHeadRequester.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MLHeadRequester.m; sourceTree = "<group>"; };
+		F44AEC41210092DF00482E72 /* PDFHighlightsVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PDFHighlightsVC.m; sourceTree = "<group>"; };
+		F44AEC42210092DF00482E72 /* HighlightCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HighlightCell.h; sourceTree = "<group>"; };
+		F44AEC43210092DF00482E72 /* CustomPDFView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CustomPDFView.h; sourceTree = "<group>"; };
+		F44AEC44210092DF00482E72 /* MLPoints.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLPoints.h; sourceTree = "<group>"; };
+		F44AEC45210092DF00482E72 /* MLArticleHighlight.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLArticleHighlight.h; sourceTree = "<group>"; };
+		F44AEC46210092DF00482E72 /* MLHighlight.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLHighlight.h; sourceTree = "<group>"; };
+		F44AEC47210092DF00482E72 /* MVCardView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MVCardView.m; sourceTree = "<group>"; };
+		F44AEC48210092DF00482E72 /* RootNavController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RootNavController.h; sourceTree = "<group>"; };
+		F44AEC49210092DF00482E72 /* PDFDocViewerVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PDFDocViewerVC.h; sourceTree = "<group>"; };
+		F44AEC4A210092DF00482E72 /* PDFTTSPlayerVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PDFTTSPlayerVC.m; sourceTree = "<group>"; };
+		F44AEC4B210092DF00482E72 /* OutlineView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OutlineView.m; sourceTree = "<group>"; };
+		F44AEC4C210092DF00482E72 /* PDFDocPopMenuVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PDFDocPopMenuVC.h; sourceTree = "<group>"; };
+		F44AEC4D210092DF00482E72 /* MLBounds.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLBounds.h; sourceTree = "<group>"; };
+		F44AEC4E210092DF00482E72 /* CustomPDFView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = CustomPDFView.m; sourceTree = "<group>"; };
+		F44AEC4F210092DF00482E72 /* HighlightCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = HighlightCell.m; sourceTree = "<group>"; };
+		F44AEC50210092DF00482E72 /* MLPoints.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MLPoints.m; sourceTree = "<group>"; };
+		F44AEC51210092DF00482E72 /* PDFHighlightsVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PDFHighlightsVC.h; sourceTree = "<group>"; };
+		F44AEC52210092DF00482E72 /* MLHighlight.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MLHighlight.m; sourceTree = "<group>"; };
+		F44AEC53210092DF00482E72 /* MLArticleHighlight.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MLArticleHighlight.m; sourceTree = "<group>"; };
+		F44AEC54210092DF00482E72 /* RootNavController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RootNavController.m; sourceTree = "<group>"; };
+		F44AEC55210092DF00482E72 /* MVCardView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MVCardView.h; sourceTree = "<group>"; };
+		F44AEC56210092DF00482E72 /* MLBounds.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MLBounds.m; sourceTree = "<group>"; };
+		F44AEC58210092DF00482E72 /* PDFDocPopMenuVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PDFDocPopMenuVC.m; sourceTree = "<group>"; };
+		F44AEC59210092DF00482E72 /* PDFTTSPlayerVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PDFTTSPlayerVC.h; sourceTree = "<group>"; };
+		F44AEC5A210092DF00482E72 /* OutlineView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OutlineView.h; sourceTree = "<group>"; };
+		F44AEC5B210092DF00482E72 /* PDFDocViewerVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PDFDocViewerVC.m; sourceTree = "<group>"; };
+		F44AEC5C210092DF00482E72 /* MLMLPDFHighlightModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLMLPDFHighlightModel.h; sourceTree = "<group>"; };
+		F44AECA0210092F000482E72 /* PDFKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PDFKit.framework; path = System/Library/Frameworks/PDFKit.framework; sourceTree = SDKROOT; };
+		F45022C0214B893D00178CE3 /* WeakScriptMessageDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WeakScriptMessageDelegate.h; sourceTree = "<group>"; };
+		F45022C1214B893D00178CE3 /* WKProcessPool+SharedProcessPool.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "WKProcessPool+SharedProcessPool.m"; sourceTree = "<group>"; };
+		F45022C2214B893D00178CE3 /* MLWKWebView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MLWKWebView.m; sourceTree = "<group>"; };
+		F45022C3214B893D00178CE3 /* MLWKWebViewManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MLWKWebViewManager.m; sourceTree = "<group>"; };
+		F45022C4214B893D00178CE3 /* WeakScriptMessageDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = WeakScriptMessageDelegate.m; sourceTree = "<group>"; };
+		F45022C5214B893D00178CE3 /* MLWKWebView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLWKWebView.h; sourceTree = "<group>"; };
+		F45022C6214B893D00178CE3 /* WKProcessPool+SharedProcessPool.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "WKProcessPool+SharedProcessPool.h"; sourceTree = "<group>"; };
+		F45022C7214B893D00178CE3 /* MLWKWebViewManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MLWKWebViewManager.h; sourceTree = "<group>"; };
+		F456729321CF8C7400E90B17 /* MyLOFT-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MyLOFT-Bridging-Header.h"; sourceTree = "<group>"; };
+		F456729421CF8C7400E90B17 /* MVProxyConfigModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MVProxyConfigModel.swift; sourceTree = "<group>"; };
+		F45E679E2111AFDD00F05F9E /* NSDate+TimeAgo.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSDate+TimeAgo.m"; sourceTree = "<group>"; };
+		F45E67D52111AFDD00F05F9E /* NSDate+TimeAgo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSDate+TimeAgo.h"; sourceTree = "<group>"; };
+		F45E67D62111AFDE00F05F9E /* NSDateTimeAgo.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = NSDateTimeAgo.bundle; sourceTree = "<group>"; };
+		F47F583524AE6A3F0066C46F /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		F47F583724AE6A420066C46F /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F47F583824AE6D200066C46F /* English */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = English; path = English.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F491DF3521D656340030C760 /* MVProxyConfigModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MVProxyConfigModel.h; sourceTree = "<group>"; };
+		F491DF3621D656340030C760 /* MVVPNManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MVVPNManager.h; sourceTree = "<group>"; };
+		F491DF3721D656340030C760 /* NEKitRule.conf */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = NEKitRule.conf; sourceTree = "<group>"; };
+		F491DF3821D656340030C760 /* MVVPNManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MVVPNManager.m; sourceTree = "<group>"; };
+		F491DF3921D656340030C760 /* MVProxyConfigModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MVProxyConfigModel.m; sourceTree = "<group>"; };
+		F497B11121B900D100967717 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		F49AFBCA2420F81F0072432D /* web */ = {isa = PBXFileReference; lastKnownFileType = folder; path = web; sourceTree = "<group>"; };
+		F49AFC1D2420F81F0072432D /* pdfBuild */ = {isa = PBXFileReference; lastKnownFileType = folder; path = pdfBuild; sourceTree = "<group>"; };
+		F49FFAB822A68D3200ABA120 /* rangy-core.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = "rangy-core.js"; sourceTree = "<group>"; };
+		F49FFAB922A68D3200ABA120 /* rangy-classapplier.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = "rangy-classapplier.js"; sourceTree = "<group>"; };
+		F49FFABA22A68D3200ABA120 /* scraperJS-2.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = "scraperJS-2.js"; sourceTree = "<group>"; };
+		F49FFABB22A68D3200ABA120 /* rangy-textrange.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = "rangy-textrange.js"; sourceTree = "<group>"; };
+		F49FFABC22A68D3200ABA120 /* rangy-highlighter.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = "rangy-highlighter.js"; sourceTree = "<group>"; };
+		F49FFABD22A68D3200ABA120 /* rangy-serializer.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = "rangy-serializer.js"; sourceTree = "<group>"; };
+		F49FFABE22A68D3200ABA120 /* scraperJS.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = scraperJS.js; sourceTree = "<group>"; };
+		F49FFAC022A68D3200ABA120 /* rangy-selectionsaverestore.js */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.javascript; path = "rangy-selectionsaverestore.js"; sourceTree = "<group>"; };
+		F4A90A4E2112EB73003D6D31 /* SharedUtils.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SharedUtils.h; sourceTree = "<group>"; };
+		F4A90A4F2112EB73003D6D31 /* SharedUtils.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SharedUtils.m; sourceTree = "<group>"; };
+		F4B77A1120D9479A0033600A /* main.jsbundle */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = main.jsbundle; sourceTree = "<group>"; };
+		F4B9945720C90A6400D295CE /* libsqlite3.0.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.0.tbd; path = usr/lib/libsqlite3.0.tbd; sourceTree = SDKROOT; };
+		F4B9948620C90A6D00D295CE /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		F4B9E0142100BDED000ADE6E /* MyLOFT Share.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "MyLOFT Share.entitlements"; sourceTree = "<group>"; };
+		F4B9E0152100C3F1000ADE6E /* MLJSInjectionHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MLJSInjectionHandler.h; sourceTree = "<group>"; };
+		F4B9E0162100C3F1000ADE6E /* MLJSInjectionHandler.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MLJSInjectionHandler.m; sourceTree = "<group>"; };
+		F4C444C4208B3BF600C33973 /* NSURLProtocol+WebKitSupport.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSURLProtocol+WebKitSupport.h"; sourceTree = "<group>"; };
+		F4C444F3208B3BF600C33973 /* NSURLProtocol+WebKitSupport.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSURLProtocol+WebKitSupport.m"; sourceTree = "<group>"; };
+		F4D3D9DF2278590900DF766C /* SharedFileHandler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SharedFileHandler.h; sourceTree = "<group>"; };
+		F4D3D9E02278590900DF766C /* SharedFileHandler.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SharedFileHandler.m; sourceTree = "<group>"; };
+		F4D98D78224A21BD0085112F /* PreviewItem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PreviewItem.h; sourceTree = "<group>"; };
+		F4D98D79224A21BD0085112F /* PreviewItem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PreviewItem.m; sourceTree = "<group>"; };
+		F4D98DBC224A22940085112F /* PDFDataSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PDFDataSource.h; sourceTree = "<group>"; };
+		F4D98DBD224A22940085112F /* PDFDataSource.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PDFDataSource.m; sourceTree = "<group>"; };
+		F4FAB19E241A7A68007C551D /* FreshChatCustomModule.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FreshChatCustomModule.m; sourceTree = "<group>"; };
+		F4FAB19F241A7A68007C551D /* FreshChatCustomModule.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FreshChatCustomModule.h; sourceTree = "<group>"; };
+		FDE0C834C31D4EE89C457C70 /* libCustomBrowser.a */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = archive.ar; path = libCustomBrowser.a; sourceTree = "<group>"; };
+		FE645012E3B5EDC6ED917618 /* Pods_AddLink.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AddLink.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF3DCBA6CEF91BF930C2FBCA /* Pods-MyLOFT.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyLOFT.release.xcconfig"; path = "Target Support Files/Pods-MyLOFT/Pods-MyLOFT.release.xcconfig"; sourceTree = "<group>"; };
+		FFD4B18D74ED993A29189F52 /* Pods-MyLOFT Share.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MyLOFT Share.release.xcconfig"; path = "Target Support Files/Pods-MyLOFT Share/Pods-MyLOFT Share.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F447C804247419C000780EB9 /* UserNotifications.framework in Frameworks */,
+				F4439BCA22CC82BA005186B7 /* JavaScriptCore.framework in Frameworks */,
+				F42AB090213EAF4C004BA1AB /* CoreSpotlight.framework in Frameworks */,
+				F44AECA1210092F000482E72 /* PDFKit.framework in Frameworks */,
+				F4B9948720C90A6D00D295CE /* libsqlite3.tbd in Frameworks */,
+				F4B9948520C90A6400D295CE /* libsqlite3.0.tbd in Frameworks */,
+				F43159E9220C5DC500871B8C /* NetworkExtension.framework in Frameworks */,
+				CBB72D5DE062EE339B0D9DE0 /* Pods_MyLOFT.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F411545321C0D82D00B5D6BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F424F5D622E9C60C0059AE88 /* NetworkExtension.framework in Frameworks */,
+				4C8664D4DB3131111B16E82E /* Pods_MyLOFT_VPN.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F411DB372165FA3500F5FEB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2D0AE057423DB425BA730AB1 /* Pods_AddLink.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4314895208727370089D996 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F40F1CC021D7C5190051897E /* NetworkExtension.framework in Frameworks */,
+				75AB72D0FD63369E6F8E907C /* Pods_MyLOFT_Share.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13B07FAE1A68108700A75B9A /* MyLOFT */ = {
+			isa = PBXGroup;
+			children = (
+				14381FC4251248F10018BDD9 /* LaunchScreen.storyboard */,
+				F43E728022CDD8D60008A5BE /* assets */,
+				F43148ED208727FC0089D996 /* MyLOFT.entitlements */,
+				F4FB8FFB2420AB4C0013E7BB /* HybridPDFViewer */,
+				F49FFAB722A68D3200ABA120 /* jsAssets */,
+				F4D3D99C227858ED00DF766C /* SharedFileHandler */,
+				F41FB14B21E880C9006DFB9B /* MLToast */,
+				F415774421BE3EE500401761 /* MVVPNHandler */,
+				F45022BF214B893D00178CE3 /* MLWKWebView */,
+				F42CE9AE21008F2E000B9C41 /* MVMyloftPDFViewer */,
+				F41F69C52088A612004A71E7 /* MLWebView */,
+				F4FAB19D241A7A68007C551D /* FreshChatCustomModule */,
+				13B07FAF1A68108700A75B9A /* AppDelegate.h */,
+				13B07FB01A68108700A75B9A /* AppDelegate.m */,
+				F414F8152191B8A20039A6C1 /* NativeReachability.h */,
+				F414F7DA2191B8A10039A6C1 /* NativeReachability.m */,
+				F414F8172191C4430039A6C1 /* NativeReachabilityModule.h */,
+				F414F8182191C4430039A6C1 /* NativeReachabilityModule.m */,
+				F42AB056213EAEB5004BA1AB /* SearchIndexManager.h */,
+				F42AB057213EAEB5004BA1AB /* SearchIndexManager.m */,
+				A4AA58B82AB84BD600DBFA63 /* UIColor+Hex.h */,
+				A4AA58B92AB84BD700DBFA63 /* UIColor+Hex.m */,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				F4B77A1120D9479A0033600A /* main.jsbundle */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				13B07FB71A68108700A75B9A /* main.m */,
+				F497B11121B900D100967717 /* GoogleService-Info.plist */,
+				A42137682A8E34A40011D8F2 /* StringWidthModule.h */,
+				A42137692A8E34BF0011D8F2 /* StringWidthModule.m */,
+				A47CB5852AB2FE1A009F1BDD /* ThemeManager.h */,
+				A47CB5862AB2FE3B009F1BDD /* ThemeManager.m */,
+				A4AA589F2AB47FAE00DBFA63 /* UIColor+Hex.h */,
+				A4AA58A02AB47FC500DBFA63 /* UIColor+Hex.m */,
+				F42633C82BD6758200FB16D3 /* PrivacyInfo.xcprivacy */,
+			);
+			name = MyLOFT;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F447C803247419BF00780EB9 /* UserNotifications.framework */,
+				F4439B7B22CC82BA005186B7 /* JavaScriptCore.framework */,
+				F40F1CBF21D7C5190051897E /* NetworkExtension.framework */,
+				F42AB08F213EAF4C004BA1AB /* CoreSpotlight.framework */,
+				F44AECA0210092F000482E72 /* PDFKit.framework */,
+				F4B9948620C90A6D00D295CE /* libsqlite3.tbd */,
+				F4B9945720C90A6400D295CE /* libsqlite3.0.tbd */,
+				F4175267207F2D1800407B7A /* MapKit.framework */,
+				2D16E6891FA4F8E400B85C8A /* libReact.a */,
+				FE645012E3B5EDC6ED917618 /* Pods_AddLink.framework */,
+				206F14FC241B507C353DE76F /* Pods_MyLOFT.framework */,
+				14BEC807B7BE9F45599972ED /* Pods_MyLOFT_Share.framework */,
+				48F716E4760E5722F6169A72 /* Pods_MyLOFT_VPN.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		5912B8212074BA440046C1DF /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				E771DB736E5043219EBF35A6 /* libRNVectorIcons.a */,
+				0B32AC2E230B40F9BE8E652C /* libTextToSpeech.a */,
+				9A13B7EE222E4A37B1E63E5F /* libRNFetchBlob.a */,
+				10480F6BECC84260B1893FF4 /* libRNI18n.a */,
+				1469E7DEB1224AF3B9F2D967 /* libRNSpinkit.a */,
+				FDE0C834C31D4EE89C457C70 /* libCustomBrowser.a */,
+				AFB9C12E80F342CC8EC4AAC5 /* libRNDeviceInfo.a */,
+				D891E8850CAF46A09EC8753A /* libSplashScreen.a */,
+				B4A0F5971A7F401CBB92C046 /* libSQLite.a */,
+				3FD7655CC32045039B1FDAB7 /* libRCTUserDefaults.a */,
+				B35204055C8F474482B73729 /* libVoice.a */,
+				F179B7E1BEB043E793808B1D /* libFastImage.a */,
+				D25C7E8E214141CD89F2DE22 /* libRNTooltips.a */,
+				4B72855158EB4465BB20D941 /* RNMailTests.xctest */,
+				7AABA319A88B4D68B66E8631 /* libRNRSA.a */,
+				34D1B3ECA12441B6AD65D80E /* libRNMail.a */,
+				77E8823F86C641D790C2B858 /* libRNSVG.a */,
+				42570CAA3363468CA6118690 /* libRNGoogleSignin.a */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				14006A3325A701CC007FE929 /* Config.xcconfig */,
+				13B07FAE1A68108700A75B9A /* MyLOFT */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				F411545721C0D82D00B5D6BD /* MyLOFT VPN */,
+				F4314899208727370089D996 /* MyLOFT Share */,
+				F4413E282139591B0023C632 /* MyLOFT Action */,
+				F411DB3B2165FA3500F5FEB6 /* AddLink */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				C923057B81AF4AD798D79962 /* Resources */,
+				5912B8212074BA440046C1DF /* Recovered References */,
+				D55029386F46A8DF342C3C95 /* Pods */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* MyLOFT.app */,
+				F4314898208727370089D996 /* MyLOFT Share.appex */,
+				F411DB3A2165FA3500F5FEB6 /* AddLink.appex */,
+				F411545621C0D82D00B5D6BD /* MyLOFT VPN.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A49F52142A65779B004B6ABA /* TagView */ = {
+			isa = PBXGroup;
+			children = (
+				A49F526B2A67BC87004B6ABA /* FlowLayout.h */,
+				A49F526C2A67BCA1004B6ABA /* FlowLayout.m */,
+				A49F52652A67A523004B6ABA /* TagCell.h */,
+				A49F52622A67A523004B6ABA /* TagCell.m */,
+			);
+			path = TagView;
+			sourceTree = "<group>";
+		};
+		C923057B81AF4AD798D79962 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F40C6E8D247C17950045B48E /* exportFileSupport.json */,
+				F4230E4224AB22AA00A2618F /* SFProDisplay-Bold.ttf */,
+				F4230E4124AB22AA00A2618F /* SFProDisplay-BoldItalic.ttf */,
+				F4230E3F24AB22A900A2618F /* SFProDisplay-Regular.ttf */,
+				F4230E4024AB22AA00A2618F /* SFProDisplay-RegularItalic.ttf */,
+				01CA5B03A6DF4D65BA577624 /* CustomIcons.ttf */,
+				F47F583624AE6A3F0066C46F /* Localizable.strings */,
+				A1237C83BE254363A68A1766 /* Mulish-Black.ttf */,
+				DC0D236A669E434A8936A1E7 /* Mulish-Bold.ttf */,
+				D6ADEAB47C37417FB1A31D32 /* Mulish-ExtraBold.ttf */,
+				C7047AEC67A54C0185631BE4 /* Mulish-ExtraLight.ttf */,
+				10775747C8564E69B271DFBD /* Mulish-Light.ttf */,
+				4F4CF1B77B754D18B3A2D737 /* Mulish-Medium.ttf */,
+				C68ADD85DC0D49FA89D71844 /* Mulish-Regular.ttf */,
+				E468B01A558C441193F88793 /* Mulish-SemiBold.ttf */,
+				DF26D6810DE64D258D5BC926 /* Mulish-SemiBoldItalic.ttf */,
+				5C49977625484681B7113BFD /* index.js */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		D55029386F46A8DF342C3C95 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7A124BC2BDE3ADAFD604E1C3 /* Pods-AddLink.debug.xcconfig */,
+				94B70A667513A716E4FDC0F2 /* Pods-AddLink.release.xcconfig */,
+				39F1E8D52D4D0E6D8E3FEA6A /* Pods-MyLOFT.debug.xcconfig */,
+				FF3DCBA6CEF91BF930C2FBCA /* Pods-MyLOFT.release.xcconfig */,
+				7BF46B8863C990304C9D91DF /* Pods-MyLOFT Share.debug.xcconfig */,
+				FFD4B18D74ED993A29189F52 /* Pods-MyLOFT Share.release.xcconfig */,
+				79892BDB8458878F6CCBD5B3 /* Pods-MyLOFT VPN.debug.xcconfig */,
+				8475B204CA3DD1A22F97A65D /* Pods-MyLOFT VPN.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		F411545721C0D82D00B5D6BD /* MyLOFT VPN */ = {
+			isa = PBXGroup;
+			children = (
+				F411545821C0D82D00B5D6BD /* PacketTunnelProvider.swift */,
+				F456729421CF8C7400E90B17 /* MVProxyConfigModel.swift */,
+				F411545A21C0D82D00B5D6BD /* Info.plist */,
+				F411545B21C0D82D00B5D6BD /* MyLOFT_VPN.entitlements */,
+				F456729321CF8C7400E90B17 /* MyLOFT-Bridging-Header.h */,
+			);
+			path = "MyLOFT VPN";
+			sourceTree = "<group>";
+		};
+		F411DB3B2165FA3500F5FEB6 /* AddLink */ = {
+			isa = PBXGroup;
+			children = (
+				F411DB582166007C00F5FEB6 /* AddLink.entitlements */,
+				F4413E292139591B0023C632 /* ActionViewController.h */,
+				F4413E2A2139591B0023C632 /* ActionViewController.m */,
+				F411DB3C2165FA3500F5FEB6 /* ShareViewController.h */,
+				F411DB3D2165FA3500F5FEB6 /* ShareViewController.m */,
+				F411DB3F2165FA3500F5FEB6 /* MainInterface.storyboard */,
+				F411DB422165FA3500F5FEB6 /* Info.plist */,
+			);
+			path = AddLink;
+			sourceTree = "<group>";
+		};
+		F415612D21DF93F3007B6677 /* PocketSocket */ = {
+			isa = PBXGroup;
+			children = (
+				F415612E21DF93F3007B6677 /* PSWebSocketInflater.m */,
+				F415612F21DF93F3007B6677 /* PSWebSocketDeflater.m */,
+				F415613021DF93F3007B6677 /* PSWebSocketBuffer.h */,
+				F415613121DF93F3007B6677 /* PSWebSocketNetworkThread.h */,
+				F415613221DF93F3007B6677 /* PSWebSocketUTF8Decoder.m */,
+				F415613321DF93F3007B6677 /* PSWebSocket.h */,
+				F415613421DF93F3007B6677 /* PSWebSocketInternal.h */,
+				F415613521DF93F3007B6677 /* PSWebSocketServer.h */,
+				F415613621DF93F3007B6677 /* PSWebSocketDriver.m */,
+				F415613721DF93F3007B6677 /* PSWebSocketBuffer.m */,
+				F415613821DF93F3007B6677 /* PSWebSocketDeflater.h */,
+				F415613921DF93F3007B6677 /* PSWebSocketInflater.h */,
+				F415613A21DF93F3007B6677 /* PSWebSocketUTF8Decoder.h */,
+				F415613B21DF93F3007B6677 /* PSWebSocketNetworkThread.m */,
+				F415613C21DF93F3007B6677 /* PSWebSocketTypes.h */,
+				F415613D21DF93F3007B6677 /* PocketSocket-Prefix.pch */,
+				F415613E21DF93F3007B6677 /* PSWebSocket.m */,
+				F415613F21DF93F3007B6677 /* PSWebSocketDriver.h */,
+				F415614021DF93F3007B6677 /* PSWebSocketServer.m */,
+			);
+			path = PocketSocket;
+			sourceTree = "<group>";
+		};
+		F415774421BE3EE500401761 /* MVVPNHandler */ = {
+			isa = PBXGroup;
+			children = (
+				F415612D21DF93F3007B6677 /* PocketSocket */,
+				F491DF3621D656340030C760 /* MVVPNManager.h */,
+				F491DF3821D656340030C760 /* MVVPNManager.m */,
+				F491DF3521D656340030C760 /* MVProxyConfigModel.h */,
+				F491DF3921D656340030C760 /* MVProxyConfigModel.m */,
+				F491DF3721D656340030C760 /* NEKitRule.conf */,
+				F40F1C7C21D7A93B0051897E /* MVVPNManagerAppHelper.h */,
+				F40F1C7D21D7A93B0051897E /* MVVPNManagerAppHelper.m */,
+			);
+			path = MVVPNHandler;
+			sourceTree = "<group>";
+		};
+		F41DC683227B1EB60007F485 /* ArticleFonts */ = {
+			isa = PBXGroup;
+			children = (
+				F41DC67B227B1EB00007F485 /* Lato-Bold.ttf */,
+				F41DC637227B1EB00007F485 /* Lato-Regular.ttf */,
+				F41DC67C227B1EB00007F485 /* Lora-Regular.ttf */,
+				F41DC67A227B1EB00007F485 /* PlayfairDisplay-Black.ttf */,
+				F41DC67D227B1EB00007F485 /* PlayfairDisplay-BoldItalic.ttf */,
+			);
+			path = ArticleFonts;
+			sourceTree = "<group>";
+		};
+		F41F69C52088A612004A71E7 /* MLWebView */ = {
+			isa = PBXGroup;
+			children = (
+				F41DC683227B1EB60007F485 /* ArticleFonts */,
+				F4C444C4208B3BF600C33973 /* NSURLProtocol+WebKitSupport.h */,
+				F4C444F3208B3BF600C33973 /* NSURLProtocol+WebKitSupport.m */,
+				F4B9E0152100C3F1000ADE6E /* MLJSInjectionHandler.h */,
+				F4B9E0162100C3F1000ADE6E /* MLJSInjectionHandler.m */,
+				F4A90A4E2112EB73003D6D31 /* SharedUtils.h */,
+				F4A90A4F2112EB73003D6D31 /* SharedUtils.m */,
+			);
+			path = MLWebView;
+			sourceTree = "<group>";
+		};
+		F41FB14B21E880C9006DFB9B /* MLToast */ = {
+			isa = PBXGroup;
+			children = (
+				F41FB14F21E8857B006DFB9B /* UIView+Toast.h */,
+				F41FB15021E8857B006DFB9B /* UIView+Toast.m */,
+			);
+			path = MLToast;
+			sourceTree = "<group>";
+		};
+		F42ABD472101B01D009A9429 /* AFNetworking */ = {
+			isa = PBXGroup;
+			children = (
+				F42ABD482101B01D009A9429 /* AFSecurityPolicy.h */,
+				F42ABD492101B01D009A9429 /* AFNetworkReachabilityManager.h */,
+				F42ABD4A2101B01D009A9429 /* AFURLSessionManager.h */,
+				F42ABD4B2101B01D009A9429 /* AFURLRequestSerialization.h */,
+				F42ABD4C2101B01D009A9429 /* AFURLResponseSerialization.m */,
+				F42ABD4D2101B01D009A9429 /* AFHTTPSessionManager.m */,
+				F42ABD4E2101B01D009A9429 /* AFURLResponseSerialization.h */,
+				F42ABD4F2101B01D009A9429 /* AFURLSessionManager.m */,
+				F42ABD502101B01D009A9429 /* AFURLRequestSerialization.m */,
+				F42ABD512101B01D009A9429 /* AFNetworking.h */,
+				F42ABD522101B01D009A9429 /* AFNetworkReachabilityManager.m */,
+				F42ABD532101B01D009A9429 /* AFSecurityPolicy.m */,
+				F42ABD542101B01D009A9429 /* AFCompatibilityMacros.h */,
+				F42ABD552101B01D009A9429 /* AFHTTPSessionManager.h */,
+			);
+			path = AFNetworking;
+			sourceTree = "<group>";
+		};
+		F42CE9AE21008F2E000B9C41 /* MVMyloftPDFViewer */ = {
+			isa = PBXGroup;
+			children = (
+				F44AEC40210092DF00482E72 /* CustomViewer */,
+				F42CE9AF21008F3E000B9C41 /* MVMyloftPDFViewer.h */,
+				F42CE9B021008F3E000B9C41 /* MVMyloftPDFViewer.m */,
+			);
+			path = MVMyloftPDFViewer;
+			sourceTree = "<group>";
+		};
+		F4314899208727370089D996 /* MyLOFT Share */ = {
+			isa = PBXGroup;
+			children = (
+				F4B9E0142100BDED000ADE6E /* MyLOFT Share.entitlements */,
+				F42ABD472101B01D009A9429 /* AFNetworking */,
+				F43148F220872A500089D996 /* ThirdParty */,
+				F43148EE208729870089D996 /* folders.json */,
+				F43148EF208729870089D996 /* tags.json */,
+				F427AEE2213D4BE40067B5C5 /* MLMLScrapedInfo.h */,
+				F427AEE3213D4BE50067B5C5 /* MLMLScrapedInfo.m */,
+				F43148DB208727A20089D996 /* ShareVC.h */,
+				F43148E2208727A30089D996 /* ShareVC.m */,
+				F432B82B2106087A00C536CC /* NSArray+HOF.h */,
+				F432B82C2106087A00C536CC /* NSArray+HOF.m */,
+				F43148DE208727A20089D996 /* ExtToast+UIView.h */,
+				F43148DD208727A20089D996 /* ExtToast+UIView.m */,
+				F43148D7208727A10089D996 /* NSString+URLExtractor.h */,
+				F43148D8208727A10089D996 /* NSString+URLExtractor.m */,
+				F43148D5208727A10089D996 /* ShareCallbackDelegate.h */,
+				F43148DC208727A20089D996 /* TagChip.h */,
+				F43148E3208727A30089D996 /* TagChip.m */,
+				F43148E0208727A30089D996 /* TagChip.xib */,
+				F43148E4208727A30089D996 /* TagsVC.h */,
+				F43148D6208727A10089D996 /* TagsVC.m */,
+				F431489A208727370089D996 /* ShareViewController.h */,
+				F431489B208727370089D996 /* ShareViewController.m */,
+				F431489D208727370089D996 /* MainInterface.storyboard */,
+				F43148A0208727370089D996 /* Info.plist */,
+				F432B8282105EED300C536CC /* MLTagModel.h */,
+				F432B8292105EED300C536CC /* MLTagModel.m */,
+				F42ABD9121022003009A9429 /* MLButton.h */,
+				F42ABD9221022003009A9429 /* MLButton.m */,
+				F423D12621032CA900F60468 /* CapsuleButton.h */,
+				F423D12721032CA900F60468 /* CapsuleButton.m */,
+				F432B7F02105D91400C536CC /* NetworkHandler.h */,
+				F432B7F12105D91400C536CC /* NetworkHandler.m */,
+				F421D9752122C96500A782BF /* WebviewVC.h */,
+				F421D9762122C96500A782BF /* WebviewVC.m */,
+			);
+			path = "MyLOFT Share";
+			sourceTree = "<group>";
+		};
+		F43148F220872A500089D996 /* ThirdParty */ = {
+			isa = PBXGroup;
+			children = (
+				F43148F320872A500089D996 /* UIImage+WebP.m */,
+				F43148F420872A500089D996 /* MKAnnotationView+WebCache.m */,
+				F43148F520872A500089D996 /* NSImage+WebCache.h */,
+				F43148F620872A500089D996 /* UIImageView+WebCache.h */,
+				F43148F720872A500089D996 /* NSData+ImageContentType.h */,
+				F43148F820872A500089D996 /* SDWebImageManager.m */,
+				F43148F920872A500089D996 /* SDWebImageDecoder.m */,
+				F43148FA20872A500089D996 /* SDWebImageDownloaderOperation.h */,
+				F43148FB20872A500089D996 /* UIImageView+HighlightedWebCache.m */,
+				F43148FC20872A500089D996 /* SDImageCache.h */,
+				F43148FD20872A500089D996 /* SDImageCacheConfig.h */,
+				F43148FF20872A500089D996 /* SDWebImageDownloader.m */,
+				F431490020872A500089D996 /* UIImage+GIF.m */,
+				F431490120872A500089D996 /* UIButton+WebCache.h */,
+				F431490220872A500089D996 /* UIImage+MultiFormat.m */,
+				F431490320872A500089D996 /* SDWebImageCompat.m */,
+				F431490420872A500089D996 /* SDWebImagePrefetcher.m */,
+				F431490520872A500089D996 /* UIView+WebCache.h */,
+				F431490620872A500089D996 /* UIView+WebCacheOperation.h */,
+				F431490720872A500089D996 /* MKAnnotationView+WebCache.h */,
+				F431490820872A500089D996 /* UIImage+WebP.h */,
+				F431490920872A500089D996 /* SDImageCache.m */,
+				F431490A20872A500089D996 /* UIImageView+HighlightedWebCache.h */,
+				F431490B20872A500089D996 /* SDWebImageDownloaderOperation.m */,
+				F431490C20872A500089D996 /* Reachability */,
+				F431490F20872A500089D996 /* SDWebImageDecoder.h */,
+				F431491020872A500089D996 /* SDWebImageManager.h */,
+				F431491120872A500089D996 /* NSData+ImageContentType.m */,
+				F431491220872A500089D996 /* UIImageView+WebCache.m */,
+				F431491320872A500089D996 /* SDWebImageOperation.h */,
+				F431491420872A500089D996 /* NSImage+WebCache.m */,
+				F431491520872A500089D996 /* SDWebImageDownloader.h */,
+				F431491620872A500089D996 /* SDImageCacheConfig.m */,
+				F431491720872A500089D996 /* UIView+WebCacheOperation.m */,
+				F431491820872A500089D996 /* UIView+WebCache.m */,
+				F431491920872A500089D996 /* SDWebImagePrefetcher.h */,
+				F431491A20872A500089D996 /* SDWebImageCompat.h */,
+				F431491B20872A500089D996 /* UIImage+MultiFormat.h */,
+				F431491C20872A500089D996 /* UIButton+WebCache.m */,
+				F431491D20872A500089D996 /* UIImage+GIF.h */,
+			);
+			path = ThirdParty;
+			sourceTree = "<group>";
+		};
+		F431490C20872A500089D996 /* Reachability */ = {
+			isa = PBXGroup;
+			children = (
+				F431490D20872A500089D996 /* Reachability.m */,
+				F431490E20872A500089D996 /* Reachability.h */,
+			);
+			path = Reachability;
+			sourceTree = "<group>";
+		};
+		F4413E282139591B0023C632 /* MyLOFT Action */ = {
+			isa = PBXGroup;
+			children = (
+				F4413E6E2139658B0023C632 /* MyLOFT Action.entitlements */,
+				F4413E2C2139591B0023C632 /* MainInterface.storyboard */,
+				F4413E2F2139591B0023C632 /* Info.plist */,
+			);
+			path = "MyLOFT Action";
+			sourceTree = "<group>";
+		};
+		F44AEC40210092DF00482E72 /* CustomViewer */ = {
+			isa = PBXGroup;
+			children = (
+				A49F52142A65779B004B6ABA /* TagView */,
+				F45E67D52111AFDD00F05F9E /* NSDate+TimeAgo.h */,
+				F45E679E2111AFDD00F05F9E /* NSDate+TimeAgo.m */,
+				F45E67D62111AFDE00F05F9E /* NSDateTimeAgo.bundle */,
+				A4AA58B32AB84BC300DBFA63 /* UIView+Gradient.h */,
+				A4AA58B22AB84BC300DBFA63 /* UIView+Gradient.m */,
+				F44AEC51210092DF00482E72 /* PDFHighlightsVC.h */,
+				F44AEC41210092DF00482E72 /* PDFHighlightsVC.m */,
+				F44AEC43210092DF00482E72 /* CustomPDFView.h */,
+				F44AEC4E210092DF00482E72 /* CustomPDFView.m */,
+				F44AEC42210092DF00482E72 /* HighlightCell.h */,
+				F44AEC4F210092DF00482E72 /* HighlightCell.m */,
+				F44AEC44210092DF00482E72 /* MLPoints.h */,
+				F44AEC50210092DF00482E72 /* MLPoints.m */,
+				F44AEC46210092DF00482E72 /* MLHighlight.h */,
+				F44AEC52210092DF00482E72 /* MLHighlight.m */,
+				F44AEC45210092DF00482E72 /* MLArticleHighlight.h */,
+				F44AEC53210092DF00482E72 /* MLArticleHighlight.m */,
+				F44AEC48210092DF00482E72 /* RootNavController.h */,
+				F44AEC54210092DF00482E72 /* RootNavController.m */,
+				F44AEC55210092DF00482E72 /* MVCardView.h */,
+				F44AEC47210092DF00482E72 /* MVCardView.m */,
+				F44AEC4D210092DF00482E72 /* MLBounds.h */,
+				F44AEC56210092DF00482E72 /* MLBounds.m */,
+				F43AD9E9248936B4000ACC70 /* PDFViewerStoryboard.storyboard */,
+				F44AEC4C210092DF00482E72 /* PDFDocPopMenuVC.h */,
+				F44AEC58210092DF00482E72 /* PDFDocPopMenuVC.m */,
+				F44AEC59210092DF00482E72 /* PDFTTSPlayerVC.h */,
+				F44AEC4A210092DF00482E72 /* PDFTTSPlayerVC.m */,
+				F44AEC5A210092DF00482E72 /* OutlineView.h */,
+				F44AEC4B210092DF00482E72 /* OutlineView.m */,
+				F44AEC5C210092DF00482E72 /* MLMLPDFHighlightModel.h */,
+				F44AEC49210092DF00482E72 /* PDFDocViewerVC.h */,
+				F44AEC5B210092DF00482E72 /* PDFDocViewerVC.m */,
+				F418411021E4982D00C048E6 /* DialogBoxVC.h */,
+				F418411121E4982D00C048E6 /* DialogBoxVC.m */,
+				F43AD9EE24897829000ACC70 /* CustomNavTitleView.h */,
+				F43AD9EF24897829000ACC70 /* CustomNavTitleView.m */,
+				A4E575732A67FE8300BA6E73 /* CustomUIView.h */,
+				A4E575712A67FD8700BA6E73 /* CustomUIView.m */,
+				A4AA58992AB46C0900DBFA63 /* UIView+Gradient.h */,
+				A4AA589A2AB46C2900DBFA63 /* UIView+Gradient.m */,
+			);
+			path = CustomViewer;
+			sourceTree = "<group>";
+		};
+		F45022BF214B893D00178CE3 /* MLWKWebView */ = {
+			isa = PBXGroup;
+			children = (
+				F4D98DBC224A22940085112F /* PDFDataSource.h */,
+				F4D98DBD224A22940085112F /* PDFDataSource.m */,
+				F4D98D78224A21BD0085112F /* PreviewItem.h */,
+				F4D98D79224A21BD0085112F /* PreviewItem.m */,
+				F45022C5214B893D00178CE3 /* MLWKWebView.h */,
+				F45022C2214B893D00178CE3 /* MLWKWebView.m */,
+				F45022C7214B893D00178CE3 /* MLWKWebViewManager.h */,
+				F45022C3214B893D00178CE3 /* MLWKWebViewManager.m */,
+				F45022C0214B893D00178CE3 /* WeakScriptMessageDelegate.h */,
+				F45022C4214B893D00178CE3 /* WeakScriptMessageDelegate.m */,
+				F45022C6214B893D00178CE3 /* WKProcessPool+SharedProcessPool.h */,
+				F45022C1214B893D00178CE3 /* WKProcessPool+SharedProcessPool.m */,
+				F44AAE2A215E1D32007EC514 /* MLHeadRequester.h */,
+				F44AAE2B215E1D32007EC514 /* MLHeadRequester.m */,
+			);
+			path = MLWKWebView;
+			sourceTree = "<group>";
+		};
+		F49FFAB722A68D3200ABA120 /* jsAssets */ = {
+			isa = PBXGroup;
+			children = (
+				F49FFAB822A68D3200ABA120 /* rangy-core.js */,
+				F49FFAB922A68D3200ABA120 /* rangy-classapplier.js */,
+				F49FFABA22A68D3200ABA120 /* scraperJS-2.js */,
+				F49FFABB22A68D3200ABA120 /* rangy-textrange.js */,
+				F49FFABC22A68D3200ABA120 /* rangy-highlighter.js */,
+				F49FFABD22A68D3200ABA120 /* rangy-serializer.js */,
+				F49FFABE22A68D3200ABA120 /* scraperJS.js */,
+				F49FFAC022A68D3200ABA120 /* rangy-selectionsaverestore.js */,
+			);
+			path = jsAssets;
+			sourceTree = "<group>";
+		};
+		F4D3D99C227858ED00DF766C /* SharedFileHandler */ = {
+			isa = PBXGroup;
+			children = (
+				F4D3D9DF2278590900DF766C /* SharedFileHandler.h */,
+				F4D3D9E02278590900DF766C /* SharedFileHandler.m */,
+			);
+			path = SharedFileHandler;
+			sourceTree = "<group>";
+		};
+		F4FAB19D241A7A68007C551D /* FreshChatCustomModule */ = {
+			isa = PBXGroup;
+			children = (
+				F4FAB19E241A7A68007C551D /* FreshChatCustomModule.m */,
+				F4FAB19F241A7A68007C551D /* FreshChatCustomModule.h */,
+			);
+			path = FreshChatCustomModule;
+			sourceTree = "<group>";
+		};
+		F4FB8FFB2420AB4C0013E7BB /* HybridPDFViewer */ = {
+			isa = PBXGroup;
+			children = (
+				F49AFC1D2420F81F0072432D /* pdfBuild */,
+				F49AFBCA2420F81F0072432D /* web */,
+			);
+			path = HybridPDFViewer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		13B07F861A680F5B00A75B9A /* MyLOFT */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "MyLOFT" */;
+			buildPhases = (
+				4289B421B0FDD86E36F67C4B /* [CP] Check Pods Manifest.lock */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				F43148D4208727370089D996 /* Embed App Extensions */,
+				F40F680021CF855600E64FD5 /* [CP] Copy Framework */,
+				F4A2E2EA22EF2776000B18D6 /* Carting */,
+				F443DED02424CE1000294676 /* ShellScript */,
+				957FBE9C8BCB39D928E52D2B /* [CP] Embed Pods Frameworks */,
+				2F1EAB766369EAFA2B320B49 /* [CP-User] [RNFB] Core Configuration */,
+				ADD8EA1BA0DF438E8AA573ED /* Upload Debug Symbols to Sentry */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F43148A2208727370089D996 /* PBXTargetDependency */,
+				F411DB442165FA3500F5FEB6 /* PBXTargetDependency */,
+				F411545D21C0D82D00B5D6BD /* PBXTargetDependency */,
+			);
+			name = MyLOFT;
+			productName = "Hello World";
+			productReference = 13B07F961A680F5B00A75B9A /* MyLOFT.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F411545521C0D82D00B5D6BD /* MyLOFT VPN */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F411545F21C0D82E00B5D6BD /* Build configuration list for PBXNativeTarget "MyLOFT VPN" */;
+			buildPhases = (
+				51925480F04E8943B025DCFC /* [CP] Check Pods Manifest.lock */,
+				F411545221C0D82D00B5D6BD /* Sources */,
+				F411545321C0D82D00B5D6BD /* Frameworks */,
+				F411545421C0D82D00B5D6BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MyLOFT VPN";
+			productName = "MyLOFT VPN";
+			productReference = F411545621C0D82D00B5D6BD /* MyLOFT VPN.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F411DB392165FA3500F5FEB6 /* AddLink */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F411DB462165FA3500F5FEB6 /* Build configuration list for PBXNativeTarget "AddLink" */;
+			buildPhases = (
+				67E2CF2B6DF81A08E10AA2DE /* [CP] Check Pods Manifest.lock */,
+				F411DB362165FA3500F5FEB6 /* Sources */,
+				F411DB372165FA3500F5FEB6 /* Frameworks */,
+				F411DB382165FA3500F5FEB6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AddLink;
+			productName = AddLink;
+			productReference = F411DB3A2165FA3500F5FEB6 /* AddLink.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		F4314897208727370089D996 /* MyLOFT Share */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F43148D3208727370089D996 /* Build configuration list for PBXNativeTarget "MyLOFT Share" */;
+			buildPhases = (
+				B929B8F8B3187164F35C8680 /* [CP] Check Pods Manifest.lock */,
+				F4314894208727370089D996 /* Sources */,
+				F4314895208727370089D996 /* Frameworks */,
+				F4314896208727370089D996 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "MyLOFT Share";
+			productName = "MyLOFT Share";
+			productReference = F4314898208727370089D996 /* MyLOFT Share.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1000;
+				LastUpgradeCheck = 610;
+				ORGANIZATIONNAME = Facebook;
+				TargetAttributes = {
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1010;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.BackgroundModes = {
+								enabled = 0;
+							};
+							com.apple.Keychain = {
+								enabled = 1;
+							};
+							com.apple.NetworkExtensions.iOS = {
+								enabled = 1;
+							};
+							com.apple.Push = {
+								enabled = 1;
+							};
+							com.apple.SafariKeychain = {
+								enabled = 1;
+							};
+							com.apple.VPNLite = {
+								enabled = 1;
+							};
+						};
+					};
+					F411545521C0D82D00B5D6BD = {
+						CreatedOnToolsVersion = 10.0;
+						DevelopmentTeam = 2UVYE75C9N;
+						LastSwiftMigration = 1010;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.Keychain = {
+								enabled = 0;
+							};
+							com.apple.NetworkExtensions.iOS = {
+								enabled = 1;
+							};
+							com.apple.VPNLite = {
+								enabled = 1;
+							};
+						};
+					};
+					F411DB392165FA3500F5FEB6 = {
+						CreatedOnToolsVersion = 10.0;
+						DevelopmentTeam = 2UVYE75C9N;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+						};
+					};
+					F4314897208727370089D996 = {
+						CreatedOnToolsVersion = 9.2;
+						DevelopmentTeam = 2UVYE75C9N;
+						LastSwiftMigration = 1010;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 1;
+							};
+							com.apple.NetworkExtensions.iOS = {
+								enabled = 1;
+							};
+							com.apple.VPNLite = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "MyLOFT" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				English,
+				Base,
+				"zh-Hans",
+				es,
+				ja,
+				ru,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* MyLOFT */,
+				F4314897208727370089D996 /* MyLOFT Share */,
+				F411545521C0D82D00B5D6BD /* MyLOFT VPN */,
+				F411DB392165FA3500F5FEB6 /* AddLink */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA046C5628D835D800CEEE3A /* CustomIcons.ttf in Resources */,
+				F43974B12108944B0073E652 /* TagChip.xib in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				F4B77A1220D9479B0033600A /* main.jsbundle in Resources */,
+				F41DC680227B1EB00007F485 /* Lato-Bold.ttf in Resources */,
+				F49FFAD122A68D3300ABA120 /* rangy-selectionsaverestore.js in Resources */,
+				F40C6E8E247C17950045B48E /* exportFileSupport.json in Resources */,
+				F49FFACB22A68D3300ABA120 /* rangy-serializer.js in Resources */,
+				F47F583224AE6A3F0066C46F /* Localizable.strings in Resources */,
+				14381FC5251248F10018BDD9 /* LaunchScreen.storyboard in Resources */,
+				F49AFC1F2420F81F0072432D /* pdfBuild in Resources */,
+				F49FFAC922A68D3300ABA120 /* rangy-highlighter.js in Resources */,
+				F4230E4624AB22AA00A2618F /* SFProDisplay-Bold.ttf in Resources */,
+				F43AD9E7248936B4000ACC70 /* PDFViewerStoryboard.storyboard in Resources */,
+				F4230E4324AB22AA00A2618F /* SFProDisplay-Regular.ttf in Resources */,
+				F42633C92BD6758200FB16D3 /* PrivacyInfo.xcprivacy in Resources */,
+				F45E67D82111AFDE00F05F9E /* NSDateTimeAgo.bundle in Resources */,
+				F491DF3A21D656340030C760 /* NEKitRule.conf in Resources */,
+				F41DC67F227B1EB00007F485 /* PlayfairDisplay-Black.ttf in Resources */,
+				F4230E4424AB22AA00A2618F /* SFProDisplay-RegularItalic.ttf in Resources */,
+				F49FFAC122A68D3200ABA120 /* rangy-core.js in Resources */,
+				F49FFACD22A68D3300ABA120 /* scraperJS.js in Resources */,
+				F49AFC1E2420F81F0072432D /* web in Resources */,
+				C4DEFDFB2A164D8100F9699F /* assets in Resources */,
+				F41DC682227B1EB00007F485 /* PlayfairDisplay-BoldItalic.ttf in Resources */,
+				F4230E4524AB22AA00A2618F /* SFProDisplay-BoldItalic.ttf in Resources */,
+				F497B14F21B900D100967717 /* GoogleService-Info.plist in Resources */,
+				F49FFAC522A68D3300ABA120 /* scraperJS-2.js in Resources */,
+				F49FFAC322A68D3300ABA120 /* rangy-classapplier.js in Resources */,
+				F41DC681227B1EB00007F485 /* Lora-Regular.ttf in Resources */,
+				F41DC67E227B1EB00007F485 /* Lato-Regular.ttf in Resources */,
+				F49FFAC722A68D3300ABA120 /* rangy-textrange.js in Resources */,
+				B10B5A2B1BDE4D168C5E4DD6 /* Mulish-Black.ttf in Resources */,
+				6C9ED86BE81F4F0C8E0F5E77 /* Mulish-Bold.ttf in Resources */,
+				1063E2FE0C6B4787A3429E7E /* Mulish-ExtraBold.ttf in Resources */,
+				99A6CEFF0173411DB06F82E3 /* Mulish-ExtraLight.ttf in Resources */,
+				BB72A9E961F64F6C8DB67552 /* Mulish-Light.ttf in Resources */,
+				50A96867BFDC4B5EA3C60655 /* Mulish-Medium.ttf in Resources */,
+				9CE99DDF181C47E48DB7471D /* Mulish-Regular.ttf in Resources */,
+				C88CED2D6C704688BD53DD40 /* Mulish-SemiBold.ttf in Resources */,
+				2C3D449A10E44B0C978CE8C8 /* Mulish-SemiBoldItalic.ttf in Resources */,
+				B87FF3C7F08D4B4F8817E8E1 /* index.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F411545421C0D82D00B5D6BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F42633CB2BD6758200FB16D3 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F411DB382165FA3500F5FEB6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F411DB412165FA3500F5FEB6 /* MainInterface.storyboard in Resources */,
+				F47F583424AE6A3F0066C46F /* Localizable.strings in Resources */,
+				F42633CC2BD6758200FB16D3 /* PrivacyInfo.xcprivacy in Resources */,
+				F411DB562165FFD000F5FEB6 /* Images.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4314896208727370089D996 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F43148F1208729870089D996 /* tags.json in Resources */,
+				F49FFAC422A68D3300ABA120 /* rangy-classapplier.js in Resources */,
+				F49FFACC22A68D3300ABA120 /* rangy-serializer.js in Resources */,
+				F49FFACE22A68D3300ABA120 /* scraperJS.js in Resources */,
+				F431493220872B5A0089D996 /* Images.xcassets in Resources */,
+				F43148EA208727A40089D996 /* TagChip.xib in Resources */,
+				F42633CA2BD6758200FB16D3 /* PrivacyInfo.xcprivacy in Resources */,
+				F43148F0208729870089D996 /* folders.json in Resources */,
+				F49FFAC622A68D3300ABA120 /* scraperJS-2.js in Resources */,
+				F431489F208727370089D996 /* MainInterface.storyboard in Resources */,
+				F49FFACA22A68D3300ABA120 /* rangy-highlighter.js in Resources */,
+				F40F1C5A21D7A56B0051897E /* NEKitRule.conf in Resources */,
+				F49FFAD222A68D3300ABA120 /* rangy-selectionsaverestore.js in Resources */,
+				F49FFAC222A68D3200ABA120 /* rangy-core.js in Resources */,
+				F47F583324AE6A3F0066C46F /* Localizable.strings in Resources */,
+				F49FFAC822A68D3300ABA120 /* rangy-textrange.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export SENTRY_PROPERTIES=sentry.properties\nexport EXTRA_PACKAGER_ARGS=\"--sourcemap-output $DERIVED_FILE_DIR/main.jsbundle.map\"\nexport NODE_BINARY=/opt/homebrew/bin/node\n../node_modules/react-native/scripts/react-native-xcode.sh\n/bin/sh -c \"$WITH_ENVIRONMENT ../node_modules/@sentry/react-native/scripts/collect-modules.sh\"\n";
+		};
+		2F1EAB766369EAFA2B320B49 /* [CP-User] [RNFB] Core Configuration */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "[CP-User] [RNFB] Core Configuration";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/usr/bin/env bash\n#\n# Copyright (c) 2016-present Invertase Limited & Contributors\n#\n# Licensed under the Apache License, Version 2.0 (the \"License\");\n# you may not use this library except in compliance with the License.\n# You may obtain a copy of the License at\n#\n#   http://www.apache.org/licenses/LICENSE-2.0\n#\n# Unless required by applicable law or agreed to in writing, software\n# distributed under the License is distributed on an \"AS IS\" BASIS,\n# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.\n# See the License for the specific language governing permissions and\n# limitations under the License.\n#\n\n##########################################################################\n##########################################################################\n#\n#  NOTE THAT IF YOU CHANGE THIS FILE YOU MUST RUN pod install AFTERWARDS\n#\n#  This file is installed as an Xcode build script in the project file\n#  by cocoapods, and you will not see your changes until you pod install\n#\n##########################################################################\n##########################################################################\n\nset -e\n\n_MAX_LOOKUPS=2;\n_SEARCH_RESULT=''\n_RN_ROOT_EXISTS=''\n_CURRENT_LOOKUPS=1\n_JSON_ROOT=\"'react-native'\"\n_JSON_FILE_NAME='firebase.json'\n_JSON_OUTPUT_BASE64='e30=' # { }\n_CURRENT_SEARCH_DIR=${PROJECT_DIR}\n_PLIST_BUDDY=/usr/libexec/PlistBuddy\n_TARGET_PLIST=\"${BUILT_PRODUCTS_DIR}/${INFOPLIST_PATH}\"\n_DSYM_PLIST=\"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist\"\n\n# plist arrays\n_PLIST_ENTRY_KEYS=()\n_PLIST_ENTRY_TYPES=()\n_PLIST_ENTRY_VALUES=()\n\nfunction setPlistValue {\n  echo \"info:      setting plist entry '$1' of type '$2' in file '$4'\"\n  ${_PLIST_BUDDY} -c \"Add :$1 $2 '$3'\" $4 || echo \"info:      '$1' already exists\"\n}\n\nfunction getFirebaseJsonKeyValue () {\n  if [[ ${_RN_ROOT_EXISTS} ]]; then\n    ruby -Ku -e \"require 'rubygems';require 'json'; output=JSON.parse('$1'); puts output[$_JSON_ROOT]['$2']\"\n  else\n    echo \"\"\n  fi;\n}\n\nfunction jsonBoolToYesNo () {\n  if [[ $1 == \"false\" ]]; then\n    echo \"NO\"\n  elif [[ $1 == \"true\" ]]; then\n    echo \"YES\"\n  else echo \"NO\"\n  fi\n}\n\necho \"info: -> RNFB build script started\"\necho \"info: 1) Locating ${_JSON_FILE_NAME} file:\"\n\nif [[ -z ${_CURRENT_SEARCH_DIR} ]]; then\n  _CURRENT_SEARCH_DIR=$(pwd)\nfi;\n\nwhile true; do\n  _CURRENT_SEARCH_DIR=$(dirname \"$_CURRENT_SEARCH_DIR\")\n  if [[ \"$_CURRENT_SEARCH_DIR\" == \"/\" ]] || [[ ${_CURRENT_LOOKUPS} -gt ${_MAX_LOOKUPS} ]]; then break; fi;\n  echo \"info:      ($_CURRENT_LOOKUPS of $_MAX_LOOKUPS) Searching in '$_CURRENT_SEARCH_DIR' for a ${_JSON_FILE_NAME} file.\"\n  _SEARCH_RESULT=$(find \"$_CURRENT_SEARCH_DIR\" -maxdepth 2 -name ${_JSON_FILE_NAME} -print | /usr/bin/head -n 1)\n  if [[ ${_SEARCH_RESULT} ]]; then\n    echo \"info:      ${_JSON_FILE_NAME} found at $_SEARCH_RESULT\"\n    break;\n  fi;\n  _CURRENT_LOOKUPS=$((_CURRENT_LOOKUPS+1))\ndone\n\nif [[ ${_SEARCH_RESULT} ]]; then\n  _JSON_OUTPUT_RAW=$(cat \"${_SEARCH_RESULT}\")\n  _RN_ROOT_EXISTS=$(ruby -Ku -e \"require 'rubygems';require 'json'; output=JSON.parse('$_JSON_OUTPUT_RAW'); puts output[$_JSON_ROOT]\" || echo '')\n\n  if [[ ${_RN_ROOT_EXISTS} ]]; then\n    if ! python3 --version >/dev/null 2>&1; then echo \"python3 not found, firebase.json file processing error.\" && exit 1; fi\n    _JSON_OUTPUT_BASE64=$(python3 -c 'import json,sys,base64;print(base64.b64encode(bytes(json.dumps(json.loads(open('\"'${_SEARCH_RESULT}'\"', '\"'rb'\"').read())['${_JSON_ROOT}']), '\"'utf-8'\"')).decode())' || echo \"e30=\")\n  fi\n\n  _PLIST_ENTRY_KEYS+=(\"firebase_json_raw\")\n  _PLIST_ENTRY_TYPES+=(\"string\")\n  _PLIST_ENTRY_VALUES+=(\"$_JSON_OUTPUT_BASE64\")\n\n  # config.app_data_collection_default_enabled\n  _APP_DATA_COLLECTION_ENABLED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"app_data_collection_default_enabled\")\n  if [[ $_APP_DATA_COLLECTION_ENABLED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseDataCollectionDefaultEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_APP_DATA_COLLECTION_ENABLED\")\")\n  fi\n\n  # config.analytics_auto_collection_enabled\n  _ANALYTICS_AUTO_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_auto_collection_enabled\")\n  if [[ $_ANALYTICS_AUTO_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FIREBASE_ANALYTICS_COLLECTION_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AUTO_COLLECTION\")\")\n  fi\n\n  # config.analytics_collection_deactivated\n  _ANALYTICS_DEACTIVATED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_collection_deactivated\")\n  if [[ $_ANALYTICS_DEACTIVATED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FIREBASE_ANALYTICS_COLLECTION_DEACTIVATED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_DEACTIVATED\")\")\n  fi\n\n  # config.analytics_idfv_collection_enabled\n  _ANALYTICS_IDFV_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_idfv_collection_enabled\")\n  if [[ $_ANALYTICS_IDFV_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_IDFV_COLLECTION_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_IDFV_COLLECTION\")\")\n  fi\n\n  # config.analytics_default_allow_analytics_storage\n  _ANALYTICS_STORAGE=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_analytics_storage\")\n  if [[ $_ANALYTICS_STORAGE ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_ANALYTICS_STORAGE\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_STORAGE\")\")\n  fi\n\n  # config.analytics_default_allow_ad_storage\n  _ANALYTICS_AD_STORAGE=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_ad_storage\")\n  if [[ $_ANALYTICS_AD_STORAGE ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_STORAGE\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AD_STORAGE\")\")\n  fi\n\n  # config.analytics_default_allow_ad_user_data\n  _ANALYTICS_AD_USER_DATA=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_ad_user_data\")\n  if [[ $_ANALYTICS_AD_USER_DATA ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_USER_DATA\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AD_USER_DATA\")\")\n  fi\n\n  # config.analytics_default_allow_ad_personalization_signals\n  _ANALYTICS_PERSONALIZATION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"analytics_default_allow_ad_personalization_signals\")\n  if [[ $_ANALYTICS_PERSONALIZATION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_PERSONALIZATION_SIGNALS\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_PERSONALIZATION\")\")\n  fi\n\n  # config.analytics_registration_with_ad_network_enabled\n  _ANALYTICS_REGISTRATION_WITH_AD_NETWORK=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"google_analytics_registration_with_ad_network_enabled\")\n  if [[ $_ANALYTICS_REGISTRATION_WITH_AD_NETWORK ]]; then\n    _PLIST_ENTRY_KEYS+=(\"GOOGLE_ANALYTICS_REGISTRATION_WITH_AD_NETWORK_ENABLED\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_REGISTRATION_WITH_AD_NETWORK\")\")\n  fi\n\n  # config.google_analytics_automatic_screen_reporting_enabled\n  _ANALYTICS_AUTO_SCREEN_REPORTING=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"google_analytics_automatic_screen_reporting_enabled\")\n  if [[ $_ANALYTICS_AUTO_SCREEN_REPORTING ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseAutomaticScreenReportingEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_ANALYTICS_AUTO_SCREEN_REPORTING\")\")\n  fi\n\n  # config.perf_auto_collection_enabled\n  _PERF_AUTO_COLLECTION=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"perf_auto_collection_enabled\")\n  if [[ $_PERF_AUTO_COLLECTION ]]; then\n    _PLIST_ENTRY_KEYS+=(\"firebase_performance_collection_enabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_PERF_AUTO_COLLECTION\")\")\n  fi\n\n  # config.perf_collection_deactivated\n  _PERF_DEACTIVATED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"perf_collection_deactivated\")\n  if [[ $_PERF_DEACTIVATED ]]; then\n    _PLIST_ENTRY_KEYS+=(\"firebase_performance_collection_deactivated\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_PERF_DEACTIVATED\")\")\n  fi\n\n  # config.messaging_auto_init_enabled\n  _MESSAGING_AUTO_INIT=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"messaging_auto_init_enabled\")\n  if [[ $_MESSAGING_AUTO_INIT ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseMessagingAutoInitEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_MESSAGING_AUTO_INIT\")\")\n  fi\n\n  # config.in_app_messaging_auto_colllection_enabled\n  _FIAM_AUTO_INIT=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"in_app_messaging_auto_collection_enabled\")\n  if [[ $_FIAM_AUTO_INIT ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseInAppMessagingAutomaticDataCollectionEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_FIAM_AUTO_INIT\")\")\n  fi\n\n  # config.app_check_token_auto_refresh\n  _APP_CHECK_TOKEN_AUTO_REFRESH=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"app_check_token_auto_refresh\")\n  if [[ $_APP_CHECK_TOKEN_AUTO_REFRESH ]]; then\n    _PLIST_ENTRY_KEYS+=(\"FirebaseAppCheckTokenAutoRefreshEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"$(jsonBoolToYesNo \"$_APP_CHECK_TOKEN_AUTO_REFRESH\")\")\n  fi\n\n  # config.crashlytics_disable_auto_disabler - undocumented for now - mainly for debugging, document if becomes useful\n  _CRASHLYTICS_AUTO_DISABLE_ENABLED=$(getFirebaseJsonKeyValue \"$_JSON_OUTPUT_RAW\" \"crashlytics_disable_auto_disabler\")\n  if [[ $_CRASHLYTICS_AUTO_DISABLE_ENABLED == \"true\" ]]; then\n    echo \"Disabled Crashlytics auto disabler.\" # do nothing\n  else\n    _PLIST_ENTRY_KEYS+=(\"FirebaseCrashlyticsCollectionEnabled\")\n    _PLIST_ENTRY_TYPES+=(\"bool\")\n    _PLIST_ENTRY_VALUES+=(\"NO\")\n  fi\nelse\n  _PLIST_ENTRY_KEYS+=(\"firebase_json_raw\")\n  _PLIST_ENTRY_TYPES+=(\"string\")\n  _PLIST_ENTRY_VALUES+=(\"$_JSON_OUTPUT_BASE64\")\n  echo \"warning:   A firebase.json file was not found, whilst this file is optional it is recommended to include it to configure firebase services in React Native Firebase.\"\nfi;\n\necho \"info: 2) Injecting Info.plist entries: \"\n\n# Log out the keys we're adding\nfor i in \"${!_PLIST_ENTRY_KEYS[@]}\"; do\n  echo \"    ->  $i) ${_PLIST_ENTRY_KEYS[$i]}\" \"${_PLIST_ENTRY_TYPES[$i]}\" \"${_PLIST_ENTRY_VALUES[$i]}\"\ndone\n\nfor plist in \"${_TARGET_PLIST}\" \"${_DSYM_PLIST}\" ; do\n  if [[ -f \"${plist}\" ]]; then\n\n    # paths with spaces break the call to setPlistValue. temporarily modify\n    # the shell internal field separator variable (IFS), which normally\n    # includes spaces, to consist only of line breaks\n    oldifs=$IFS\n    IFS=\"\n\"\n\n    for i in \"${!_PLIST_ENTRY_KEYS[@]}\"; do\n      setPlistValue \"${_PLIST_ENTRY_KEYS[$i]}\" \"${_PLIST_ENTRY_TYPES[$i]}\" \"${_PLIST_ENTRY_VALUES[$i]}\" \"${plist}\"\n    done\n\n    # restore the original internal field separator value\n    IFS=$oldifs\n  else\n    echo \"warning:   A Info.plist build output file was not found (${plist})\"\n  fi\ndone\n\necho \"info: <- RNFB build script finished\"\n";
+		};
+		4289B421B0FDD86E36F67C4B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MyLOFT-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		51925480F04E8943B025DCFC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MyLOFT VPN-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		67E2CF2B6DF81A08E10AA2DE /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AddLink-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		957FBE9C8BCB39D928E52D2B /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MyLOFT/Pods-MyLOFT-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MyLOFT/Pods-MyLOFT-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MyLOFT/Pods-MyLOFT-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		ADD8EA1BA0DF438E8AA573ED /* Upload Debug Symbols to Sentry */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Upload Debug Symbols to Sentry";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nif [ -f \"$WITH_ENVIRONMENT\" ]; then\n  . \"$WITH_ENVIRONMENT\"\nfi\nexport SENTRY_PROPERTIES=sentry.properties\n[ \"$SENTRY_INCLUDE_NATIVE_SOURCES\" = \"true\" ] && INCLUDE_SOURCES_FLAG=\"--include-sources\" || INCLUDE_SOURCES_FLAG=\"\"\n../node_modules/@sentry/cli/bin/sentry-cli debug-files upload \"$INCLUDE_SOURCES_FLAG\" \"$DWARF_DSYM_FOLDER_PATH\"\n";
+		};
+		B929B8F8B3187164F35C8680 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MyLOFT Share-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F40F680021CF855600E64FD5 /* [CP] Copy Framework */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 12;
+			files = (
+			);
+			inputFileListPaths = (
+				"$(SRCROOT)/InputFile.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Framework";
+			outputFileListPaths = (
+				"$(SRCROOT)/OutputFile.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "
+";
+		};
+		F443DED02424CE1000294676 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "
+";
+		};
+		F4A2E2EA22EF2776000B18D6 /* Carting */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = Carting;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#/usr/local/bin/carting lint\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F427AEE4213D4BE60067B5C5 /* MLMLScrapedInfo.m in Sources */,
+				F4FAB1A0241A7A68007C551D /* FreshChatCustomModule.m in Sources */,
+				F414F8192191C4440039A6C1 /* NativeReachabilityModule.m in Sources */,
+				F43AD9F024897829000ACC70 /* CustomNavTitleView.m in Sources */,
+				F45022FF214B893D00178CE3 /* MLWKWebView.m in Sources */,
+				F44AEC99210092DF00482E72 /* MLHighlight.m in Sources */,
+				F44AEC9F210092DF00482E72 /* PDFDocViewerVC.m in Sources */,
+				F44AEC95210092DF00482E72 /* OutlineView.m in Sources */,
+				F43974B42108AF290073E652 /* NetworkHandler.m in Sources */,
+				A47CB5872AB2FE3B009F1BDD /* ThemeManager.m in Sources */,
+				F42CE9B121008F3E000B9C41 /* MVMyloftPDFViewer.m in Sources */,
+				F4D98D7A224A21BD0085112F /* PreviewItem.m in Sources */,
+				F44AEC9A210092DF00482E72 /* MLArticleHighlight.m in Sources */,
+				F4D98DBE224A22940085112F /* PDFDataSource.m in Sources */,
+				F4B9E0172100C3F1000ADE6E /* MLJSInjectionHandler.m in Sources */,
+				F44AEC9C210092DF00482E72 /* MLBounds.m in Sources */,
+				F44AEC98210092DF00482E72 /* MLPoints.m in Sources */,
+				F44AEC9B210092DF00482E72 /* RootNavController.m in Sources */,
+				F418411221E4982D00C048E6 /* DialogBoxVC.m in Sources */,
+				A4AA58BA2AB84BD700DBFA63 /* UIColor+Hex.m in Sources */,
+				F4502301214B893D00178CE3 /* WeakScriptMessageDelegate.m in Sources */,
+				A421376A2A8E34BF0011D8F2 /* StringWidthModule.m in Sources */,
+				A4AA58A12AB47FC500DBFA63 /* UIColor+Hex.m in Sources */,
+				F43974BA2108AF5B0073E652 /* AFSecurityPolicy.m in Sources */,
+				F44AEC94210092DF00482E72 /* PDFTTSPlayerVC.m in Sources */,
+				F44AEC92210092DF00482E72 /* PDFHighlightsVC.m in Sources */,
+				F44AEC9E210092DF00482E72 /* PDFDocPopMenuVC.m in Sources */,
+				F415614421DF93F4007B6677 /* PSWebSocketDeflater.m in Sources */,
+				A4AA58B42AB84BC300DBFA63 /* UIView+Gradient.m in Sources */,
+				F4D3D9E12278590900DF766C /* SharedFileHandler.m in Sources */,
+				F43974B22108944E0073E652 /* TagChip.m in Sources */,
+				F415615621DF93F4007B6677 /* PSWebSocketServer.m in Sources */,
+				F4A90A502112EB73003D6D31 /* SharedUtils.m in Sources */,
+				F415615321DF93F4007B6677 /* PSWebSocket.m in Sources */,
+				F45022FE214B893D00178CE3 /* WKProcessPool+SharedProcessPool.m in Sources */,
+				A49F52662A67A523004B6ABA /* TagCell.m in Sources */,
+				F44AEC93210092DF00482E72 /* MVCardView.m in Sources */,
+				F44AEC96210092DF00482E72 /* CustomPDFView.m in Sources */,
+				F415614A21DF93F4007B6677 /* PSWebSocketDriver.m in Sources */,
+				F44AAE2C215E1D32007EC514 /* MLHeadRequester.m in Sources */,
+				F415614721DF93F4007B6677 /* PSWebSocketUTF8Decoder.m in Sources */,
+				F41FB15121E8857B006DFB9B /* UIView+Toast.m in Sources */,
+				F43974B72108AF5B0073E652 /* AFURLSessionManager.m in Sources */,
+				A4AA589B2AB46C2900DBFA63 /* UIView+Gradient.m in Sources */,
+				F43974B0210894440073E652 /* TagsVC.m in Sources */,
+				F43974B82108AF5B0073E652 /* AFURLRequestSerialization.m in Sources */,
+				F491DF3B21D656340030C760 /* MVVPNManager.m in Sources */,
+				F42AB058213EAEB5004BA1AB /* SearchIndexManager.m in Sources */,
+				F43974B52108AF5B0073E652 /* AFURLResponseSerialization.m in Sources */,
+				A49F526D2A67BCA1004B6ABA /* FlowLayout.m in Sources */,
+				F491DF3C21D656340030C760 /* MVProxyConfigModel.m in Sources */,
+				F44AEC97210092DF00482E72 /* HighlightCell.m in Sources */,
+				F43974B92108AF5B0073E652 /* AFNetworkReachabilityManager.m in Sources */,
+				F415614D21DF93F4007B6677 /* PSWebSocketBuffer.m in Sources */,
+				F43974B62108AF5B0073E652 /* AFHTTPSessionManager.m in Sources */,
+				F4502300214B893D00178CE3 /* MLWKWebViewManager.m in Sources */,
+				F45E67D72111AFDE00F05F9E /* NSDate+TimeAgo.m in Sources */,
+				F40F1C7E21D7A93B0051897E /* MVVPNManagerAppHelper.m in Sources */,
+				F415615021DF93F4007B6677 /* PSWebSocketNetworkThread.m in Sources */,
+				13B07FBC1A68108700A75B9A /* AppDelegate.m in Sources */,
+				F415614121DF93F4007B6677 /* PSWebSocketInflater.m in Sources */,
+				F43974B32108A3F90073E652 /* MLTagModel.m in Sources */,
+				F4C444F6208B3BF600C33973 /* NSURLProtocol+WebKitSupport.m in Sources */,
+				A4E575722A67FD8700BA6E73 /* CustomUIView.m in Sources */,
+				F414F8162191B8A20039A6C1 /* NativeReachability.m in Sources */,
+				13B07FC11A68108700A75B9A /* main.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F411545221C0D82D00B5D6BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F415614921DF93F4007B6677 /* PSWebSocketUTF8Decoder.m in Sources */,
+				A4AA58BC2AB84BD700DBFA63 /* UIColor+Hex.m in Sources */,
+				F415615521DF93F4007B6677 /* PSWebSocket.m in Sources */,
+				F415615221DF93F4007B6677 /* PSWebSocketNetworkThread.m in Sources */,
+				F456729621CF8C7400E90B17 /* MVProxyConfigModel.swift in Sources */,
+				F415614F21DF93F4007B6677 /* PSWebSocketBuffer.m in Sources */,
+				F415614621DF93F4007B6677 /* PSWebSocketDeflater.m in Sources */,
+				F411545921C0D82D00B5D6BD /* PacketTunnelProvider.swift in Sources */,
+				F415614C21DF93F4007B6677 /* PSWebSocketDriver.m in Sources */,
+				F415614321DF93F4007B6677 /* PSWebSocketInflater.m in Sources */,
+				A47CB5892AB2FE3B009F1BDD /* ThemeManager.m in Sources */,
+				A4AA589D2AB46C2900DBFA63 /* UIView+Gradient.m in Sources */,
+				F415615821DF93F4007B6677 /* PSWebSocketServer.m in Sources */,
+				A4AA58B62AB84BC300DBFA63 /* UIView+Gradient.m in Sources */,
+				A4AA58A32AB47FC500DBFA63 /* UIColor+Hex.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F411DB362165FA3500F5FEB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F411DB572166002A00F5FEB6 /* MLButton.m in Sources */,
+				A4AA58BD2AB84BD700DBFA63 /* UIColor+Hex.m in Sources */,
+				F411DB4C2165FECF00F5FEB6 /* SharedUtils.m in Sources */,
+				F411DB4E2165FEE500F5FEB6 /* NetworkHandler.m in Sources */,
+				F411DB4F2165FEEF00F5FEB6 /* NSString+URLExtractor.m in Sources */,
+				F411DB512165FF7C00F5FEB6 /* AFHTTPSessionManager.m in Sources */,
+				F411DB4A2165FDA400F5FEB6 /* ActionViewController.m in Sources */,
+				F4D3D9E32278590900DF766C /* SharedFileHandler.m in Sources */,
+				A47CB58A2AB2FE3B009F1BDD /* ThemeManager.m in Sources */,
+				F411DB522165FF7C00F5FEB6 /* AFURLSessionManager.m in Sources */,
+				F411DB3E2165FA3500F5FEB6 /* ShareViewController.m in Sources */,
+				F411DB532165FF7C00F5FEB6 /* AFURLRequestSerialization.m in Sources */,
+				F411DB4B2165FEC500F5FEB6 /* CapsuleButton.m in Sources */,
+				A4AA589E2AB46C2900DBFA63 /* UIView+Gradient.m in Sources */,
+				A4AA58A42AB47FC500DBFA63 /* UIColor+Hex.m in Sources */,
+				F411DB552165FF7C00F5FEB6 /* AFSecurityPolicy.m in Sources */,
+				F411DB502165FF7C00F5FEB6 /* AFURLResponseSerialization.m in Sources */,
+				F411DB542165FF7C00F5FEB6 /* AFNetworkReachabilityManager.m in Sources */,
+				A4AA58B72AB84BC300DBFA63 /* UIView+Gradient.m in Sources */,
+				F411DB4D2165FEDA00F5FEB6 /* ExtToast+UIView.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4314894208727370089D996 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F431492520872A500089D996 /* UIImage+MultiFormat.m in Sources */,
+				A4AA58BB2AB84BD700DBFA63 /* UIColor+Hex.m in Sources */,
+				F431489C208727370089D996 /* ShareViewController.m in Sources */,
+				F42ABD9321022003009A9429 /* MLButton.m in Sources */,
+				F432B82A2105EED300C536CC /* MLTagModel.m in Sources */,
+				F432B7F22105D91400C536CC /* NetworkHandler.m in Sources */,
+				F431492020872A500089D996 /* SDWebImageManager.m in Sources */,
+				F423D12821032CA900F60468 /* CapsuleButton.m in Sources */,
+				A4AA58A22AB47FC500DBFA63 /* UIColor+Hex.m in Sources */,
+				F415614221DF93F4007B6677 /* PSWebSocketInflater.m in Sources */,
+				F431491E20872A500089D996 /* UIImage+WebP.m in Sources */,
+				F42ABD8B2101B01D009A9429 /* AFURLResponseSerialization.m in Sources */,
+				A45C77EC2A67CA1D00E40E65 /* TagCell.m in Sources */,
+				F4B9E0182100C3F1000ADE6E /* MLJSInjectionHandler.m in Sources */,
+				F431492420872A500089D996 /* UIImage+GIF.m in Sources */,
+				F431493020872A500089D996 /* UIView+WebCache.m in Sources */,
+				A45C77EB2A67CA1A00E40E65 /* FlowLayout.m in Sources */,
+				A47CB5882AB2FE3B009F1BDD /* ThemeManager.m in Sources */,
+				F431492E20872A500089D996 /* SDImageCacheConfig.m in Sources */,
+				F40F1C5921D7A5500051897E /* MVProxyConfigModel.m in Sources */,
+				F42ABD8D2101B01D009A9429 /* AFURLSessionManager.m in Sources */,
+				F42ABD8C2101B01D009A9429 /* AFHTTPSessionManager.m in Sources */,
+				F431492920872A500089D996 /* SDWebImageDownloaderOperation.m in Sources */,
+				F415614E21DF93F4007B6677 /* PSWebSocketBuffer.m in Sources */,
+				F421D9772122C96500A782BF /* WebviewVC.m in Sources */,
+				F431492120872A500089D996 /* SDWebImageDecoder.m in Sources */,
+				F431491F20872A500089D996 /* MKAnnotationView+WebCache.m in Sources */,
+				F43148EB208727A40089D996 /* ShareVC.m in Sources */,
+				F431492B20872A500089D996 /* NSData+ImageContentType.m in Sources */,
+				F432B82D2106087A00C536CC /* NSArray+HOF.m in Sources */,
+				F431492A20872A500089D996 /* Reachability.m in Sources */,
+				A4AA58B52AB84BC300DBFA63 /* UIView+Gradient.m in Sources */,
+				F42ABD8E2101B01D009A9429 /* AFURLRequestSerialization.m in Sources */,
+				F431492720872A500089D996 /* SDWebImagePrefetcher.m in Sources */,
+				F415615121DF93F4007B6677 /* PSWebSocketNetworkThread.m in Sources */,
+				F431492F20872A500089D996 /* UIView+WebCacheOperation.m in Sources */,
+				F42ABC592121A4DE00ADEBE5 /* SharedUtils.m in Sources */,
+				F43AD9F124897A10000ACC70 /* CustomNavTitleView.m in Sources */,
+				F42ABD902101B01D009A9429 /* AFSecurityPolicy.m in Sources */,
+				F43148E5208727A30089D996 /* TagsVC.m in Sources */,
+				F415615721DF93F4007B6677 /* PSWebSocketServer.m in Sources */,
+				F431492D20872A500089D996 /* NSImage+WebCache.m in Sources */,
+				F415614821DF93F4007B6677 /* PSWebSocketUTF8Decoder.m in Sources */,
+				F415614B21DF93F4007B6677 /* PSWebSocketDriver.m in Sources */,
+				F415614521DF93F4007B6677 /* PSWebSocketDeflater.m in Sources */,
+				F43148EC208727A40089D996 /* TagChip.m in Sources */,
+				F4D3D9E22278590900DF766C /* SharedFileHandler.m in Sources */,
+				F415615421DF93F4007B6677 /* PSWebSocket.m in Sources */,
+				F431492620872A500089D996 /* SDWebImageCompat.m in Sources */,
+				F431493120872A500089D996 /* UIButton+WebCache.m in Sources */,
+				F431492820872A500089D996 /* SDImageCache.m in Sources */,
+				F42ABD8F2101B01D009A9429 /* AFNetworkReachabilityManager.m in Sources */,
+				F43148E6208727A30089D996 /* NSString+URLExtractor.m in Sources */,
+				F427AEE5213D4BE60067B5C5 /* MLMLScrapedInfo.m in Sources */,
+				F40F1C1B21D7A54C0051897E /* MVVPNManager.m in Sources */,
+				F43148E8208727A30089D996 /* ExtToast+UIView.m in Sources */,
+				F431492320872A500089D996 /* SDWebImageDownloader.m in Sources */,
+				F431492C20872A500089D996 /* UIImageView+WebCache.m in Sources */,
+				A4AA589C2AB46C2900DBFA63 /* UIView+Gradient.m in Sources */,
+				F431492220872A500089D996 /* UIImageView+HighlightedWebCache.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F411545D21C0D82D00B5D6BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F411545521C0D82D00B5D6BD /* MyLOFT VPN */;
+			targetProxy = F411545C21C0D82D00B5D6BD /* PBXContainerItemProxy */;
+		};
+		F411DB442165FA3500F5FEB6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F411DB392165FA3500F5FEB6 /* AddLink */;
+			targetProxy = F411DB432165FA3500F5FEB6 /* PBXContainerItemProxy */;
+		};
+		F43148A2208727370089D996 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4314897208727370089D996 /* MyLOFT Share */;
+			targetProxy = F43148A1208727370089D996 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		F411DB3F2165FA3500F5FEB6 /* MainInterface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F411DB402165FA3500F5FEB6 /* Base */,
+				F43AD9E22489363C000ACC70 /* zh-Hans */,
+				F43AD9E62489367D000ACC70 /* es */,
+				A47CB5832AB2A00E009F1BDD /* ja */,
+				59F8E3572B0CB764000E5F19 /* ru */,
+			);
+			name = MainInterface.storyboard;
+			sourceTree = "<group>";
+		};
+		F431489D208727370089D996 /* MainInterface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F431489E208727370089D996 /* Base */,
+				F43AD9E02489363C000ACC70 /* zh-Hans */,
+				F43AD9E42489367D000ACC70 /* es */,
+				A47CB5812AB2A00E009F1BDD /* ja */,
+				59F8E3552B0CB764000E5F19 /* ru */,
+			);
+			name = MainInterface.storyboard;
+			sourceTree = "<group>";
+		};
+		F43AD9E9248936B4000ACC70 /* PDFViewerStoryboard.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F43AD9E8248936B4000ACC70 /* Base */,
+				F43AD9EB248936C1000ACC70 /* zh-Hans */,
+				F43AD9ED248936C3000ACC70 /* es */,
+				A47CB5802AB2A00E009F1BDD /* ja */,
+				59F8E3542B0CB764000E5F19 /* ru */,
+			);
+			name = PDFViewerStoryboard.storyboard;
+			sourceTree = "<group>";
+		};
+		F4413E2C2139591B0023C632 /* MainInterface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F4413E2D2139591B0023C632 /* Base */,
+				F43AD9E12489363C000ACC70 /* zh-Hans */,
+				F43AD9E52489367D000ACC70 /* es */,
+				A47CB5822AB2A00E009F1BDD /* ja */,
+				59F8E3562B0CB764000E5F19 /* ru */,
+			);
+			name = MainInterface.storyboard;
+			sourceTree = "<group>";
+		};
+		F47F583624AE6A3F0066C46F /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F47F583524AE6A3F0066C46F /* zh-Hans */,
+				F47F583724AE6A420066C46F /* es */,
+				F47F583824AE6D200066C46F /* English */,
+				A47CB5842AB2A00E009F1BDD /* ja */,
+				59F8E3582B0CB764000E5F19 /* ru */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 39F1E8D52D4D0E6D8E3FEA6A /* Pods-MyLOFT.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = MyLOFT/MyLOFT.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = NO;
+				DEFINES_MODULE = NO;
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_BITCODE = NO;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-svgios/**",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-vector-iconsRNVectorIconsManager",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-ttsiosTextToSpeech",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-fetch-blobios/**",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-i18nios",
+					"$(SRCROOT)/../node_modules/react-native-spinkit/ios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
+					"$(SRCROOT)/../node_modules/react-native-device-info/ios/RNDeviceInfo",
+					"$(SRCROOT)/../node_modules/react-native-splash-screen/ios",
+					"$(SRCROOT)/../node_modules/react-native-sqlite-storage/src/ios",
+					"$(SRCROOT)/../node_modules/react-native-user-defaults",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-voiceiosVoice",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-fast-imageiosFastImage/**",
+					"$(SRCROOT)/../node_modules/react-native-tooltips/ios/**",
+					"$(SRCROOT)/../node_modules/react-native-rsa-native/ios",
+					"$(SRCROOT)/../node_modules/react-native-mail/RNMail",
+					"$(SRCROOT)/../node_modules/react-native-svg/ios/**",
+					"$(SRCROOT)/../node_modules/react-native-google-signin/ios/RNGoogleSignin",
+					"$(SRCROOT)/../node_modules/react-native-orientation-locker/iOS/RCTOrientation",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-flurry-sdkiosReactNativeFlurry",
+					"$(SRCROOT)/../../react-native/React/**",
+				);
+				INFOPLIST_FILE = MyLOFT/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MARKETING_VERSION = 2.0.39;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eclat.ios.myloft;
+				PRODUCT_NAME = MyLOFT;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "MyLOFT VPN/MyLOFT-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FF3DCBA6CEF91BF930C2FBCA /* Pods-MyLOFT.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = MyLOFT/MyLOFT.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = NO;
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GCC_OPTIMIZATION_LEVEL = 1;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-svgios/**",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-vector-iconsRNVectorIconsManager",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-ttsiosTextToSpeech",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-fetch-blobios/**",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-i18nios",
+					"$(SRCROOT)/../node_modules/react-native-spinkit/ios/**",
+					"$(SRCROOT)/../node_modules/react-native-camera/ios/**",
+					"$(SRCROOT)/../node_modules/react-native-device-info/ios/RNDeviceInfo",
+					"$(SRCROOT)/../node_modules/react-native-splash-screen/ios",
+					"$(SRCROOT)/../node_modules/react-native-sqlite-storage/src/ios",
+					"$(SRCROOT)/../node_modules/react-native-user-defaults",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-voiceiosVoice",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-fast-imageiosFastImage/**",
+					"$(SRCROOT)/../node_modules/react-native-tooltips/ios/**",
+					"$(SRCROOT)/../node_modules/react-native-rsa-native/ios",
+					"$(SRCROOT)/../node_modules/react-native-mail/RNMail",
+					"$(SRCROOT)/../node_modules/react-native-svg/ios/**",
+					"$(SRCROOT)/../node_modules/react-native-google-signin/ios/RNGoogleSignin",
+					"$(SRCROOT)/../node_modules/react-native-orientation-locker/iOS/RCTOrientation",
+					"$(SRCROOT)..",
+					ode_modules,
+					"eact-native-flurry-sdkiosReactNativeFlurry",
+					"$(SRCROOT)/../../react-native/React/**",
+				);
+				INFOPLIST_FILE = MyLOFT/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MARKETING_VERSION = 2.0.39;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.eclat.ios.myloft;
+				PRODUCT_NAME = MyLOFT;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SWIFT_OBJC_BRIDGING_HEADER = "MyLOFT VPN/MyLOFT-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 14006A3325A701CC007FE929 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CC = "";
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Distribution: ECLAT ENGINEERING PRIVATE LIMITED (2UVYE75C9N)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution: ECLAT ENGINEERING PRIVATE LIMITED (2UVYE75C9N)";
+				COPY_PHASE_STRIP = NO;
+				CXX = "";
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_BITCODE = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+					_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION,
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../node_modules/react-native-config/ios/**",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon-Samples/ReactCommon_Samples.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers/react/nativemodule/core",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon-Samples/ReactCommon_Samples.framework/Headers/platform/ios",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-NativeModulesApple/React_NativeModulesApple.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers/react/renderer/graphics/platform/ios",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-Fabric/React_Fabric.framework/Headers/react/renderer/components/view/platform/cxx",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-Fabric/React_Fabric.framework/Headers/react/renderer/components/view/platform/cxx",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD = "";
+				LDPLUSPLUS = "";
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				USE_HERMES = true;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 14006A3325A701CC007FE929 /* Config.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = NO;
+				CC = "";
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Distribution: ECLAT ENGINEERING PRIVATE LIMITED (2UVYE75C9N)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution: ECLAT ENGINEERING PRIVATE LIMITED (2UVYE75C9N)";
+				COPY_PHASE_STRIP = YES;
+				CXX = "";
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				EXCLUDED_ARCHS = "";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = i386;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					_LIBCPP_ENABLE_CXX17_REMOVED_UNARY_BINARY_FUNCTION,
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon-Samples/ReactCommon_Samples.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers/react/nativemodule/core",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon-Samples/ReactCommon_Samples.framework/Headers/platform/ios",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-NativeModulesApple/React_NativeModulesApple.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers/react/renderer/graphics/platform/ios",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-Fabric/React_Fabric.framework/Headers/react/renderer/components/view/platform/cxx",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/ReactCommon/ReactCommon.framework/Headers",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-Fabric/React_Fabric.framework/Headers/react/renderer/components/view/platform/cxx",
+					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD = "";
+				LDPLUSPLUS = "";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited)";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F411546021C0D82E00B5D6BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 79892BDB8458878F6CCBD5B3 /* Pods-MyLOFT VPN.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = "MyLOFT VPN/MyLOFT_VPN.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_BITCODE = NO;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = "MyLOFT VPN/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.39;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.eclat.ios.myloft.MyLOFT-VPN";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/MyLOFT VPN/MyLOFT-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F411546121C0D82E00B5D6BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8475B204CA3DD1A22F97A65D /* Pods-MyLOFT VPN.release.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = "MyLOFT VPN/MyLOFT_VPN.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = "MyLOFT VPN/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.39;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.eclat.ios.myloft.MyLOFT-VPN";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "$(SRCROOT)/MyLOFT VPN/MyLOFT-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F411DB472165FA3500F5FEB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7A124BC2BDE3ADAFD604E1C3 /* Pods-AddLink.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = AddLink/AddLink.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_BITCODE = NO;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = AddLink/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.39;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eclat.ios.myloft.AddLink;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F411DB482165FA3500F5FEB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 94B70A667513A716E4FDC0F2 /* Pods-AddLink.release.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = AddLink/AddLink.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = AddLink/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.39;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eclat.ios.myloft.AddLink;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F43148A4208727370089D996 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7BF46B8863C990304C9D91DF /* Pods-MyLOFT Share.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = "MyLOFT Share/MyLOFT Share.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_BITCODE = NO;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = "MyLOFT Share/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MARKETING_VERSION = 2.0.39;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eclat.ios.myloft.MyLOFT;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "MVVPNHandler/MyLOFT Share-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F43148A5208727370089D996 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FFD4B18D74ED993A29189F52 /* Pods-MyLOFT Share.release.xcconfig */;
+			buildSettings = {
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_ENTITLEMENTS = "MyLOFT Share/MyLOFT Share.entitlements";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 2UVYE75C9N;
+				ENABLE_BITCODE = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				INFOPLIST_FILE = "MyLOFT Share/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MARKETING_VERSION = 2.0.39;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eclat.ios.myloft.MyLOFT;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "MVVPNHandler/MyLOFT Share-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "MyLOFT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "MyLOFT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F411545F21C0D82E00B5D6BD /* Build configuration list for PBXNativeTarget "MyLOFT VPN" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F411546021C0D82E00B5D6BD /* Debug */,
+				F411546121C0D82E00B5D6BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F411DB462165FA3500F5FEB6 /* Build configuration list for PBXNativeTarget "AddLink" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F411DB472165FA3500F5FEB6 /* Debug */,
+				F411DB482165FA3500F5FEB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F43148D3208727370089D996 /* Build configuration list for PBXNativeTarget "MyLOFT Share" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F43148A4208727370089D996 /* Debug */,
+				F43148A5208727370089D996 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}

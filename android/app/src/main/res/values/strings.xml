@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MyLOFT</string>
+    <string name="add_to_app">Add to MyLOFT</string>
+	<string name="icon_add_tag">&#xe902;</string>
+    <string name="icon_close_circle">&#xe91b;</string>
+    <string name="icon_collections">&#xe913;</string>
+    <string name="icon_checkmark_crl">&#xe919;</string>
+
+    <string name="msg_waiting">Waiting for event</string>
+    <string name="msg_start_failed">Android refused to start the VPN service at this moment. This is likely because of a bug in your Android version.</string>
+    <string name="msg_started">Running Local VPN</string>
+    <string name="msg_error">An unexpected error has occurred: \'%s\'</string>
+    <string name="channel_foreground">Running services</string>
+    <string name="channel_notify">General notifications</string>
+    <string name="freshchat_file_provider_authority">in.package.name</string>
+    <string name="default_notification_channel_id" translatable="false">Announcement</string>
+</resources>

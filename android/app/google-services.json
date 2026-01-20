@@ -1,0 +1,167 @@
+{
+  "project_info": {
+    "project_number": "407050777081",
+    "firebase_url": "https://myloft-9cce6.firebaseio.com",
+    "project_id": "myloft-9cce6",
+    "storage_bucket": "myloft-9cce6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407050777081:android:b197c88e65fe04d7214d28",
+        "android_client_info": {
+          "package_name": "com.eclat.bcl"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "407050777081-i9g4n0relv6ot177d3vlt4ckp5m6efm9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZVth8xHMTqj5EEqgkxBcXjPe_Q_vCqsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "407050777081-i9g4n0relv6ot177d3vlt4ckp5m6efm9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "407050777081-5h1688vjf10qd5cabjveak9ijg3oonva.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eclat.myloft",
+                "app_store_id": "1247428589"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407050777081:android:89e7246478586904214d28",
+        "android_client_info": {
+          "package_name": "com.eclat.dmer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "407050777081-i9g4n0relv6ot177d3vlt4ckp5m6efm9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZVth8xHMTqj5EEqgkxBcXjPe_Q_vCqsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "407050777081-i9g4n0relv6ot177d3vlt4ckp5m6efm9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "407050777081-5h1688vjf10qd5cabjveak9ijg3oonva.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eclat.myloft",
+                "app_store_id": "1247428589"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407050777081:android:526227dacb61dd44",
+        "android_client_info": {
+          "package_name": "com.eclat.myloft"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "407050777081-g824b9r28s525sf5usfhos063rvj5lbv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.eclat.myloft",
+            "certificate_hash": "d78b2cacd288fba13558247211da1cc27143ff45"
+          }
+        },
+        {
+          "client_id": "407050777081-i9g4n0relv6ot177d3vlt4ckp5m6efm9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZVth8xHMTqj5EEqgkxBcXjPe_Q_vCqsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "407050777081-i9g4n0relv6ot177d3vlt4ckp5m6efm9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "407050777081-5h1688vjf10qd5cabjveak9ijg3oonva.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eclat.myloft",
+                "app_store_id": "1247428589"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407050777081:android:6842f8876aadf2bf214d28",
+        "android_client_info": {
+          "package_name": "com.eclat.standalone"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "407050777081-i9g4n0relv6ot177d3vlt4ckp5m6efm9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZVth8xHMTqj5EEqgkxBcXjPe_Q_vCqsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "407050777081-i9g4n0relv6ot177d3vlt4ckp5m6efm9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "407050777081-5h1688vjf10qd5cabjveak9ijg3oonva.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eclat.myloft",
+                "app_store_id": "1247428589"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

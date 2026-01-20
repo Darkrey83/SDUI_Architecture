@@ -1,0 +1,200 @@
+[
+  {
+    "fileType": "PDF",
+    "fileExtension": "pdf",
+    "mimeType": "application/pdf",
+    "icon": "",
+    "viewerSupport": true,
+    "inCollection": true,
+    "instructionUrl": ""
+  },
+  {
+    "fileType": "PDF",
+    "fileExtension": "pdf",
+    "mimeType": "application/x-pdf",
+    "icon": "",
+    "viewerSupport": true,
+    "inCollection": true,
+    "instructionUrl": ""
+  },
+  {
+    "fileType": "EPUB",
+    "fileExtension": "epub",
+    "mimeType": "application/epub+zip",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3201"
+  },
+  {
+    "fileType": "EPUB",
+    "fileExtension": "epub",
+    "mimeType": "application/epub",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3201"
+  },
+  {
+    "fileType": "ACSM",
+    "fileExtension": "acsm",
+    "mimeType": "application/vnd.adobe.adept+xml",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3180"
+  },
+  {
+    "fileType": "ACSM",
+    "fileExtension": "acsm",
+    "mimeType": "application/vnd.adobe.adept",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3180"
+  },
+  {
+    "fileType": "Doc",
+    "fileExtension": "doc",
+    "mimeType": "application/msword",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3184"
+  },
+  {
+    "fileType": "Doc",
+    "fileExtension": "doc",
+    "mimeType": "application/vnd.ms-word",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3184"
+  },
+  {
+    "fileType": "Doc",
+    "fileExtension": "docx",
+    "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3184"
+  },
+  {
+    "fileType": "Doc",
+    "fileExtension": "rtf",
+    "mimeType": "application/rtf",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3184"
+  },
+  {
+    "fileType": "XLS",
+    "fileExtension": "xls",
+    "mimeType": "application/vnd.ms-excel",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3182"
+  },
+  {
+    "fileType": "XLS",
+    "fileExtension": "xlsx",
+    "mimeType": "application/ms-excel",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3182"
+  },
+  {
+    "fileType": "XLS",
+    "fileExtension": "xlsx",
+    "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3182"
+  },
+  {
+    "fileType": "CSV",
+    "fileExtension": "csv",
+    "mimeType": "application/csv",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/5052"
+  },
+  {
+    "fileType": "PPT",
+    "fileExtension": "ppt",
+    "mimeType": "application/vnd.ms-powerpoint",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3183"
+  },
+  {
+    "fileType": "PPT",
+    "fileExtension": "pptx",
+    "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3183"
+  },
+  {
+    "fileType": "ZIP",
+    "fileExtension": "zip",
+    "mimeType": "application/zip",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3185"
+  },
+  {
+    "fileType": "IPEF",
+    "fileExtension": "ipef",
+    "mimeType": "application/ipef",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3773"
+  },
+  {
+    "fileType": "ODM",
+    "fileExtension": "odm",
+    "mimeType": "application/x-od-media",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/4508"
+  },
+  {
+    "fileType": "ZIP",
+    "fileExtension": "zip",
+    "mimeType": "application/x-zip-compressed",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/3185"
+  },
+  {
+    "fileType": "TXT",
+    "fileExtension": "txt",
+    "mimeType": "text/plain",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/8372"
+  },
+  {
+    "fileType": "RIS",
+    "fileExtension": "ris",
+    "mimeType": "application/x-research-info-systems",
+    "icon": "",
+    "viewerSupport": false,
+    "inCollection": false,
+    "instructionUrl": "https://www.myloft.xyz/wp-json/wp/v2/posts/8381"
+  }
+]

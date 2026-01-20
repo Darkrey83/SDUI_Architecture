@@ -1,0 +1,69 @@
+
+/* Class = "UIButton"; normalTitle = "Yes"; ObjectID = "0RL-QQ-4UM"; */
+"0RL-QQ-4UM.normalTitle" = "Да";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "2gO-Zb-ZKM"; */
+"2gO-Zb-ZKM.text" = "Label";
+
+/* Class = "UILabel"; text = "We couldn't find any tag matching your search"; ObjectID = "2ic-jJ-zaZ"; */
+"2ic-jJ-zaZ.text" = "Мы не смогли найти ни одного тега, соответствующего вашему запросу.";
+
+/* Class = "UILabel"; text = "20th June 2018"; ObjectID = "C0i-fc-Ya7"; */
+"C0i-fc-Ya7.text" = "20th June 2018";
+
+/* Class = "UIButton"; normalTitle = "Save"; ObjectID = "Cpv-8N-6LH"; */
+"Cpv-8N-6LH.normalTitle" = "СОХРАНИТЬ";
+
+/* Class = "UIButton"; normalTitle = "No"; ObjectID = "DwI-9r-ieX"; */
+"DwI-9r-ieX.normalTitle" = "Нет";
+
+/* Class = "UILabel"; text = "Delete Article"; ObjectID = "Igb-wL-Qnn"; */
+"Igb-wL-Qnn.text" = "Удалить статью";
+
+/* Class = "UISearchBar"; placeholder = "Search in document"; ObjectID = "LOh-Qk-APu"; */
+"LOh-Qk-APu.placeholder" = "Search in document";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Nns-mc-U96"; */
+"Nns-mc-U96.text" = "Label";
+
+/* Class = "UILabel"; text = "Select and highlight text you want to refer"; ObjectID = "Rce-Ar-my4"; */
+"Rce-Ar-my4.text" = "Выберите и выделите текст, на который вы хотите сослаться";
+
+/* Class = "UILabel"; text = "Are you sure you want to delete this article?"; ObjectID = "Txz-Pq-hYi"; */
+"Txz-Pq-hYi.text" = "Вы уверены, что хотите удалить эту статью?";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "XZ5-dW-Gft"; */
+"XZ5-dW-Gft.text" = "Label";
+
+/* Class = "UILabel"; text = "Outlines"; ObjectID = "Yr4-8K-EAj"; */
+"Yr4-8K-EAj.text" = "Контуры";
+
+/* Class = "UILabel"; text = "ALL TAGS"; ObjectID = "bio-KZ-y6P"; */
+"bio-KZ-y6P.text" = "Все теги";
+
+/* Class = "UILabel"; text = "No tag found!"; ObjectID = "eZJ-Xb-kqA"; */
+"eZJ-Xb-kqA.text" = "Тег не найден!";
+
+/* Class = "UIButton"; normalTitle = "Cancel"; ObjectID = "k4U-4C-K4j"; */
+"k4U-4C-K4j.normalTitle" = "Отмена";
+
+/* Class = "UILabel"; text = "1200"; ObjectID = "qXP-pt-FX5"; */
+"qXP-pt-FX5.text" = "1200";
+
+/* Class = "UILabel"; text = "No highlight yet!"; ObjectID = "qr5-k0-uyP"; */
+"qr5-k0-uyP.text" = "Пока ничего не выделено!";
+
+/* Class = "UILabel"; text = "1/122"; ObjectID = "qyK-TX-hUn"; */
+"qyK-TX-hUn.text" = "1/122";
+
+/* Class = "UILabel"; text = "Add Tags"; ObjectID = "sJC-IS-51x"; */
+"sJC-IS-51x.text" = "Добавить теги";
+
+/* Class = "UITextField"; placeholder = "Select or enter a tag"; ObjectID = "sRF-hu-63E"; */
+"sRF-hu-63E.placeholder" = "Выберите или введите тег";
+
+/* Class = "UILabel"; text = "akdjfalsd ajdla dkal ajkdflajdslk jadf kasjdflaksdjfl aksjdfla dfkj dlkjalkdfj lkjafdlk aldkfj aldj flkaj dkljaflkjsdlfk as"; ObjectID = "sdX-e6-Vdv"; */
+"sdX-e6-Vdv.text" = "akdjfalsd ajdla dkal ajkdflajdslk jadf kasjdflaksdjfl aksjdfla dfkj dlkjalkdfj lkjafdlk aldkfj aldj flkaj dkljaflkjsdlfk as";
+
+/* Class = "UILabel"; text = "Page 1"; ObjectID = "tPV-Qe-MhM"; */
+"tPV-Qe-MhM.text" = "Page 1";

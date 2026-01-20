@@ -1,0 +1,64 @@
+/*
+  Localizable.strings
+  MyLOFT
+
+  Created by Mrugrajsinh Vansadia on 03/07/20.
+  Copyright © 2020 Facebook. All rights reserved.
+*/
+
+/* No comment provided by engineer. */
+"Cellular" = "Cellular";
+
+/* No comment provided by engineer. */
+"No Connection" = "No Connection";
+
+/* No comment provided by engineer. */
+"WiFi" = "WiFi";
+
+"Close" = "閉じる";
+"Ok" = "OK";
+"Cancel" = "キャンセル";
+"Highlighted Text" = "ハイライトされたテキスト";
+"Add Tags" = "タグを追加";
+"Delete" = "削除";
+"Listen(TTS)" = "聞く(TTS)";
+"Copy" = "コピー";
+"Are you sure you want to delete this Article?" = "この記事を削除してもよろしいですか？";
+"Delete Article?" = "記事を削除しますか？";
+"Define" = "定義";
+"Highlight" = "ハイライト";
+"Search" = "検索";
+"Add Tags" = "タグを追加";
+"ALL TAGS" = "すべてのタグ";
+"No Search Results Found" = "検索結果が見つかりませんでした";
+
+"To save this library subscribed article, please open it in MyLOFT" = "この図書館の購読記事を保存するには、MyLOFTで開いてください。";
+"Select or enter a tag..." = "タグを選択または入力してください...";
+"No items were found for your search" = "検索に該当するアイテムは見つかりませんでした";
+"DELETE" = "削除";
+"CANCEL" = "キャンセル";
+"Highlight content for later reference" = "後で参照するためにコンテンツを強調表示";
+"Are you sure you want to Delete this Article" = "この記事を削除してもよろしいですか？";
+"Outlines" = "アウトライン";
+
+"No Search Results Found" = "検索結果が見つかりません";
+
+"No Highlighted Text" = "ハイライトされたテキストはありません";
+
+"Add New Tag" = "新しいタグを追加";
+
+"No Tags Found" = "タグが見つかりません";
+
+"Tag your saved articles to organise and find them easily" = "保存した記事にタグを付けて、簡単に整理して見つけることができます";
+
+
+"No item was found matching your search" = "検索条件に一致するアイテムが見つかりませんでした";
+"Text copied to Clipboard" = "テキストがクリップボードにコピーされました";
+"Open in" = "開く";
+"You can't use < > = {} % * + / \ [] × ÷ ± ∓" = "次の文字は使用できません: < > = {} % * + / \ [] × ÷ ± ∓";
+"Options" = "オプション";
+"Tags in use" = "使用中のタグ";
+
+"Delete Highlight"="ハイライトの削除";
+"Are you sure you want to delete this Highlight?"="このハイライトを削除しても良いですか？";
+

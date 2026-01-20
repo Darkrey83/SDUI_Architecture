@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#253A69</color>
+    <color name="colorPrimaryDark">#19294d</color>
+    <color name="colorAccent">#68ce30</color>
+    <color name="viewBg">#f1f5f8</color>
+    <color name="album_title">#4c4c4c</color>
+    <color name="tag_white">#ffffff</color>
+    <color name="listHeader">#f1f1f1</color>
+    <color name="borderGreen">#008000</color>
+    <color name="shadowGrey">#bdbdbd</color>
+    <color name="shadowPrimary">#8ca0be</color>
+    <color name="gray_light">#eeeeee</color>
+	<color name="bggrey">#999999</color>
+    <color name="vertical_line">#E8E8E8</color>
+    <color name="capsule_shadow">#4D000000</color>
+	<color name="headerBg">#ffffff</color>
+	<color name="headerBgDark">#f5f5f5</color>
+	<color name="iconColor">#3a3a3c</color>
+</resources>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="iPad13_0rounded" orientation="portrait" layout="fullscreen" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="EHf-IW-A2E">
+            <objects>
+                <viewController id="01J-lp-oVM" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="iN0-l3-epB">
+                        <rect key="frame" x="0.0" y="0.0" width="1032" height="1376"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="splash_bg" translatesAutoresizingMaskIntoConstraints="NO" id="qio-1d-SrK">
+                                <rect key="frame" x="0.0" y="0.0" width="1032" height="1376"/>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icon_myloft_logo" translatesAutoresizingMaskIntoConstraints="NO" id="hhY-Fq-Gv6">
+                                <rect key="frame" x="396" y="624" width="240" height="128"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="128" id="S8p-rz-M2L"/>
+                                    <constraint firstAttribute="width" constant="240" id="Zl2-jL-OgC"/>
+                                </constraints>
+                            </imageView>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" image="img_poweredby" id="zxm-u5-bd6">
+                                <rect key="frame" x="430" y="1280" width="167" height="89"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMinX="YES" flexibleMaxX="YES" flexibleMinY="YES" flexibleMaxY="YES"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="240" id="GJK-bd-SgV"/>
+                                    <constraint firstAttribute="height" constant="128" id="fYl-6z-nW1"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="9qS-7b-6hd"/>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="qio-1d-SrK" secondAttribute="trailing" id="36Y-IY-jPu"/>
+                            <constraint firstItem="qio-1d-SrK" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="EvW-IM-bNc"/>
+                            <constraint firstItem="qio-1d-SrK" firstAttribute="bottom" secondItem="iN0-l3-epB" secondAttribute="bottom" id="Kwc-A7-hnP"/>
+                            <constraint firstItem="qio-1d-SrK" firstAttribute="trailing" secondItem="9qS-7b-6hd" secondAttribute="trailing" id="UfM-3T-EOX"/>
+                            <constraint firstItem="qio-1d-SrK" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="Wkp-tf-Rxt"/>
+                            <constraint firstItem="qio-1d-SrK" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="aIM-1t-Jfg"/>
+                            <constraint firstItem="qio-1d-SrK" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="dDg-fl-8Ng"/>
+                            <constraint firstItem="hhY-Fq-Gv6" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="egn-md-UeN"/>
+                            <constraint firstItem="qio-1d-SrK" firstAttribute="trailing" secondItem="iN0-l3-epB" secondAttribute="trailing" id="g1e-FD-3zh"/>
+                            <constraint firstAttribute="bottom" secondItem="qio-1d-SrK" secondAttribute="bottom" id="phu-TR-Bpa"/>
+                            <constraint firstItem="qio-1d-SrK" firstAttribute="leading" secondItem="9qS-7b-6hd" secondAttribute="leading" id="qMY-Ma-Eyh"/>
+                            <constraint firstItem="hhY-Fq-Gv6" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="smN-Y8-hwu"/>
+                        </constraints>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="iYj-Kq-Ea1" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="49.090909090909093" y="373.43096234309627"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="icon_myloft_logo" width="1200" height="400"/>
+        <image name="img_poweredby" width="190.5" height="30"/>
+        <image name="splash_bg" width="430.5" height="933.5"/>
+    </resources>
+</document>
